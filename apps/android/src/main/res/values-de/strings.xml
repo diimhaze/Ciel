@@ -1597,7 +1597,7 @@
     <string name="studio_generate">Playlist erstellen</string>
     <string name="studio_regenerate">Neu erstellen</string>
     <string name="studio_stop">Stopp</string>
-    <string name="studio_draft_count">%1$d Songs</string>
+    <string name="studio_draft_count">Songs: %1$d</string>
     <string name="studio_fill_gaps">Lücken füllen</string>
     <string name="studio_lock">Song behalten</string>
     <string name="studio_unlock">Song darf sich ändern</string>

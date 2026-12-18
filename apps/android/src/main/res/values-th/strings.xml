@@ -1577,7 +1577,7 @@
     <string name="studio_generate">สร้างเพลย์ลิสต์</string>
     <string name="studio_regenerate">สร้างใหม่</string>
     <string name="studio_stop">หยุด</string>
-    <string name="studio_draft_count">%1$d เพลง</string>
+    <string name="studio_draft_count">เพลง: %1$d</string>
     <string name="studio_fill_gaps">เติมส่วนที่ขาด</string>
     <string name="studio_lock">เก็บเพลงนี้ไว้</string>
     <string name="studio_unlock">ให้เปลี่ยนได้</string>

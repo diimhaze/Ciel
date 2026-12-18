@@ -1441,7 +1441,7 @@
     <string name="studio_generate">Skapa spellista</string>
     <string name="studio_regenerate">Skapa igen</string>
     <string name="studio_stop">Stoppa</string>
-    <string name="studio_draft_count">%1$d låtar</string>
+    <string name="studio_draft_count">Låtar: %1$d</string>
     <string name="studio_fill_gaps">Fyll luckorna</string>
     <string name="studio_lock">Behåll låten</string>
     <string name="studio_unlock">Låt den bytas</string>

@@ -1431,7 +1431,7 @@
     <string name="studio_generate">플레이리스트 만들기</string>
     <string name="studio_regenerate">다시 만들기</string>
     <string name="studio_stop">중지</string>
-    <string name="studio_draft_count">%1$d곡</string>
+    <string name="studio_draft_count">음악: %1$d</string>
     <string name="studio_fill_gaps">빈자리 채우기</string>
     <string name="studio_lock">이 곡 유지</string>
     <string name="studio_unlock">바뀌어도 됨</string>

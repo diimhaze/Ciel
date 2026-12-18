@@ -1623,7 +1623,7 @@
     <string name="studio_generate">Créer la playlist</string>
     <string name="studio_regenerate">Recréer</string>
     <string name="studio_stop">Arrêter</string>
-    <string name="studio_draft_count">%1$d titres</string>
+    <string name="studio_draft_count">Chansons: %1$d</string>
     <string name="studio_fill_gaps">Combler les trous</string>
     <string name="studio_lock">Garder ce titre</string>
     <string name="studio_unlock">Laisser changer</string>

@@ -1594,7 +1594,7 @@
     <string name="studio_generate">Crear playlist</string>
     <string name="studio_regenerate">Crear de nuevo</string>
     <string name="studio_stop">Detener</string>
-    <string name="studio_draft_count">%1$d canciones</string>
+    <string name="studio_draft_count">Canciones: %1$d</string>
     <string name="studio_fill_gaps">Rellenar huecos</string>
     <string name="studio_lock">Conservar esta canción</string>
     <string name="studio_unlock">Dejar que cambie</string>

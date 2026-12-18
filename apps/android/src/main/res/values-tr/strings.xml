@@ -1554,7 +1554,7 @@
     <string name="studio_generate">Çalma listesi oluştur</string>
     <string name="studio_regenerate">Yeniden oluştur</string>
     <string name="studio_stop">Durdur</string>
-    <string name="studio_draft_count">%1$d şarkı</string>
+    <string name="studio_draft_count">Şarkılar: %1$d</string>
     <string name="studio_fill_gaps">Boşlukları doldur</string>
     <string name="studio_lock">Bu şarkıyı tut</string>
     <string name="studio_unlock">Değişebilir</string>

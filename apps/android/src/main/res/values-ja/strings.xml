@@ -1572,7 +1572,7 @@
     <string name="studio_generate">プレイリストを作成</string>
     <string name="studio_regenerate">作り直す</string>
     <string name="studio_stop">停止</string>
-    <string name="studio_draft_count">%1$d曲</string>
+    <string name="studio_draft_count">曲: %1$d</string>
     <string name="studio_fill_gaps">足りない分を追加</string>
     <string name="studio_lock">この曲を残す</string>
     <string name="studio_unlock">入れ替えを許可</string>

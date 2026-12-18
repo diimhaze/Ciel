@@ -1512,7 +1512,7 @@
     <string name="studio_generate">Tạo danh sách phát</string>
     <string name="studio_regenerate">Tạo lại</string>
     <string name="studio_stop">Dừng</string>
-    <string name="studio_draft_count">%1$d bài</string>
+    <string name="studio_draft_count">Bài hát: %1$d</string>
     <string name="studio_fill_gaps">Lấp chỗ trống</string>
     <string name="studio_lock">Giữ bài này</string>
     <string name="studio_unlock">Cho phép đổi</string>

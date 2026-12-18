@@ -1636,7 +1636,7 @@
     <string name="studio_generate">Создать плейлист</string>
     <string name="studio_regenerate">Создать заново</string>
     <string name="studio_stop">Стоп</string>
-    <string name="studio_draft_count">Треков: %1$d</string>
+    <string name="studio_draft_count">Песни: %1$d</string>
     <string name="studio_fill_gaps">Заполнить пробелы</string>
     <string name="studio_lock">Оставить трек</string>
     <string name="studio_unlock">Можно заменить</string>

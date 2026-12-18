@@ -1571,7 +1571,7 @@
     <string name="studio_generate">Buat playlist</string>
     <string name="studio_regenerate">Buat lagi</string>
     <string name="studio_stop">Berhenti</string>
-    <string name="studio_draft_count">%1$d lagu</string>
+    <string name="studio_draft_count">Lagu: %1$d</string>
     <string name="studio_fill_gaps">Isi yang kosong</string>
     <string name="studio_lock">Pertahankan lagu ini</string>
     <string name="studio_unlock">Biarkan berubah</string>

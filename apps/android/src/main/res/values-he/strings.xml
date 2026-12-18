@@ -1627,7 +1627,7 @@
     <string name="studio_generate">יצירת פלייליסט</string>
     <string name="studio_regenerate">יצירה מחדש</string>
     <string name="studio_stop">עצירה</string>
-    <string name="studio_draft_count">%1$d שירים</string>
+    <string name="studio_draft_count">שירים: %1$d</string>
     <string name="studio_fill_gaps">מילוי חסרים</string>
     <string name="studio_lock">לשמור את השיר</string>
     <string name="studio_unlock">לאפשר החלפה</string>

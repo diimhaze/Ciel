@@ -1597,7 +1597,7 @@
     <string name="studio_generate">प्लेलिस्ट बनाएँ</string>
     <string name="studio_regenerate">फिर से बनाएँ</string>
     <string name="studio_stop">रोकें</string>
-    <string name="studio_draft_count">%1$d गाने</string>
+    <string name="studio_draft_count">गाने: %1$d</string>
     <string name="studio_fill_gaps">कमी पूरी करें</string>
     <string name="studio_lock">यह गाना रखें</string>
     <string name="studio_unlock">गाना बदलने दें</string>

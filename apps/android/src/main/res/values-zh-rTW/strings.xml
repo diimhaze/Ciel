@@ -1571,7 +1571,7 @@
     <string name="studio_generate">產生歌單</string>
     <string name="studio_regenerate">重新產生</string>
     <string name="studio_stop">停止</string>
-    <string name="studio_draft_count">%1$d 首歌</string>
+    <string name="studio_draft_count">歌曲: %1$d</string>
     <string name="studio_fill_gaps">補齊空缺</string>
     <string name="studio_lock">保留這首</string>
     <string name="studio_unlock">允許替換</string>

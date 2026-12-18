@@ -20,7 +20,7 @@
     <string name="studio_generate">Make playlist</string>
     <string name="studio_regenerate">Make again</string>
     <string name="studio_stop">Stop</string>
-    <string name="studio_draft_count">%1$d songs</string>
+    <string name="studio_draft_count">Songs: %1$d</string>
     <string name="studio_fill_gaps">Fill the gaps</string>
     <string name="studio_lock">Keep this song</string>
     <string name="studio_unlock">Let this song change</string>
