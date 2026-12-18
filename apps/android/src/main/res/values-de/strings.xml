@@ -1766,4 +1766,5 @@
     <string name="connect_pair_title">Mit %1$s koppeln?</string>
     <string name="connect_pair_body">Bestätige, dass %1$s denselben Code anzeigt. Gekoppelte Geräte können die Wiedergabe steuern und Add-ons kopieren.</string>
     <string name="connect_pair_accept">Kopplung bestätigen</string>
+    <string name="connect_pair_decline">Ablehnen</string>
 </resources>

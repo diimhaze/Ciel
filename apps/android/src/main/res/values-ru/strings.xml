@@ -1805,4 +1805,5 @@
     <string name="connect_pair_title">Сопрячь с %1$s?</string>
     <string name="connect_pair_body">Убедитесь, что на %1$s показан тот же код. Сопряжённые устройства могут управлять воспроизведением и копировать дополнения.</string>
     <string name="connect_pair_accept">Подтвердить сопряжение</string>
+    <string name="connect_pair_decline">Отклонить</string>
 </resources>

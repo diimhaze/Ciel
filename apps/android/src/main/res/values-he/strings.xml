@@ -1796,4 +1796,5 @@
     <string name="connect_pair_title">לשייך ל־%1$s?</string>
     <string name="connect_pair_body">יש לוודא שב־%1$s מוצג אותו קוד. מכשירים משויכים יכולים לשלוט בניגון ולהעתיק תוספים.</string>
     <string name="connect_pair_accept">אישור שיוך</string>
+    <string name="connect_pair_decline">דחייה</string>
 </resources>

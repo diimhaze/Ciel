@@ -1743,4 +1743,5 @@
     <string name="connect_pair_title">¿Vincular con %1$s?</string>
     <string name="connect_pair_body">Confirma que %1$s muestra el mismo código. Los dispositivos vinculados pueden controlar la reproducción y copiar complementos.</string>
     <string name="connect_pair_accept">Confirmar vinculación</string>
+    <string name="connect_pair_decline">Rechazar</string>
 </resources>

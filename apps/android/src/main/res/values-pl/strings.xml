@@ -1824,4 +1824,5 @@
     <string name="connect_pair_title">Sparować z %1$s?</string>
     <string name="connect_pair_body">Upewnij się, że %1$s wyświetla ten sam kod. Sparowane urządzenia mogą sterować odtwarzaniem i kopiować dodatki.</string>
     <string name="connect_pair_accept">Potwierdź parowanie</string>
+    <string name="connect_pair_decline">Odrzuć</string>
 </resources>

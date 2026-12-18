@@ -1772,4 +1772,5 @@
     <string name="connect_pair_title">Associer avec %1$s ?</string>
     <string name="connect_pair_body">Vérifiez que %1$s affiche le même code. Les appareils associés peuvent contrôler la lecture et copier des extensions.</string>
     <string name="connect_pair_accept">Confirmer l’association</string>
+    <string name="connect_pair_decline">Refuser</string>
 </resources>

@@ -1766,4 +1766,5 @@
     <string name="connect_pair_title">%1$s से पेयर करें?</string>
     <string name="connect_pair_body">पुष्टि करें कि %1$s पर वही कोड दिख रहा है। पेयर किए गए डिवाइस प्लेबैक नियंत्रित और ऐड-ऑन कॉपी कर सकते हैं।</string>
     <string name="connect_pair_accept">पेयरिंग की पुष्टि करें</string>
+    <string name="connect_pair_decline">अस्वीकार करें</string>
 </resources>

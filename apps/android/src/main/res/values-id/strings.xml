@@ -1740,4 +1740,5 @@
     <string name="connect_pair_title">Pasangkan dengan %1$s?</string>
     <string name="connect_pair_body">Pastikan %1$s menampilkan kode yang sama. Perangkat yang dipasangkan dapat mengontrol pemutaran dan menyalin add-on.</string>
     <string name="connect_pair_accept">Konfirmasi pemasangan</string>
+    <string name="connect_pair_decline">Tolak</string>
 </resources>
