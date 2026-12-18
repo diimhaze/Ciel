@@ -1671,7 +1671,7 @@
     <string name="studio_energy_build">Narastająco</string>
     <string name="studio_energy_peak">W górę i w dół</string>
     <string name="studio_energy_wind_down">Wyciszenie</string>
-    <string name="studio_progress">Znaleziono utworów: %1$d · przeszukano %2$d z %3$d katalogów</string>
+    <string name="studio_progress">Piosenki: %1$d · Przeszukane katalogi: %2$d/%3$d</string>
     <string name="studio_some_failed">Niektóre katalogi nie odpowiedziały. Szkic korzysta z pozostałych.</string>
     <string name="studio_shortfall">Znaleziono o %1$d utworów mniej niż chciałeś. Spróbuj szerszego opisu.</string>
     <string name="studio_saved">Zapisano „%1$s”</string>

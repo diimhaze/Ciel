@@ -1613,7 +1613,7 @@
     <string name="studio_energy_build">धीरे-धीरे तेज़</string>
     <string name="studio_energy_peak">चढ़ाव और उतार</string>
     <string name="studio_energy_wind_down">धीरे-धीरे शांत</string>
-    <string name="studio_progress">%1$d गाने मिले · %3$d में से %2$d कैटलॉग खोजे</string>
+    <string name="studio_progress">गाने: %1$d · खोजी गई कैटलॉग: %2$d/%3$d</string>
     <string name="studio_some_failed">कुछ कैटलॉग ने जवाब नहीं दिया। ड्राफ़्ट बाकी से बना है।</string>
     <string name="studio_shortfall">माँगे गए से %1$d गाने कम मिले। थोड़ा व्यापक विवरण आज़माएँ।</string>
     <string name="studio_saved">“%1$s” सेव हुई</string>

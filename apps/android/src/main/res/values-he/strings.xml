@@ -1643,7 +1643,7 @@
     <string name="studio_energy_build">בבנייה</string>
     <string name="studio_energy_peak">עלייה וירידה</string>
     <string name="studio_energy_wind_down">הרגעה</string>
-    <string name="studio_progress">נמצאו %1$d שירים · נבדקו %2$d מתוך %3$d קטלוגים</string>
+    <string name="studio_progress">שירים: %1$d · קטלוגים שנסרקו: %2$d/%3$d</string>
     <string name="studio_some_failed">חלק מהקטלוגים לא ענו. הטיוטה משתמשת בשאר.</string>
     <string name="studio_shortfall">נמצאו %1$d שירים פחות ממה שביקשת. נסה תיאור רחב יותר.</string>
     <string name="studio_saved">„%1$s” נשמר</string>

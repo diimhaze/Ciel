@@ -1457,7 +1457,7 @@
     <string name="studio_energy_build">Stegrande</string>
     <string name="studio_energy_peak">Upp och ner</string>
     <string name="studio_energy_wind_down">Nedvarvning</string>
-    <string name="studio_progress">%1$d låtar hittade · %2$d av %3$d kataloger genomsökta</string>
+    <string name="studio_progress">Låtar: %1$d · Genomsökta kataloger: %2$d/%3$d</string>
     <string name="studio_some_failed">Vissa kataloger svarade inte. Utkastet använder resten.</string>
     <string name="studio_shortfall">Hittade %1$d färre låtar än önskat. Prova en bredare beskrivning.</string>
     <string name="studio_saved">Sparade ”%1$s”</string>

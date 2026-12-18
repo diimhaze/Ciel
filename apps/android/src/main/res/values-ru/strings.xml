@@ -1652,7 +1652,7 @@
     <string name="studio_energy_build">По нарастающей</string>
     <string name="studio_energy_peak">Подъём и спад</string>
     <string name="studio_energy_wind_down">На спад</string>
-    <string name="studio_progress">Найдено треков: %1$d · просмотрено каталогов: %2$d из %3$d</string>
+    <string name="studio_progress">Песни: %1$d · Проверено каталогов: %2$d/%3$d</string>
     <string name="studio_some_failed">Некоторые каталоги не ответили. Черновик собран из остальных.</string>
     <string name="studio_shortfall">Найдено на %1$d треков меньше, чем нужно. Попробуйте описание пошире.</string>
     <string name="studio_saved">«%1$s» сохранён</string>

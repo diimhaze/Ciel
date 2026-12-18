@@ -1570,7 +1570,7 @@
     <string name="studio_energy_build">Giderek yükselen</string>
     <string name="studio_energy_peak">Yükselip alçalan</string>
     <string name="studio_energy_wind_down">Sakinleşen</string>
-    <string name="studio_progress">%1$d şarkı bulundu · %3$d katalogdan %2$d tanesi arandı</string>
+    <string name="studio_progress">Şarkılar: %1$d · Aranan kataloglar: %2$d/%3$d</string>
     <string name="studio_some_failed">Bazı kataloglar yanıt vermedi. Taslak diğerlerini kullanıyor.</string>
     <string name="studio_shortfall">İstenenden %1$d şarkı az bulundu. Daha geniş bir tarif dene.</string>
     <string name="studio_saved">“%1$s” kaydedildi</string>

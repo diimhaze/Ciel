@@ -1613,7 +1613,7 @@
     <string name="studio_energy_build">Steigernd</string>
     <string name="studio_energy_peak">Auf und ab</string>
     <string name="studio_energy_wind_down">Ausklingend</string>
-    <string name="studio_progress">%1$d Songs gefunden · %2$d von %3$d Katalogen durchsucht</string>
+    <string name="studio_progress">Songs: %1$d · Durchsuchte Kataloge: %2$d/%3$d</string>
     <string name="studio_some_failed">Einige Kataloge haben nicht geantwortet. Der Entwurf nutzt die übrigen.</string>
     <string name="studio_shortfall">%1$d Songs weniger gefunden als gewünscht. Versuch eine breitere Beschreibung.</string>
     <string name="studio_saved">„%1$s“ gespeichert</string>

@@ -1610,7 +1610,7 @@
     <string name="studio_energy_build">En aumento</string>
     <string name="studio_energy_peak">Sube y baja</string>
     <string name="studio_energy_wind_down">Para relajarse</string>
-    <string name="studio_progress">%1$d canciones encontradas · %2$d de %3$d catálogos buscados</string>
+    <string name="studio_progress">Canciones: %1$d · Catálogos consultados: %2$d/%3$d</string>
     <string name="studio_some_failed">Algunos catálogos no respondieron. El borrador usa el resto.</string>
     <string name="studio_shortfall">Se encontraron %1$d canciones menos de las pedidas. Prueba una descripción más amplia.</string>
     <string name="studio_saved">Guardada «%1$s»</string>

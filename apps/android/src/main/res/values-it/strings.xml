@@ -1577,7 +1577,7 @@
     <string name="studio_energy_build">In crescendo</string>
     <string name="studio_energy_peak">Sali e scendi</string>
     <string name="studio_energy_wind_down">Per rilassarsi</string>
-    <string name="studio_progress">%1$d brani trovati · %2$d cataloghi su %3$d cercati</string>
+    <string name="studio_progress">Brani: %1$d · Cataloghi cercati: %2$d/%3$d</string>
     <string name="studio_some_failed">Alcuni cataloghi non hanno risposto. La bozza usa gli altri.</string>
     <string name="studio_shortfall">Trovati %1$d brani in meno del richiesto. Prova una descrizione più ampia.</string>
     <string name="studio_saved">«%1$s» salvata</string>

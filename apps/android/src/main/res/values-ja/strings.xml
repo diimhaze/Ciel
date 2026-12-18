@@ -1588,7 +1588,7 @@
     <string name="studio_energy_build">盛り上げる</string>
     <string name="studio_energy_peak">上げて下げる</string>
     <string name="studio_energy_wind_down">落ち着かせる</string>
-    <string name="studio_progress">%1$d曲見つかりました · %3$d件中%2$d件のカタログを検索</string>
+    <string name="studio_progress">曲: %1$d · 検索したカタログ: %2$d/%3$d</string>
     <string name="studio_some_failed">一部のカタログが応答しませんでした。下書きは残りから作成しています。</string>
     <string name="studio_shortfall">希望より%1$d曲少なく見つかりました。もっと広い説明を試してください。</string>
     <string name="studio_saved">「%1$s」を保存しました</string>

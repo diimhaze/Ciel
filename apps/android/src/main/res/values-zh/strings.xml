@@ -1587,7 +1587,7 @@
     <string name="studio_energy_build">渐强</string>
     <string name="studio_energy_peak">起伏</string>
     <string name="studio_energy_wind_down">渐缓</string>
-    <string name="studio_progress">找到 %1$d 首歌 · 已搜索 %3$d 个曲库中的 %2$d 个</string>
+    <string name="studio_progress">歌曲: %1$d · 已搜索的目录: %2$d/%3$d</string>
     <string name="studio_some_failed">部分曲库没有响应，草稿使用其余曲库生成。</string>
     <string name="studio_shortfall">比要求少找到 %1$d 首歌。试试更宽泛的描述。</string>
     <string name="studio_saved">已保存“%1$s”</string>

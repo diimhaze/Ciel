@@ -1528,7 +1528,7 @@
     <string name="studio_energy_build">Tăng dần</string>
     <string name="studio_energy_peak">Lên rồi xuống</string>
     <string name="studio_energy_wind_down">Dịu dần</string>
-    <string name="studio_progress">Đã tìm %1$d bài · đã tìm %2$d trên %3$d danh mục</string>
+    <string name="studio_progress">Bài hát: %1$d · Danh mục đã tìm: %2$d/%3$d</string>
     <string name="studio_some_failed">Một số danh mục không phản hồi. Bản nháp dùng phần còn lại.</string>
     <string name="studio_shortfall">Tìm được ít hơn yêu cầu %1$d bài. Hãy thử mô tả rộng hơn.</string>
     <string name="studio_saved">Đã lưu “%1$s”</string>

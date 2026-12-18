@@ -1643,7 +1643,7 @@
     <string name="studio_energy_build">Crescendo</string>
     <string name="studio_energy_peak">Sobe e desce</string>
     <string name="studio_energy_wind_down">Desacelerando</string>
-    <string name="studio_progress">%1$d músicas encontradas · %2$d de %3$d catálogos pesquisados</string>
+    <string name="studio_progress">Músicas: %1$d · Catálogos pesquisados: %2$d/%3$d</string>
     <string name="studio_some_failed">Alguns catálogos não responderam. O rascunho usa os demais.</string>
     <string name="studio_shortfall">Foram encontradas %1$d músicas a menos que o pedido. Tente uma descrição mais ampla.</string>
     <string name="studio_saved">“%1$s” salva</string>

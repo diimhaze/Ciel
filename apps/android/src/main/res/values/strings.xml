@@ -36,7 +36,7 @@
     <string name="studio_energy_build">Build up</string>
     <string name="studio_energy_peak">Rise and fall</string>
     <string name="studio_energy_wind_down">Wind down</string>
-    <string name="studio_progress">%1$d songs found · %2$d of %3$d catalogues searched</string>
+    <string name="studio_progress">Songs: %1$d · Catalogues searched: %2$d/%3$d</string>
     <string name="studio_some_failed">Some catalogues didn’t answer. The draft uses the rest.</string>
     <string name="studio_shortfall">Found %1$d fewer songs than asked for. Try a broader description.</string>
     <string name="studio_saved">Saved “%1$s”</string>

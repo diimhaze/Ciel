@@ -1587,7 +1587,7 @@
     <string name="studio_energy_build">Makin naik</string>
     <string name="studio_energy_peak">Naik lalu turun</string>
     <string name="studio_energy_wind_down">Makin tenang</string>
-    <string name="studio_progress">%1$d lagu ditemukan · %2$d dari %3$d katalog dicari</string>
+    <string name="studio_progress">Lagu: %1$d · Katalog yang dicari: %2$d/%3$d</string>
     <string name="studio_some_failed">Beberapa katalog tidak merespons. Draf memakai sisanya.</string>
     <string name="studio_shortfall">Ditemukan %1$d lagu lebih sedikit dari permintaan. Coba deskripsi yang lebih luas.</string>
     <string name="studio_saved">“%1$s” disimpan</string>
