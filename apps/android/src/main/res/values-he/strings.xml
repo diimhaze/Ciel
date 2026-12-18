@@ -1784,4 +1784,5 @@
     <string name="equalizer_curve_description">עקומת צליל. גררו קצה כדי לכוון חום או בהירות. גררו את המרכז כדי לכוון תדרי אמצע.</string>
     <string name="equalizer_curve_brighter">הגברת בהירות</string>
     <string name="equalizer_curve_warmer">הגברת חום</string>
+    <string name="equalizer_curve_higher">הגברת תדרי אמצע</string>
 </resources>

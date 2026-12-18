@@ -1764,4 +1764,5 @@
     <string name="equalizer_curve_description">Curva de tom. Arraste uma ponta para ajustar o calor ou o brilho. Arraste o centro para ajustar os médios.</string>
     <string name="equalizer_curve_brighter">Aumentar brilho</string>
     <string name="equalizer_curve_warmer">Aumentar calor</string>
+    <string name="equalizer_curve_higher">Elevar médios</string>
 </resources>

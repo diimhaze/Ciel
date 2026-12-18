@@ -1734,4 +1734,5 @@
     <string name="equalizer_curve_description">เส้นโค้งโทนเสียง ลากปลายเพื่อปรับความอบอุ่นหรือความสว่าง ลากตรงกลางเพื่อปรับเสียงกลาง</string>
     <string name="equalizer_curve_brighter">เพิ่มความสว่าง</string>
     <string name="equalizer_curve_warmer">เพิ่มความอบอุ่น</string>
+    <string name="equalizer_curve_higher">เพิ่มเสียงกลาง</string>
 </resources>

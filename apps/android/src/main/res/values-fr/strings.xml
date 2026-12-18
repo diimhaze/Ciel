@@ -1760,4 +1760,5 @@
     <string name="equalizer_curve_description">Courbe de tonalité. Faites glisser une extrémité pour régler la chaleur ou la brillance. Faites glisser le centre pour régler les médiums.</string>
     <string name="equalizer_curve_brighter">Augmenter la brillance</string>
     <string name="equalizer_curve_warmer">Augmenter la chaleur</string>
+    <string name="equalizer_curve_higher">Amplifier les médiums</string>
 </resources>

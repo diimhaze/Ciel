@@ -1793,4 +1793,5 @@
     <string name="equalizer_curve_description">Тональная кривая. Перетащите край для настройки теплоты или яркости. Перетащите центр для настройки средних частот.</string>
     <string name="equalizer_curve_brighter">Повысить яркость</string>
     <string name="equalizer_curve_warmer">Добавить теплоту</string>
+    <string name="equalizer_curve_higher">Повысить средние частоты</string>
 </resources>

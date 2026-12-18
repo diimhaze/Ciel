@@ -1812,4 +1812,5 @@
     <string name="equalizer_curve_description">Krzywa barwy. Przeciągnij koniec, aby zmienić ciepło lub jasność. Przeciągnij środek, aby zmienić średnie tony.</string>
     <string name="equalizer_curve_brighter">Zwiększ jasność</string>
     <string name="equalizer_curve_warmer">Zwiększ ciepło</string>
+    <string name="equalizer_curve_higher">Podnieś średnie tony</string>
 </resources>

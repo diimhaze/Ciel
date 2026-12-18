@@ -1711,4 +1711,5 @@
     <string name="equalizer_curve_description">Ton eğrisi. Sıcaklığı veya parlaklığı ayarlamak için uçları sürükleyin. Orta frekansları ayarlamak için ortayı sürükleyin.</string>
     <string name="equalizer_curve_brighter">Parlaklığı artır</string>
     <string name="equalizer_curve_warmer">Sıcaklığı artır</string>
+    <string name="equalizer_curve_higher">Orta frekansları yükselt</string>
 </resources>

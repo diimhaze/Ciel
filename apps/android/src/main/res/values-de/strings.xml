@@ -1754,4 +1754,5 @@
     <string name="equalizer_curve_description">Tonkurve. Ziehe an einem Ende, um Wärme oder Helligkeit anzupassen. Ziehe in der Mitte, um die Mitten anzupassen.</string>
     <string name="equalizer_curve_brighter">Helligkeit erhöhen</string>
     <string name="equalizer_curve_warmer">Wärme erhöhen</string>
+    <string name="equalizer_curve_higher">Mitten anheben</string>
 </resources>
