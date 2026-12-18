@@ -758,6 +758,7 @@ object LanConnect {
     private var windowStart = 0
 
     /** The session's own controller, connecting (and so starting the service) if it has to. Main thread. */
+    @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
     private fun withController(block: (MediaController) -> Unit) {
         controller?.takeIf { it.isConnected }?.let { return block(it) }
         waiting += block
