@@ -1742,4 +1742,5 @@
     <string name="connect_pair_accept">确认配对</string>
     <string name="connect_pair_decline">拒绝</string>
     <string name="connect_playing_on">在 %1$s 上播放</string>
+    <string name="connect_to_pc">电脑连接</string>
 </resources>

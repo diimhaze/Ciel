@@ -1778,4 +1778,5 @@
     <string name="connect_pair_accept">Confirmar emparelhamento</string>
     <string name="connect_pair_decline">Recusar</string>
     <string name="connect_playing_on">Reprodução em %1$s</string>
+    <string name="connect_to_pc">Conexão com PC</string>
 </resources>

@@ -1798,4 +1798,5 @@
     <string name="connect_pair_accept">אישור שיוך</string>
     <string name="connect_pair_decline">דחייה</string>
     <string name="connect_playing_on">ניגון ב־%1$s</string>
+    <string name="connect_to_pc">חיבור למחשב</string>
 </resources>
