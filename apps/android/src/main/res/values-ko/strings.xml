@@ -1613,4 +1613,5 @@
     <string name="connect_your_pcs">페어링된 PC</string>
     <string name="connect_no_pcs">페어링된 PC 없음</string>
     <string name="connect_how_to_pair">PC에서 Ciel → 기기 → 휴대폰 페어링을 열고 여기서 코드를 승인하세요.</string>
+    <string name="connect_peer_connected">연결 활성</string>
 </resources>

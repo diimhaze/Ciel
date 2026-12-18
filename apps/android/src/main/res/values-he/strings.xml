@@ -1809,4 +1809,5 @@
     <string name="connect_your_pcs">מחשבים משויכים</string>
     <string name="connect_no_pcs">אין מחשבים משויכים</string>
     <string name="connect_how_to_pair">במחשב יש לפתוח Ciel → מכשירים → שיוך טלפון. יש לאשר כאן את הקוד.</string>
+    <string name="connect_peer_connected">החיבור פעיל</string>
 </resources>

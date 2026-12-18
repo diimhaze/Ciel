@@ -1759,4 +1759,5 @@
     <string name="connect_your_pcs">PC ที่จับคู่แล้ว</string>
     <string name="connect_no_pcs">ไม่มี PC ที่จับคู่</string>
     <string name="connect_how_to_pair">บน PC ให้เปิด Ciel → อุปกรณ์ → จับคู่โทรศัพท์ แล้วยอมรับรหัสที่นี่</string>
+    <string name="connect_peer_connected">การเชื่อมต่อทำงานอยู่</string>
 </resources>

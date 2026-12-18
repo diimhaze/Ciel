@@ -1779,4 +1779,5 @@
     <string name="connect_your_pcs">पेयर किए गए PC</string>
     <string name="connect_no_pcs">कोई पेयर किया गया PC नहीं</string>
     <string name="connect_how_to_pair">अपने PC पर Ciel → डिवाइस → फ़ोन पेयर करें खोलें। यहाँ कोड स्वीकार करें।</string>
+    <string name="connect_peer_connected">कनेक्शन सक्रिय</string>
 </resources>

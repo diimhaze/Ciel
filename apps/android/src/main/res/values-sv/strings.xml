@@ -1623,4 +1623,5 @@
     <string name="connect_your_pcs">Parkopplade datorer</string>
     <string name="connect_no_pcs">Inga parkopplade datorer</string>
     <string name="connect_how_to_pair">Öppna Ciel → Enheter → Parkoppla telefon på datorn. Godkänn koden här.</string>
+    <string name="connect_peer_connected">Anslutning aktiv</string>
 </resources>
