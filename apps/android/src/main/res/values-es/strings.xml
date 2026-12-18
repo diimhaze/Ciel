@@ -1733,4 +1733,5 @@
     <string name="equalizer_curve_warmer">Aumentar calidez</string>
     <string name="equalizer_curve_higher">Subir medios</string>
     <string name="equalizer_curve_lower">Bajar medios</string>
+    <string name="equalizer_curve_reset">Restablecer tono</string>
 </resources>

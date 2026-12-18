@@ -1814,4 +1814,5 @@
     <string name="equalizer_curve_warmer">Zwiększ ciepło</string>
     <string name="equalizer_curve_higher">Podnieś średnie tony</string>
     <string name="equalizer_curve_lower">Obniż średnie tony</string>
+    <string name="equalizer_curve_reset">Resetuj barwę</string>
 </resources>

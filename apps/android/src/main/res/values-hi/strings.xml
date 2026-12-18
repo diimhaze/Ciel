@@ -1756,4 +1756,5 @@
     <string name="equalizer_curve_warmer">गर्माहट बढ़ाएँ</string>
     <string name="equalizer_curve_higher">मध्य स्वर बढ़ाएँ</string>
     <string name="equalizer_curve_lower">मध्य स्वर घटाएँ</string>
+    <string name="equalizer_curve_reset">टोन रीसेट करें</string>
 </resources>

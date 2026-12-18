@@ -1795,4 +1795,5 @@
     <string name="equalizer_curve_warmer">Добавить теплоту</string>
     <string name="equalizer_curve_higher">Повысить средние частоты</string>
     <string name="equalizer_curve_lower">Понизить средние частоты</string>
+    <string name="equalizer_curve_reset">Сбросить тон</string>
 </resources>

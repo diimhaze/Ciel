@@ -1766,4 +1766,5 @@
     <string name="equalizer_curve_warmer">Aumentar calor</string>
     <string name="equalizer_curve_higher">Elevar médios</string>
     <string name="equalizer_curve_lower">Reduzir médios</string>
+    <string name="equalizer_curve_reset">Redefinir tom</string>
 </resources>

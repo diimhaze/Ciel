@@ -1590,4 +1590,5 @@
     <string name="equalizer_curve_warmer">따뜻함 높이기</string>
     <string name="equalizer_curve_higher">중음 높이기</string>
     <string name="equalizer_curve_lower">중음 낮추기</string>
+    <string name="equalizer_curve_reset">톤 초기화</string>
 </resources>

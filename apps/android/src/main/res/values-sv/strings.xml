@@ -1600,4 +1600,5 @@
     <string name="equalizer_curve_warmer">Öka värme</string>
     <string name="equalizer_curve_higher">Höj mellanregistret</string>
     <string name="equalizer_curve_lower">Sänk mellanregistret</string>
+    <string name="equalizer_curve_reset">Återställ ton</string>
 </resources>

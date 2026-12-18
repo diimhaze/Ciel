@@ -1736,4 +1736,5 @@
     <string name="equalizer_curve_warmer">เพิ่มความอบอุ่น</string>
     <string name="equalizer_curve_higher">เพิ่มเสียงกลาง</string>
     <string name="equalizer_curve_lower">ลดเสียงกลาง</string>
+    <string name="equalizer_curve_reset">รีเซ็ตโทนเสียง</string>
 </resources>

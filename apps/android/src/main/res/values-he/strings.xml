@@ -1786,4 +1786,5 @@
     <string name="equalizer_curve_warmer">הגברת חום</string>
     <string name="equalizer_curve_higher">הגברת תדרי אמצע</string>
     <string name="equalizer_curve_lower">הנמכת תדרי אמצע</string>
+    <string name="equalizer_curve_reset">איפוס הצליל</string>
 </resources>
