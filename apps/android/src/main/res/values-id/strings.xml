@@ -1762,4 +1762,5 @@
     <string name="connect_addon_added_short">Ditambahkan</string>
     <string name="connect_addon_added">%1$s ditambahkan</string>
     <string name="connect_addon_already">%1$s sudah ada</string>
+    <string name="connect_addon_failed">Tidak dapat menambahkan %1$s</string>
 </resources>

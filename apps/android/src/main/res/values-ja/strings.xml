@@ -1763,4 +1763,5 @@
     <string name="connect_addon_added_short">追加済み</string>
     <string name="connect_addon_added">%1$s を追加しました</string>
     <string name="connect_addon_already">%1$s は既にあります</string>
+    <string name="connect_addon_failed">%1$s を追加できませんでした</string>
 </resources>

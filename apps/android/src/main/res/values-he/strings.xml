@@ -1818,4 +1818,5 @@
     <string name="connect_addon_added_short">נוסף</string>
     <string name="connect_addon_added">%1$s נוסף</string>
     <string name="connect_addon_already">%1$s כבר נמצא כאן</string>
+    <string name="connect_addon_failed">לא ניתן להוסיף את %1$s</string>
 </resources>

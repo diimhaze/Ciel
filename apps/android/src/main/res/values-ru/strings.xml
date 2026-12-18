@@ -1827,4 +1827,5 @@
     <string name="connect_addon_added_short">Добавлено</string>
     <string name="connect_addon_added">%1$s добавлено</string>
     <string name="connect_addon_already">%1$s уже здесь</string>
+    <string name="connect_addon_failed">Не удалось добавить %1$s</string>
 </resources>
