@@ -1747,4 +1747,5 @@
     <string name="mini_player_previous_subtitle">टैब के ऊपर बार में प्ले से पहले पिछला बटन जोड़ता है</string>
     <string name="content_countries">फ़ीड के देश</string>
     <string name="content_countries_auto">डिवाइस का क्षेत्र इस्तेमाल करें</string>
+    <string name="content_countries_description">होम और एक्सप्लोर के लिए देश चुनें। पहला देश अन्य संगीत अनुरोधों का क्षेत्र भी तय करता है।</string>
 </resources>

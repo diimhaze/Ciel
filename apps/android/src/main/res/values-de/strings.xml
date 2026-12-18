@@ -1747,4 +1747,5 @@
     <string name="mini_player_previous_subtitle">Fügt vor der Wiedergabetaste in der Leiste über den Tabs eine Zurück-Taste hinzu</string>
     <string name="content_countries">Feed-Länder</string>
     <string name="content_countries_auto">Geräteregion verwenden</string>
+    <string name="content_countries_description">Wähle Länder für Start und Entdecken. Das erste Land bestimmt auch die Region für andere Musikanfragen.</string>
 </resources>

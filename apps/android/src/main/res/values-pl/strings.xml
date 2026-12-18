@@ -1805,4 +1805,5 @@
     <string name="mini_player_previous_subtitle">Dodaje przycisk poprzedni przed przyciskiem odtwarzania na pasku nad kartami</string>
     <string name="content_countries">Kraje kanału</string>
     <string name="content_countries_auto">Użyj regionu urządzenia</string>
+    <string name="content_countries_description">Wybierz kraje dla ekranu głównego i Eksploruj. Pierwszy kraj ustala też region pozostałych zapytań muzycznych.</string>
 </resources>

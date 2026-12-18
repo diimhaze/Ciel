@@ -1691,4 +1691,5 @@
     <string name="mini_player_previous_subtitle">Aggiunge un pulsante precedente prima di riproduci nella barra sopra le schede</string>
     <string name="content_countries">Paesi del feed</string>
     <string name="content_countries_auto">Usa la regione del dispositivo</string>
+    <string name="content_countries_description">Scegli i paesi per Home ed Esplora. Il primo determina anche la regione per le altre richieste musicali.</string>
 </resources>

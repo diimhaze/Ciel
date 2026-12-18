@@ -1591,4 +1591,5 @@
     <string name="mini_player_previous_subtitle">Lägger till en föregående-knapp före spela i fältet ovanför flikarna</string>
     <string name="content_countries">Flödesländer</string>
     <string name="content_countries_auto">Använd enhetens region</string>
+    <string name="content_countries_description">Välj länder för Hem och Utforska. Det första landet styr även regionen för andra musikförfrågningar.</string>
 </resources>

@@ -1757,4 +1757,5 @@
     <string name="mini_player_previous_subtitle">Adiciona um botão anterior antes de reproduzir na barra acima das abas</string>
     <string name="content_countries">Países do feed</string>
     <string name="content_countries_auto">Usar região do dispositivo</string>
+    <string name="content_countries_description">Escolha países para Início e Explorar. O primeiro também define a região de outras solicitações de música.</string>
 </resources>
