@@ -1728,4 +1728,5 @@
     <string name="content_countries_apply">適用</string>
     <string name="equalizer_curve_description">トーンカーブ。端をドラッグして温かみや明るさを調整します。中央をドラッグして中音域を調整します。</string>
     <string name="equalizer_curve_brighter">明るさを上げる</string>
+    <string name="equalizer_curve_warmer">温かみを増やす</string>
 </resources>

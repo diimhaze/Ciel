@@ -1727,4 +1727,5 @@
     <string name="content_countries_apply">套用</string>
     <string name="equalizer_curve_description">音調曲線。拖曳任一端以調整溫暖度或明亮度。拖曳中間以調整中頻。</string>
     <string name="equalizer_curve_brighter">提高明亮度</string>
+    <string name="equalizer_curve_warmer">增加溫暖度</string>
 </resources>

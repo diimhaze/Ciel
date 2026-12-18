@@ -1668,4 +1668,5 @@
     <string name="content_countries_apply">Áp dụng</string>
     <string name="equalizer_curve_description">Đường cong âm sắc. Kéo một đầu để chỉnh độ ấm hoặc độ sáng. Kéo giữa để chỉnh âm trung.</string>
     <string name="equalizer_curve_brighter">Tăng độ sáng</string>
+    <string name="equalizer_curve_warmer">Tăng độ ấm</string>
 </resources>
