@@ -28,5 +28,5 @@
     <string name="link_pair_incomplete">That code is missing some characters.</string>
     <string name="link_share_library">Let paired devices see this library</string>
     <string name="link_sync">Sync libraries</string>
-    <string name="link_synced">%1$d songs and %2$d albums or artists added; saving %3$d.</string>
+    <string name="link_synced">Added · Songs: %1$d · Albums or artists: %2$d · Saving: %3$d</string>
 </resources>
