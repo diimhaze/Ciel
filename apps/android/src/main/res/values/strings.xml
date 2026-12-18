@@ -1057,7 +1057,7 @@
     <string name="sync_downloaded_playlists_subtitle">Twice a day, saves songs that were added to your saved playlists</string>
     <string name="download_liked_songs">Save your likes</string>
     <string name="download_liked_songs_subtitle">Saves Liked Music now and every song you like later</string>
-    <string name="playlist_sync_ask_title">%2$d new songs in %1$s</string>
+    <string name="playlist_sync_ask_title">New songs: %2$d · %1$s</string>
     <string name="playlist_sync_ask_text">Tap to save them</string>
     <string name="playlist_sync_done_title">%2$d added to %1$s</string>
     <string name="playlist_updates_channel">Playlist changes</string>

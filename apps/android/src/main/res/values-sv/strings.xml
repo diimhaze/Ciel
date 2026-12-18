@@ -904,7 +904,7 @@
     <string name="export_compatible_downloads">Exportera kompatibla nedladdningar</string>
     <string name="sync_downloaded_playlists">Håll spellistor uppdaterade</string>
     <string name="sync_downloaded_playlists_subtitle">Kontrollerar två gånger om dagen och laddar ner låtar som nyligen lagts till i dina nedladdade spellistor</string>
-    <string name="playlist_sync_ask_title">Nya låtar i %1$s: %2$d</string>
+    <string name="playlist_sync_ask_title">Nya låtar: %2$d · %1$s</string>
     <string name="playlist_sync_ask_text">Tryck för att ladda ner</string>
     <string name="playlist_sync_done_title">Tillagda i %1$s: %2$d</string>
     <string name="playlist_updates_channel">Spellisteuppdateringar</string>
