@@ -55,6 +55,8 @@ fun YtMusicLoginScreen(
         else captureFrom(view, currentOnCaptured, currentOnUnavailable)
     }
 
+    var generation by remember { androidx.compose.runtime.mutableIntStateOf(0) }
+    androidx.compose.runtime.key(generation) {
     AndroidView(
         modifier = modifier.fillMaxSize(),
         factory = { context ->
@@ -73,6 +75,13 @@ fun YtMusicLoginScreen(
                 configureWebView(this)
 
                 webViewClient = object : WebViewClient() {
+                    override fun onRenderProcessGone(view: WebView, detail: android.webkit.RenderProcessGoneDetail): Boolean {
+                        webView = null
+                        app.ciel.haze.data.web.disposeWebView(view)
+                        generation++
+                        return true
+                    }
+
                     override fun onPageFinished(view: WebView?, url: String?) {
                         currentOnPageReady(url?.startsWith(MUSIC_ORIGIN) == true)
                     }
@@ -82,7 +91,9 @@ fun YtMusicLoginScreen(
                 loadUrl(if (mode == WebSessionMode.SIGN_IN) LOGIN_URL else "$MUSIC_ORIGIN/")
             }
         },
+        onRelease = { app.ciel.haze.data.web.disposeWebView(it) },
     )
+    }
 }
 
 private fun captureFrom(
