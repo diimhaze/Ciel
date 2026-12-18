@@ -1501,7 +1501,7 @@
     <string name="customization_export_failed">Impossibile esportare il profilo: %1$s</string>
     <string name="customization_import_failed">Impossibile leggere il file: %1$s</string>
     <string name="customization_import_title">Importare questo profilo?</string>
-    <string name="customization_import_count">Impostazioni che cambieranno: %1$d</string>
+    <string name="customization_import_count">Impostazioni da cambiare: %1$d</string>
     <string name="customization_import_skipped">Saltate</string>
     <string name="customization_import_advice">Da sapere</string>
     <string name="customization_imported">Profilo importato: %1$d impostazioni modificate</string>

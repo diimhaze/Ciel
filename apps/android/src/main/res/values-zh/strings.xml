@@ -1511,7 +1511,7 @@
     <string name="customization_export_failed">无法导出配置：%1$s</string>
     <string name="customization_import_failed">无法读取该文件：%1$s</string>
     <string name="customization_import_title">导入此配置？</string>
-    <string name="customization_import_count">将更改的设置：%1$d 项</string>
+    <string name="customization_import_count">将更改的设置: %1$d</string>
     <string name="customization_import_skipped">已跳过</string>
     <string name="customization_import_advice">注意事项</string>
     <string name="customization_imported">配置已导入：更改了 %1$d 项设置</string>

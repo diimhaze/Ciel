@@ -1451,7 +1451,7 @@
     <string name="customization_export_failed">The profile didn\'t save: %1$s</string>
     <string name="customization_import_failed">That file couldn\'t be read: %1$s</string>
     <string name="customization_import_title">Load this profile?</string>
-    <string name="customization_import_count">%1$d settings will change</string>
+    <string name="customization_import_count">Settings to change: %1$d</string>
     <string name="customization_import_skipped">Left out</string>
     <string name="customization_import_advice">Good to know</string>
     <string name="customization_imported">Profile loaded, %1$d settings changed</string>

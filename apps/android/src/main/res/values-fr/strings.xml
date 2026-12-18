@@ -1563,7 +1563,7 @@
     <string name="customization_export_failed">Impossible d\'exporter le profil : %1$s</string>
     <string name="customization_import_failed">Impossible de lire ce fichier : %1$s</string>
     <string name="customization_import_title">Importer ce profil ?</string>
-    <string name="customization_import_count">Réglages modifiés : %1$d</string>
+    <string name="customization_import_count">Réglages à modifier: %1$d</string>
     <string name="customization_import_skipped">Ignorés</string>
     <string name="customization_import_advice">À savoir</string>
     <string name="customization_imported">Profil importé : %1$d réglages modifiés</string>

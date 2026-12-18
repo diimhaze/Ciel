@@ -1567,7 +1567,7 @@
     <string name="customization_export_failed">לא ניתן לייצא את הפרופיל: %1$s</string>
     <string name="customization_import_failed">לא ניתן לקרוא את הקובץ: %1$s</string>
     <string name="customization_import_title">לייבא את הפרופיל הזה?</string>
-    <string name="customization_import_count">הגדרות שישתנו: %1$d</string>
+    <string name="customization_import_count">הגדרות לשינוי: %1$d</string>
     <string name="customization_import_skipped">דולגו</string>
     <string name="customization_import_advice">כדאי לדעת</string>
     <string name="customization_imported">הפרופיל יובא: %1$d הגדרות שונו</string>

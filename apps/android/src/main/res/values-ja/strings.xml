@@ -1512,7 +1512,7 @@
     <string name="customization_export_failed">プロファイルを書き出せませんでした: %1$s</string>
     <string name="customization_import_failed">ファイルを読み込めませんでした: %1$s</string>
     <string name="customization_import_title">このプロファイルを読み込みますか？</string>
-    <string name="customization_import_count">変更される設定: %1$d</string>
+    <string name="customization_import_count">変更する設定: %1$d</string>
     <string name="customization_import_skipped">スキップ</string>
     <string name="customization_import_advice">注意点</string>
     <string name="customization_imported">プロファイルを読み込みました: %1$d件の設定を変更</string>

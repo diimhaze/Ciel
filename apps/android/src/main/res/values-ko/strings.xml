@@ -1371,7 +1371,7 @@
     <string name="customization_export_failed">프로필을 내보낼 수 없음: %1$s</string>
     <string name="customization_import_failed">파일을 읽을 수 없음: %1$s</string>
     <string name="customization_import_title">이 프로필을 가져올까요?</string>
-    <string name="customization_import_count">변경될 설정: %1$d개</string>
+    <string name="customization_import_count">변경할 설정: %1$d</string>
     <string name="customization_import_skipped">건너뜀</string>
     <string name="customization_import_advice">참고 사항</string>
     <string name="customization_imported">프로필 가져옴: 설정 %1$d개 변경</string>

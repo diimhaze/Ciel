@@ -1576,7 +1576,7 @@
     <string name="customization_export_failed">Не удалось экспортировать профиль: %1$s</string>
     <string name="customization_import_failed">Не удалось прочитать файл: %1$s</string>
     <string name="customization_import_title">Импортировать этот профиль?</string>
-    <string name="customization_import_count">Изменится настроек: %1$d</string>
+    <string name="customization_import_count">Изменяемые настройки: %1$d</string>
     <string name="customization_import_skipped">Пропущено</string>
     <string name="customization_import_advice">Полезно знать</string>
     <string name="customization_imported">Профиль импортирован, изменено настроек: %1$d</string>
