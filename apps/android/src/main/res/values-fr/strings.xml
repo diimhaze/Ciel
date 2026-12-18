@@ -1756,4 +1756,5 @@
     <string name="content_countries_description">Choisissez les pays pour Accueil et Explorer. Le premier définit aussi la région des autres demandes musicales.</string>
     <string name="content_countries_search">Rechercher des pays</string>
     <string name="content_countries_cancel">Annuler</string>
+    <string name="content_countries_apply">Appliquer</string>
 </resources>

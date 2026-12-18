@@ -1724,4 +1724,5 @@
     <string name="content_countries_description">Pilih negara untuk Beranda dan Jelajahi. Negara pertama juga menentukan wilayah untuk permintaan musik lainnya.</string>
     <string name="content_countries_search">Cari negara</string>
     <string name="content_countries_cancel">Batal</string>
+    <string name="content_countries_apply">Terapkan</string>
 </resources>

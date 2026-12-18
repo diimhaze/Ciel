@@ -1789,4 +1789,5 @@
     <string name="content_countries_description">Выберите страны для главной и раздела «Обзор». Первая страна также задаёт регион других музыкальных запросов.</string>
     <string name="content_countries_search">Поиск стран</string>
     <string name="content_countries_cancel">Отмена</string>
+    <string name="content_countries_apply">Применить</string>
 </resources>

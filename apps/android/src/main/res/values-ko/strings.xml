@@ -1584,4 +1584,5 @@
     <string name="content_countries_description">홈과 탐색에 사용할 국가를 선택하세요. 첫 번째 국가는 다른 음악 요청의 지역도 설정합니다.</string>
     <string name="content_countries_search">국가 검색</string>
     <string name="content_countries_cancel">취소</string>
+    <string name="content_countries_apply">적용</string>
 </resources>
