@@ -192,7 +192,7 @@ internal fun AndroidLyricsShareSheet(
 
             val bitmap = image
             val ratio = bitmap?.let { it.width.toFloat() / it.height } ?: (9f / 16f)
-            val previewH = (LocalConfiguration.current.screenHeightDp * PREVIEW_SCREEN_SHARE).dp
+            val previewH = app.ciel.haze.ui.components.windowHeight() * PREVIEW_SCREEN_SHARE
             val preview = Modifier
                 .fillMaxWidth(0.92f)
                 .wrapContentWidth()
