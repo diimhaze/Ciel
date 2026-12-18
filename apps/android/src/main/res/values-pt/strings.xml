@@ -492,6 +492,7 @@
     <string name="replay_minutes_start">Você passou </string>
     <plurals name="replay_minutes_unit">
         <item quantity="one">%1$s minuto</item>
+        <item quantity="many">%1$s minutos</item>
         <item quantity="other">%1$s minutos</item>
     </plurals>
     <string name="replay_private_counting">Construído de forma privada usando seu histórico local</string>

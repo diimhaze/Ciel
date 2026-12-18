@@ -531,6 +531,7 @@
     <string name="replay_minutes_start">Vous avez passé </string>
     <plurals name="replay_minutes_unit">
         <item quantity="one">%1$s minute</item>
+        <item quantity="many">%1$s minutes</item>
         <item quantity="other">%1$s minutes</item>
     </plurals>
     <string name="replay_private_counting">Calculé de façon privée à partir de l\'historique d\'écoute sur cet appareil</string>
