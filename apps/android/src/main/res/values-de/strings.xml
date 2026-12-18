@@ -1757,4 +1757,5 @@
     <string name="equalizer_curve_higher">Mitten anheben</string>
     <string name="equalizer_curve_lower">Mitten absenken</string>
     <string name="equalizer_curve_reset">Klang zurücksetzen</string>
+    <string name="glass_settings">Glasflächen in den Einstellungen</string>
 </resources>

@@ -1672,4 +1672,5 @@
     <string name="equalizer_curve_higher">Tăng âm trung</string>
     <string name="equalizer_curve_lower">Giảm âm trung</string>
     <string name="equalizer_curve_reset">Đặt lại âm sắc</string>
+    <string name="glass_settings">Bảng cài đặt dạng kính</string>
 </resources>

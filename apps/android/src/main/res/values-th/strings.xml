@@ -1737,4 +1737,5 @@
     <string name="equalizer_curve_higher">เพิ่มเสียงกลาง</string>
     <string name="equalizer_curve_lower">ลดเสียงกลาง</string>
     <string name="equalizer_curve_reset">รีเซ็ตโทนเสียง</string>
+    <string name="glass_settings">แผงการตั้งค่าแบบกระจก</string>
 </resources>

@@ -1787,4 +1787,5 @@
     <string name="equalizer_curve_higher">הגברת תדרי אמצע</string>
     <string name="equalizer_curve_lower">הנמכת תדרי אמצע</string>
     <string name="equalizer_curve_reset">איפוס הצליל</string>
+    <string name="glass_settings">חלוניות הגדרות מזכוכית</string>
 </resources>

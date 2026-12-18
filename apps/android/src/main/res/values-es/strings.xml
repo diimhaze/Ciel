@@ -1734,4 +1734,5 @@
     <string name="equalizer_curve_higher">Subir medios</string>
     <string name="equalizer_curve_lower">Bajar medios</string>
     <string name="equalizer_curve_reset">Restablecer tono</string>
+    <string name="glass_settings">Paneles de ajustes de cristal</string>
 </resources>

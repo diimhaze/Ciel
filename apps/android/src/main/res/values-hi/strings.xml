@@ -1757,4 +1757,5 @@
     <string name="equalizer_curve_higher">मध्य स्वर बढ़ाएँ</string>
     <string name="equalizer_curve_lower">मध्य स्वर घटाएँ</string>
     <string name="equalizer_curve_reset">टोन रीसेट करें</string>
+    <string name="glass_settings">ग्लास सेटिंग पैनल</string>
 </resources>

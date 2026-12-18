@@ -1701,4 +1701,5 @@
     <string name="equalizer_curve_higher">Alza i medi</string>
     <string name="equalizer_curve_lower">Abbassa i medi</string>
     <string name="equalizer_curve_reset">Reimposta tono</string>
+    <string name="glass_settings">Pannelli impostazioni in vetro</string>
 </resources>

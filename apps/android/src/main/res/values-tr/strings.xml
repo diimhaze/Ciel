@@ -1714,4 +1714,5 @@
     <string name="equalizer_curve_higher">Orta frekansları yükselt</string>
     <string name="equalizer_curve_lower">Orta frekansları düşür</string>
     <string name="equalizer_curve_reset">Tonu sıfırla</string>
+    <string name="glass_settings">Cam ayar panelleri</string>
 </resources>
