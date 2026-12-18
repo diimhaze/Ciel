@@ -682,6 +682,7 @@
     <string name="no_listening_history">nessuna cronologia di ascolto</string>
     <plurals name="listening_month_count">
         <item quantity="one">%1$d mese di ascolto</item>
+        <item quantity="many">%1$d mesi di ascolto</item>
         <item quantity="other">%1$d mesi di ascolto</item>
     </plurals>
     <string name="no_local_albums">Niente qui appartiene ancora a un album o playlist. Scarica un album o una playlist completa e apparirà qui.</string>

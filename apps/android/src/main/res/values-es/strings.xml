@@ -657,6 +657,7 @@
     <string name="no_listening_history">ningún historial de reproducción</string>
     <plurals name="listening_month_count">
         <item quantity="one">%1$d mes de reproducciones</item>
+        <item quantity="many">%1$d meses de reproducciones</item>
         <item quantity="other">%1$d meses de reproducciones</item>
     </plurals>
     <string name="no_local_albums">Todavía no hay archivos asociados a un álbum o playlist. Descarga un álbum o una playlist completa para que aparezca aquí.</string>

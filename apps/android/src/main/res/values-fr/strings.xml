@@ -645,6 +645,7 @@
     <string name="no_listening_history">aucun historique d\'écoute</string>
     <plurals name="listening_month_count">
         <item quantity="one">%1$d mois d\'écoute</item>
+        <item quantity="many">%1$d mois d\'écoute</item>
         <item quantity="other">%1$d mois d\'écoute</item>
     </plurals>
     <string name="no_local_albums">Rien ici n\'appartient encore à un album ou à une playlist. Téléchargez un album complet ou une playlist et il apparaîtra ici.</string>
