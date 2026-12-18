@@ -1160,6 +1160,7 @@
     <string name="song_already_in_playlist">Já está na playlist</string>
     <plurals name="add_to_playlists_count">
         <item quantity="one">Adicionar a %1$d playlist</item>
+        <item quantity="many">Adicionar a %1$d playlists</item>
         <item quantity="other">Adicionar a %1$d playlists</item>
     </plurals>
     <plurals name="added_to_playlists_notice">
