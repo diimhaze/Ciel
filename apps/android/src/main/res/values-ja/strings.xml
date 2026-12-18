@@ -1764,4 +1764,5 @@
     <string name="connect_addon_added">%1$s を追加しました</string>
     <string name="connect_addon_already">%1$s は既にあります</string>
     <string name="connect_addon_failed">%1$s を追加できませんでした</string>
+    <string name="connect_footer">同じ Wi-Fi または Ethernet、電話のホットスポット、USB テザリングで利用できます。ペア設定済み PC は再起動や IP 変更後も自動で再接続します。</string>
 </resources>

@@ -1795,4 +1795,5 @@
     <string name="connect_addon_added">%1$s ajouté</string>
     <string name="connect_addon_already">%1$s est déjà présent</string>
     <string name="connect_addon_failed">Impossible d’ajouter %1$s</string>
+    <string name="connect_footer">Fonctionne sur le même réseau Wi-Fi ou Ethernet, le point d’accès de ce téléphone et en partage USB. Un PC associé se reconnecte automatiquement après un redémarrage ou un changement d’adresse IP.</string>
 </resources>

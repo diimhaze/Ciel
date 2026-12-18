@@ -1799,4 +1799,5 @@
     <string name="connect_addon_added">%1$s adicionado</string>
     <string name="connect_addon_already">%1$s já está aqui</string>
     <string name="connect_addon_failed">Não foi possível adicionar %1$s</string>
+    <string name="connect_footer">Funciona na mesma rede Wi-Fi ou Ethernet, no hotspot do telefone e por USB. Um PC emparelhado se reconecta automaticamente após reiniciar ou mudar o IP.</string>
 </resources>

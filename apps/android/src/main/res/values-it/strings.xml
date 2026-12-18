@@ -1733,4 +1733,5 @@
     <string name="connect_addon_added">%1$s aggiunto</string>
     <string name="connect_addon_already">%1$s è già presente</string>
     <string name="connect_addon_failed">Impossibile aggiungere %1$s</string>
+    <string name="connect_footer">Funziona sulla stessa rete Wi-Fi o Ethernet, sull’hotspot del telefono e tramite tethering USB. Un PC associato si riconnette automaticamente dopo un riavvio o una modifica dell’IP.</string>
 </resources>

@@ -1763,4 +1763,5 @@
     <string name="connect_addon_added">%1$s ditambahkan</string>
     <string name="connect_addon_already">%1$s sudah ada</string>
     <string name="connect_addon_failed">Tidak dapat menambahkan %1$s</string>
+    <string name="connect_footer">Berfungsi di jaringan Wi-Fi atau Ethernet yang sama, hotspot ponsel ini, dan tethering USB. PC yang dipasangkan terhubung kembali otomatis setelah mulai ulang atau perubahan IP.</string>
 </resources>

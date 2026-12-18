@@ -1789,4 +1789,5 @@
     <string name="connect_addon_added">%1$s hinzugefügt</string>
     <string name="connect_addon_already">%1$s ist bereits vorhanden</string>
     <string name="connect_addon_failed">%1$s konnte nicht hinzugefügt werden</string>
+    <string name="connect_footer">Funktioniert im selben WLAN oder Ethernet-Netz, am Hotspot dieses Telefons und über USB-Tethering. Ein gekoppelter PC verbindet sich auch nach einem Neustart oder einer IP-Änderung automatisch erneut.</string>
 </resources>

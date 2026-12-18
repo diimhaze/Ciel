@@ -1746,4 +1746,5 @@
     <string name="connect_addon_added">%1$s eklendi</string>
     <string name="connect_addon_already">%1$s zaten burada</string>
     <string name="connect_addon_failed">%1$s eklenemedi</string>
+    <string name="connect_footer">Aynı Wi-Fi veya Ethernet ağında, telefonun erişim noktasında ve USB bağlantısında çalışır. Eşleşen PC yeniden başlatma veya IP değişiminden sonra otomatik bağlanır.</string>
 </resources>

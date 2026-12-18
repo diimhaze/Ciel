@@ -1769,4 +1769,5 @@
     <string name="connect_addon_added">เพิ่ม %1$s แล้ว</string>
     <string name="connect_addon_already">มี %1$s อยู่แล้ว</string>
     <string name="connect_addon_failed">เพิ่ม %1$s ไม่ได้</string>
+    <string name="connect_footer">ใช้งานได้บนเครือข่าย Wi-Fi หรือ Ethernet เดียวกัน ฮอตสปอตของโทรศัพท์ และ USB tethering PC ที่จับคู่จะเชื่อมต่อใหม่อัตโนมัติหลังรีสตาร์ตหรือเปลี่ยน IP</string>
 </resources>

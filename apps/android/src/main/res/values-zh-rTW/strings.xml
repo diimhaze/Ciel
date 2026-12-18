@@ -1763,4 +1763,5 @@
     <string name="connect_addon_added">已新增 %1$s</string>
     <string name="connect_addon_already">%1$s 已存在</string>
     <string name="connect_addon_failed">無法新增 %1$s</string>
+    <string name="connect_footer">可在同一 Wi-Fi 或乙太網路、手機熱點和 USB 網路共用下使用。已配對的電腦在重新啟動或 IP 位址變更後會自動重新連線。</string>
 </resources>

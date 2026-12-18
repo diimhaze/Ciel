@@ -1633,4 +1633,5 @@
     <string name="connect_addon_added">La till %1$s</string>
     <string name="connect_addon_already">%1$s finns redan här</string>
     <string name="connect_addon_failed">Kunde inte lägga till %1$s</string>
+    <string name="connect_footer">Fungerar på samma Wi-Fi- eller Ethernet-nätverk, telefonens hotspot och via USB. En parkopplad dator återansluter automatiskt efter omstart eller IP-byte.</string>
 </resources>
