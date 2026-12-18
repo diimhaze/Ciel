@@ -10,7 +10,7 @@
     <string name="connect_subtitle">Play through Ciel for desktop using Wi-Fi, hotspot or USB.</string>
     <string name="connect_off">Disabled</string>
     <string name="connect_connected_to">Linked to %1$s</string>
-    <string name="connect_paired_count">%1$d paired devices</string>
+    <string name="connect_paired_count">Paired devices: %1$d</string>
     <string name="connect_visible">Allow PC discovery</string>
     <string name="connect_visible_subtitle">Let Ciel on this network discover this device. Only paired PCs can control playback.</string>
     <string name="connect_this_phone">Device name</string>

@@ -1747,7 +1747,7 @@
     <string name="connect_subtitle">Wi-Fi、ホットスポット、USB でデスクトップ版 Ciel から再生します。</string>
     <string name="connect_off">無効</string>
     <string name="connect_connected_to">%1$s に接続済み</string>
-    <string name="connect_paired_count">%1$d 台のペア設定済み端末</string>
+    <string name="connect_paired_count">ペア設定済み端末: %1$d</string>
     <string name="connect_visible">PC からの検出を許可</string>
     <string name="connect_visible_subtitle">同じネットワーク上の Ciel にこの端末の検出を許可します。再生を操作できるのはペア設定済み PC のみです。</string>
     <string name="connect_this_phone">端末名</string>

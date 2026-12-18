@@ -1802,7 +1802,7 @@
     <string name="connect_subtitle">Reproduza no Ciel para desktop por Wi-Fi, hotspot ou USB.</string>
     <string name="connect_off">Desativado</string>
     <string name="connect_connected_to">Ligado a %1$s</string>
-    <string name="connect_paired_count">%1$d dispositivos emparelhados</string>
+    <string name="connect_paired_count">Dispositivos emparelhados: %1$d</string>
     <string name="connect_visible">Permitir descoberta pelo PC</string>
     <string name="connect_visible_subtitle">Permita que o Ciel nesta rede descubra este dispositivo. Apenas PCs emparelhados podem controlar a reprodução.</string>
     <string name="connect_this_phone">Nome do dispositivo</string>

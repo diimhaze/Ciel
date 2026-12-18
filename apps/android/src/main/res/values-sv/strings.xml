@@ -1616,7 +1616,7 @@
     <string name="connect_subtitle">Spela via Ciel för dator med Wi-Fi, hotspot eller USB.</string>
     <string name="connect_off">Inaktiverad</string>
     <string name="connect_connected_to">Länkad till %1$s</string>
-    <string name="connect_paired_count">%1$d parkopplade enheter</string>
+    <string name="connect_paired_count">Parkopplade enheter: %1$d</string>
     <string name="connect_visible">Tillåt PC-upptäckt</string>
     <string name="connect_visible_subtitle">Låt Ciel i detta nätverk upptäcka enheten. Endast parkopplade datorer kan styra uppspelningen.</string>
     <string name="connect_this_phone">Enhetsnamn</string>

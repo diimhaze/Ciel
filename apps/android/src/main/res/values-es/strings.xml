@@ -1769,7 +1769,7 @@
     <string name="connect_subtitle">Reproduce en Ciel para escritorio por Wi-Fi, punto de acceso o USB.</string>
     <string name="connect_off">Desactivado</string>
     <string name="connect_connected_to">Vinculado a %1$s</string>
-    <string name="connect_paired_count">%1$d dispositivos vinculados</string>
+    <string name="connect_paired_count">Dispositivos vinculados: %1$d</string>
     <string name="connect_visible">Permitir detección del PC</string>
     <string name="connect_visible_subtitle">Permite que Ciel en esta red detecte este dispositivo. Solo los PC vinculados pueden controlar la reproducción.</string>
     <string name="connect_this_phone">Nombre del dispositivo</string>

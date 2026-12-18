@@ -1746,7 +1746,7 @@
     <string name="connect_subtitle">Putar melalui Ciel untuk desktop dengan Wi-Fi, hotspot, atau USB.</string>
     <string name="connect_off">Nonaktif</string>
     <string name="connect_connected_to">Terhubung ke %1$s</string>
-    <string name="connect_paired_count">%1$d perangkat terpasang</string>
+    <string name="connect_paired_count">Perangkat terpasang: %1$d</string>
     <string name="connect_visible">Izinkan penemuan PC</string>
     <string name="connect_visible_subtitle">Izinkan Ciel di jaringan ini menemukan perangkat ini. Hanya PC yang dipasangkan dapat mengontrol pemutaran.</string>
     <string name="connect_this_phone">Nama perangkat</string>
