@@ -1749,4 +1749,5 @@
     <string name="content_countries_auto">Geräteregion verwenden</string>
     <string name="content_countries_description">Wähle Länder für Start und Entdecken. Das erste Land bestimmt auch die Region für andere Musikanfragen.</string>
     <string name="content_countries_search">Länder suchen</string>
+    <string name="content_countries_cancel">Abbrechen</string>
 </resources>

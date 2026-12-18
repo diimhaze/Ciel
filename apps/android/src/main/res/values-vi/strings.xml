@@ -1664,4 +1664,5 @@
     <string name="content_countries_auto">Dùng khu vực của thiết bị</string>
     <string name="content_countries_description">Chọn quốc gia cho Trang chủ và Khám phá. Quốc gia đầu tiên cũng đặt khu vực cho các yêu cầu nhạc khác.</string>
     <string name="content_countries_search">Tìm quốc gia</string>
+    <string name="content_countries_cancel">Hủy</string>
 </resources>

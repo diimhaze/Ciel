@@ -1723,4 +1723,5 @@
     <string name="content_countries_auto">使用设备地区</string>
     <string name="content_countries_description">选择首页和探索的国家。第一个国家也会设置其他音乐请求的地区。</string>
     <string name="content_countries_search">搜索国家</string>
+    <string name="content_countries_cancel">取消</string>
 </resources>

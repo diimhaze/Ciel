@@ -1779,4 +1779,5 @@
     <string name="content_countries_auto">שימוש באזור המכשיר</string>
     <string name="content_countries_description">בחרו מדינות עבור הבית וגילוי. המדינה הראשונה קובעת גם את האזור לבקשות מוזיקה אחרות.</string>
     <string name="content_countries_search">חיפוש מדינות</string>
+    <string name="content_countries_cancel">ביטול</string>
 </resources>

@@ -1729,4 +1729,5 @@
     <string name="content_countries_auto">ใช้ภูมิภาคของอุปกรณ์</string>
     <string name="content_countries_description">เลือกประเทศสำหรับหน้าหลักและสำรวจ ประเทศแรกยังกำหนดภูมิภาคสำหรับคำขอเพลงอื่นด้วย</string>
     <string name="content_countries_search">ค้นหาประเทศ</string>
+    <string name="content_countries_cancel">ยกเลิก</string>
 </resources>

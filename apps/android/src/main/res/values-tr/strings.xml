@@ -1706,4 +1706,5 @@
     <string name="content_countries_auto">Cihaz bölgesini kullan</string>
     <string name="content_countries_description">Ana Sayfa ve Keşfet için ülkeleri seçin. İlk ülke diğer müzik isteklerinin bölgesini de belirler.</string>
     <string name="content_countries_search">Ülke ara</string>
+    <string name="content_countries_cancel">İptal</string>
 </resources>
