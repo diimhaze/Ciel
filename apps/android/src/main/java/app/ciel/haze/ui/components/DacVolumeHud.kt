@@ -123,7 +123,7 @@ fun DacVolumeHud(hazeState: HazeState) {
     val haptics = LocalHapticFeedback.current
     val scope = rememberCoroutineScope()
     val density = LocalDensity.current
-    val screenHeight = LocalConfiguration.current.screenHeightDp.dp
+    val screenHeight = app.ciel.haze.ui.components.windowHeight()
 
     var present by remember { mutableStateOf(false) }
     var dragging by remember { mutableStateOf(false) }
