@@ -446,6 +446,7 @@ private fun ColumnScope.Leaderboard(
     circular: Boolean,
 ) {
     val context = LocalContext.current
+    val resources = LocalResources.current
     val lead = rows.firstOrNull() ?: return
     val shape = if (circular) CircleShape else RoundedCornerShape(10.dp)
     Headline(headline)
@@ -475,7 +476,7 @@ private fun ColumnScope.Leaderboard(
             }
             Spacer(Modifier.height(4.dp))
             Text(
-                text = "${formatListening(context, lead.ms)} · " + context.resources.getQuantityString(
+                text = "${formatListening(context, lead.ms)} · " + resources.getQuantityString(
                     R.plurals.replay_play_count,
                     lead.plays,
                     grouped(lead.plays.toLong()),
