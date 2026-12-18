@@ -1844,4 +1844,5 @@
     <string name="connect_addons_on">Dodatki na %1$s</string>
     <string name="connect_addon_add">Dodaj dodatek</string>
     <string name="connect_addon_added_short">Dodano</string>
+    <string name="connect_addon_added">Dodano %1$s</string>
 </resources>

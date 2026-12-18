@@ -1730,4 +1730,5 @@
     <string name="connect_addons_on">Componenti aggiuntivi su %1$s</string>
     <string name="connect_addon_add">Aggiungi componente</string>
     <string name="connect_addon_added_short">Aggiunto</string>
+    <string name="connect_addon_added">%1$s aggiunto</string>
 </resources>

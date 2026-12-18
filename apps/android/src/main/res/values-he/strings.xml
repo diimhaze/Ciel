@@ -1816,4 +1816,5 @@
     <string name="connect_addons_on">תוספים ב־%1$s</string>
     <string name="connect_addon_add">הוספת תוסף</string>
     <string name="connect_addon_added_short">נוסף</string>
+    <string name="connect_addon_added">%1$s נוסף</string>
 </resources>

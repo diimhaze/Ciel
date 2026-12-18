@@ -1786,4 +1786,5 @@
     <string name="connect_addons_on">Add-ons auf %1$s</string>
     <string name="connect_addon_add">Add-on hinzufügen</string>
     <string name="connect_addon_added_short">Hinzugefügt</string>
+    <string name="connect_addon_added">%1$s hinzugefügt</string>
 </resources>
