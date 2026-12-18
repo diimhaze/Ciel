@@ -333,8 +333,10 @@ object PlaylistSync {
         )
         return builder(context)
             .setContentTitle(context.getString(R.string.playlist_sync_ask_title, playlist, count))
-            .setContentText(context.getString(R.string.playlist_sync_ask_text))
-            .setContentIntent(approve)
+            .addAction(0, context.getString(R.string.save), approve)
+            .setContentIntent(context.packageManager.getLaunchIntentForPackage(context.packageName)?.let {
+                PendingIntent.getActivity(context, id, it, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
+            })
             .build()
     }
 
