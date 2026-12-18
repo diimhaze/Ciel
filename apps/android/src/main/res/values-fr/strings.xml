@@ -1752,4 +1752,5 @@
     <string name="mini_player_previous">Bouton précédent dans la barre de lecture</string>
     <string name="mini_player_previous_subtitle">Ajoute un bouton précédent avant lecture dans la barre au-dessus des onglets</string>
     <string name="content_countries">Pays du fil</string>
+    <string name="content_countries_auto">Utiliser la région de l’appareil</string>
 </resources>

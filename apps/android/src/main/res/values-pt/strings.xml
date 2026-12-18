@@ -1756,4 +1756,5 @@
     <string name="mini_player_previous">Botão anterior na barra de reprodução</string>
     <string name="mini_player_previous_subtitle">Adiciona um botão anterior antes de reproduzir na barra acima das abas</string>
     <string name="content_countries">Países do feed</string>
+    <string name="content_countries_auto">Usar região do dispositivo</string>
 </resources>

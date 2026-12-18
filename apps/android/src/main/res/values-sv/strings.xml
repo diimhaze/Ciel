@@ -1590,4 +1590,5 @@
     <string name="mini_player_previous">Föregående-knapp i uppspelningsfältet</string>
     <string name="mini_player_previous_subtitle">Lägger till en föregående-knapp före spela i fältet ovanför flikarna</string>
     <string name="content_countries">Flödesländer</string>
+    <string name="content_countries_auto">Använd enhetens region</string>
 </resources>

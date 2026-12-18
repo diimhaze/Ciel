@@ -1746,4 +1746,5 @@
     <string name="mini_player_previous">प्लेबैक बार में पिछला बटन</string>
     <string name="mini_player_previous_subtitle">टैब के ऊपर बार में प्ले से पहले पिछला बटन जोड़ता है</string>
     <string name="content_countries">फ़ीड के देश</string>
+    <string name="content_countries_auto">डिवाइस का क्षेत्र इस्तेमाल करें</string>
 </resources>

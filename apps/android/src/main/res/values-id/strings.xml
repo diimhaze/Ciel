@@ -1720,4 +1720,5 @@
     <string name="mini_player_previous">Tombol sebelumnya di bilah pemutaran</string>
     <string name="mini_player_previous_subtitle">Menambahkan tombol sebelumnya sebelum putar di bilah di atas tab</string>
     <string name="content_countries">Negara feed</string>
+    <string name="content_countries_auto">Gunakan wilayah perangkat</string>
 </resources>

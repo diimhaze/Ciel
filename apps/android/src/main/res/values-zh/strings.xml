@@ -1720,4 +1720,5 @@
     <string name="mini_player_previous">播放栏中的上一首按钮</string>
     <string name="mini_player_previous_subtitle">在标签上方的栏中，在播放按钮前添加上一首按钮</string>
     <string name="content_countries">内容地区</string>
+    <string name="content_countries_auto">使用设备地区</string>
 </resources>

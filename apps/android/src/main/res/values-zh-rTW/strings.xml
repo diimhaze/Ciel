@@ -1720,4 +1720,5 @@
     <string name="mini_player_previous">播放列中的上一首按鈕</string>
     <string name="mini_player_previous_subtitle">在分頁上方的列中，在播放按鈕前加入上一首按鈕</string>
     <string name="content_countries">內容地區</string>
+    <string name="content_countries_auto">使用裝置地區</string>
 </resources>

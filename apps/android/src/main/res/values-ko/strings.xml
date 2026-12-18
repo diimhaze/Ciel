@@ -1580,4 +1580,5 @@
     <string name="mini_player_previous">재생 바의 이전 곡 버튼</string>
     <string name="mini_player_previous_subtitle">탭 위의 바에서 재생 버튼 앞에 이전 곡 버튼을 추가합니다</string>
     <string name="content_countries">피드 국가</string>
+    <string name="content_countries_auto">기기 지역 사용</string>
 </resources>

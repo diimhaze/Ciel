@@ -1804,4 +1804,5 @@
     <string name="mini_player_previous">Przycisk poprzedni na pasku odtwarzania</string>
     <string name="mini_player_previous_subtitle">Dodaje przycisk poprzedni przed przyciskiem odtwarzania na pasku nad kartami</string>
     <string name="content_countries">Kraje kanału</string>
+    <string name="content_countries_auto">Użyj regionu urządzenia</string>
 </resources>
