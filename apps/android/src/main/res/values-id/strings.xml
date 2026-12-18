@@ -1749,4 +1749,5 @@
     <string name="connect_paired_count">%1$d perangkat terpasang</string>
     <string name="connect_visible">Izinkan penemuan PC</string>
     <string name="connect_visible_subtitle">Izinkan Ciel di jaringan ini menemukan perangkat ini. Hanya PC yang dipasangkan dapat mengontrol pemutaran.</string>
+    <string name="connect_this_phone">Nama perangkat</string>
 </resources>

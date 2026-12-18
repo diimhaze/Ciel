@@ -1775,4 +1775,5 @@
     <string name="connect_paired_count">%1$d पेयर किए गए डिवाइस</string>
     <string name="connect_visible">PC को खोजने दें</string>
     <string name="connect_visible_subtitle">इस नेटवर्क पर Ciel को यह डिवाइस खोजने दें। केवल पेयर किए गए PC प्लेबैक नियंत्रित कर सकते हैं।</string>
+    <string name="connect_this_phone">डिवाइस का नाम</string>
 </resources>

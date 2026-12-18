@@ -1749,4 +1749,5 @@
     <string name="connect_paired_count">%1$d 台已配對裝置</string>
     <string name="connect_visible">允許電腦探索</string>
     <string name="connect_visible_subtitle">允許此網路上的 Ciel 探索此裝置。只有已配對的電腦可以控制播放。</string>
+    <string name="connect_this_phone">裝置名稱</string>
 </resources>

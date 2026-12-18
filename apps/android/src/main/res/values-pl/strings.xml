@@ -1833,4 +1833,5 @@
     <string name="connect_paired_count">Sparowane urządzenia: %1$d</string>
     <string name="connect_visible">Zezwalaj na wykrywanie PC</string>
     <string name="connect_visible_subtitle">Pozwól Ciel w tej sieci wykryć urządzenie. Tylko sparowane komputery mogą sterować odtwarzaniem.</string>
+    <string name="connect_this_phone">Nazwa urządzenia</string>
 </resources>

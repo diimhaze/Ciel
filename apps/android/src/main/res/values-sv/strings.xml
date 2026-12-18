@@ -1619,4 +1619,5 @@
     <string name="connect_paired_count">%1$d parkopplade enheter</string>
     <string name="connect_visible">Tillåt PC-upptäckt</string>
     <string name="connect_visible_subtitle">Låt Ciel i detta nätverk upptäcka enheten. Endast parkopplade datorer kan styra uppspelningen.</string>
+    <string name="connect_this_phone">Enhetsnamn</string>
 </resources>
