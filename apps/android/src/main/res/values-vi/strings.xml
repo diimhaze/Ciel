@@ -1632,7 +1632,7 @@
     <string name="yby_end_year">Năm kết thúc: %1$d</string>
     <string name="yby_per_year">Số bài mỗi năm: %1$d</string>
     <string name="yby_genre_hint">Thể loại, ngôn ngữ hoặc nghệ sĩ (không bắt buộc)</string>
-    <string name="yby_summary">%1$d năm · %2$d bài mỗi năm · mỗi năm một bài thắng</string>
+    <string name="yby_summary">Năm: %1$d · Bài mỗi năm: %2$d · Một bài thắng mỗi năm</string>
     <string name="yby_start">Bắt đầu thử thách</string>
     <string name="yby_progress">Năm: %1$d/%2$d</string>
     <string name="yby_not_selected">Chưa chọn</string>

@@ -1697,7 +1697,7 @@
     <string name="yby_end_year">ปีสุดท้าย: %1$d</string>
     <string name="yby_per_year">เพลงต่อปี: %1$d</string>
     <string name="yby_genre_hint">แนวเพลง ภาษา หรือศิลปิน (ไม่บังคับ)</string>
-    <string name="yby_summary">%1$d ปี · ปีละ %2$d เพลง · ปีละหนึ่งผู้ชนะ</string>
+    <string name="yby_summary">ปี: %1$d · เพลงต่อปี: %2$d · ผู้ชนะหนึ่งเพลงต่อปี</string>
     <string name="yby_start">เริ่มชาเลนจ์</string>
     <string name="yby_progress">ปี: %1$d/%2$d</string>
     <string name="yby_not_selected">ยังไม่ได้เลือก</string>

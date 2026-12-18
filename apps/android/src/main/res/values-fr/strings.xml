@@ -1743,7 +1743,7 @@
     <string name="yby_end_year">Année de fin : %1$d</string>
     <string name="yby_per_year">Chansons par année : %1$d</string>
     <string name="yby_genre_hint">Genre, langue ou artiste (facultatif)</string>
-    <string name="yby_summary">%1$d ans · %2$d chansons par année · une gagnante chacune</string>
+    <string name="yby_summary">Années: %1$d · Titres par année: %2$d · Un gagnant par année</string>
     <string name="yby_start">Lancer le défi</string>
     <string name="yby_progress">Années: %1$d/%2$d</string>
     <string name="yby_not_selected">Pas encore choisie</string>

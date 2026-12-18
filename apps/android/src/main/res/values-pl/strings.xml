@@ -1775,7 +1775,7 @@
     <string name="yby_end_year">Rok końcowy: %1$d</string>
     <string name="yby_per_year">Utwory na rok: %1$d</string>
     <string name="yby_genre_hint">Gatunek, język lub wykonawca (opcjonalnie)</string>
-    <string name="yby_summary">Lata: %1$d · %2$d utworów na rok · jeden zwycięzca na rok</string>
+    <string name="yby_summary">Lata: %1$d · Utwory na rok: %2$d · Jeden zwycięzca na rok</string>
     <string name="yby_start">Rozpocznij wyzwanie</string>
     <string name="yby_progress">Lata: %1$d/%2$d</string>
     <string name="yby_not_selected">Jeszcze nie wybrano</string>

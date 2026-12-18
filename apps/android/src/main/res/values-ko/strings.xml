@@ -1551,7 +1551,7 @@
     <string name="yby_end_year">종료 연도: %1$d</string>
     <string name="yby_per_year">연도별 곡 수: %1$d</string>
     <string name="yby_genre_hint">장르, 언어 또는 아티스트(선택)</string>
-    <string name="yby_summary">%1$d년 · 연도별 %2$d곡 · 연도마다 한 곡</string>
+    <string name="yby_summary">연도: %1$d · 연도별 곡: %2$d · 연도별 한 곡 선정</string>
     <string name="yby_start">챌린지 시작</string>
     <string name="yby_progress">연도: %1$d/%2$d</string>
     <string name="yby_not_selected">아직 선택 안 함</string>

@@ -1691,7 +1691,7 @@
     <string name="yby_end_year">Tahun akhir: %1$d</string>
     <string name="yby_per_year">Lagu per tahun: %1$d</string>
     <string name="yby_genre_hint">Genre, bahasa, atau artis (opsional)</string>
-    <string name="yby_summary">%1$d tahun · %2$d lagu per tahun · satu pemenang per tahun</string>
+    <string name="yby_summary">Tahun: %1$d · Lagu per tahun: %2$d · Satu pemenang per tahun</string>
     <string name="yby_start">Mulai tantangan</string>
     <string name="yby_progress">Tahun: %1$d/%2$d</string>
     <string name="yby_not_selected">Belum dipilih</string>

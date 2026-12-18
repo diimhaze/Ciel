@@ -1747,7 +1747,7 @@
     <string name="yby_end_year">שנת סיום: %1$d</string>
     <string name="yby_per_year">שירים לכל שנה: %1$d</string>
     <string name="yby_genre_hint">ז\'אנר, שפה או אמן (לא חובה)</string>
-    <string name="yby_summary">%1$d שנים · %2$d שירים לשנה · זוכה אחד לכל שנה</string>
+    <string name="yby_summary">שנים: %1$d · שירים לשנה: %2$d · זוכה אחד לשנה</string>
     <string name="yby_start">התחלת האתגר</string>
     <string name="yby_progress">שנים: %1$d/%2$d</string>
     <string name="yby_not_selected">עדיין לא נבחר</string>

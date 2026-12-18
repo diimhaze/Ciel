@@ -1574,7 +1574,7 @@
     <string name="yby_end_year">Ending year: %1$d</string>
     <string name="yby_per_year">Songs per year: %1$d</string>
     <string name="yby_genre_hint">Genre, language or artist (optional)</string>
-    <string name="yby_summary">%1$d years · %2$d songs per year · one winner each</string>
+    <string name="yby_summary">Years: %1$d · Songs per year: %2$d · One winner per year</string>
     <string name="yby_start">Start challenge</string>
     <string name="yby_progress">Years: %1$d/%2$d</string>
     <string name="yby_not_selected">Not selected yet</string>

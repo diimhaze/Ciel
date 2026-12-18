@@ -1747,7 +1747,7 @@
     <string name="yby_end_year">Ano final: %1$d</string>
     <string name="yby_per_year">Músicas por ano: %1$d</string>
     <string name="yby_genre_hint">Gênero, idioma ou artista (opcional)</string>
-    <string name="yby_summary">%1$d anos · %2$d músicas por ano · uma vencedora por ano</string>
+    <string name="yby_summary">Anos: %1$d · Músicas por ano: %2$d · Uma vencedora por ano</string>
     <string name="yby_start">Começar desafio</string>
     <string name="yby_progress">Anos: %1$d/%2$d</string>
     <string name="yby_not_selected">Ainda não escolhida</string>

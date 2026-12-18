@@ -1756,7 +1756,7 @@
     <string name="yby_end_year">Конечный год: %1$d</string>
     <string name="yby_per_year">Песен на год: %1$d</string>
     <string name="yby_genre_hint">Жанр, язык или исполнитель (необязательно)</string>
-    <string name="yby_summary">Лет: %1$d · %2$d песен на год · один победитель на год</string>
+    <string name="yby_summary">Годы: %1$d · Песни в год: %2$d · Один победитель в год</string>
     <string name="yby_start">Начать испытание</string>
     <string name="yby_progress">Годы: %1$d/%2$d</string>
     <string name="yby_not_selected">Ещё не выбрано</string>

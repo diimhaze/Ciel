@@ -1691,7 +1691,7 @@
     <string name="yby_end_year">結束年份：%1$d</string>
     <string name="yby_per_year">每年歌曲數：%1$d</string>
     <string name="yby_genre_hint">曲風、語言或藝人（選填）</string>
-    <string name="yby_summary">%1$d 年 · 每年 %2$d 首 · 每年一首獲選</string>
+    <string name="yby_summary">年份: %1$d · 每年歌曲: %2$d · 每年一位獲勝者</string>
     <string name="yby_start">開始挑戰</string>
     <string name="yby_progress">年份: %1$d/%2$d</string>
     <string name="yby_not_selected">尚未選擇</string>

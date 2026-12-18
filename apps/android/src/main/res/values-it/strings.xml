@@ -1681,7 +1681,7 @@
     <string name="yby_end_year">Anno di fine: %1$d</string>
     <string name="yby_per_year">Brani per anno: %1$d</string>
     <string name="yby_genre_hint">Genere, lingua o artista (facoltativo)</string>
-    <string name="yby_summary">%1$d anni · %2$d brani per anno · una vincitrice ciascuno</string>
+    <string name="yby_summary">Anni: %1$d · Brani per anno: %2$d · Un vincitore per anno</string>
     <string name="yby_start">Inizia la sfida</string>
     <string name="yby_progress">Anni: %1$d/%2$d</string>
     <string name="yby_not_selected">Non ancora scelta</string>

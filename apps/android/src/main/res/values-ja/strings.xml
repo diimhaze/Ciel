@@ -1692,7 +1692,7 @@
     <string name="yby_end_year">終了年: %1$d</string>
     <string name="yby_per_year">1年あたりの曲数: %1$d</string>
     <string name="yby_genre_hint">ジャンル、言語、アーティスト(任意)</string>
-    <string name="yby_summary">%1$d年 · 1年あたり%2$d曲 · 各年1曲</string>
+    <string name="yby_summary">年: %1$d · 年ごとの曲: %2$d · 年ごとに1曲を選出</string>
     <string name="yby_start">チャレンジを始める</string>
     <string name="yby_progress">年: %1$d/%2$d</string>
     <string name="yby_not_selected">未選択</string>
