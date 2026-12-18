@@ -1605,4 +1605,5 @@
     <string name="glass_settings_summary">Använd arkens glasbakgrund för inställningar och deras sidor.</string>
     <string name="live_background">Animerad bakgrund</string>
     <string name="live_background_subtitle">Visa Ciels animation bakom gränssnittet.</string>
+    <string name="connect_track_not_portable">Det här spåret kan inte spelas på %1$s</string>
 </resources>

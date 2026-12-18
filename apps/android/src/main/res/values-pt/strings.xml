@@ -1771,4 +1771,5 @@
     <string name="glass_settings_summary">Usar o fundo de vidro das folhas nas configurações e suas páginas.</string>
     <string name="live_background">Fundo animado</string>
     <string name="live_background_subtitle">Mostrar a animação do Ciel atrás da interface.</string>
+    <string name="connect_track_not_portable">Esta faixa não pode tocar em %1$s</string>
 </resources>

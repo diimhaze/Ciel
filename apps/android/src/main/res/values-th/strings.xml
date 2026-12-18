@@ -1741,4 +1741,5 @@
     <string name="glass_settings_summary">ใช้พื้นหลังกระจกของแผ่นในหน้าการตั้งค่าและหน้าย่อย</string>
     <string name="live_background">พื้นหลังเคลื่อนไหว</string>
     <string name="live_background_subtitle">แสดงภาพเคลื่อนไหว Ciel ด้านหลังอินเทอร์เฟซ</string>
+    <string name="connect_track_not_portable">ไม่สามารถเล่นแทร็กนี้บน %1$s</string>
 </resources>

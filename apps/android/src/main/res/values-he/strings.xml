@@ -1791,4 +1791,5 @@
     <string name="glass_settings_summary">שימוש ברקע הזכוכית של החלוניות בהגדרות ובעמודים שלהן.</string>
     <string name="live_background">רקע מונפש</string>
     <string name="live_background_subtitle">הצגת הנפשת Ciel מאחורי הממשק.</string>
+    <string name="connect_track_not_portable">לא ניתן לנגן את הרצועה ב־%1$s</string>
 </resources>

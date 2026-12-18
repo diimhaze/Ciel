@@ -1735,4 +1735,5 @@
     <string name="glass_settings_summary">Gunakan latar kaca lembaran untuk Pengaturan dan halamannya.</string>
     <string name="live_background">Latar animasi</string>
     <string name="live_background_subtitle">Tampilkan animasi Ciel di belakang antarmuka.</string>
+    <string name="connect_track_not_portable">Lagu ini tidak dapat diputar di %1$s</string>
 </resources>

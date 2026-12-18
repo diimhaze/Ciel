@@ -1738,4 +1738,5 @@
     <string name="glass_settings_summary">Usar el fondo de cristal de las hojas en Ajustes y sus páginas.</string>
     <string name="live_background">Fondo animado</string>
     <string name="live_background_subtitle">Mostrar la animación de Ciel detrás de la interfaz.</string>
+    <string name="connect_track_not_portable">Esta pista no se puede reproducir en %1$s</string>
 </resources>

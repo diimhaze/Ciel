@@ -1761,4 +1761,5 @@
     <string name="glass_settings_summary">Glas-Hintergrund der Blätter für Einstellungen und ihre Seiten verwenden.</string>
     <string name="live_background">Animierter Hintergrund</string>
     <string name="live_background_subtitle">Ciel-Animation hinter der Oberfläche anzeigen.</string>
+    <string name="connect_track_not_portable">Dieser Titel kann auf %1$s nicht abgespielt werden</string>
 </resources>

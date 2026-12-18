@@ -1718,4 +1718,5 @@
     <string name="glass_settings_summary">Ayarlar ve sayfalarında sayfa panellerinin cam arka planını kullan.</string>
     <string name="live_background">Hareketli arka plan</string>
     <string name="live_background_subtitle">Ciel animasyonunu arayüzün arkasında göster.</string>
+    <string name="connect_track_not_portable">Bu parça %1$s üzerinde çalınamıyor</string>
 </resources>
