@@ -239,7 +239,7 @@ private fun ReorderableHomeSectionList(
         }
     }
 
-    val screenHeight = LocalConfiguration.current.screenHeightDp.dp
+    val screenHeight = app.ciel.haze.ui.components.windowHeight()
     val dynamicMaxHeight = (screenHeight * 0.42f).coerceIn(180.dp, HOME_SECTIONS_MAX_HEIGHT)
 
     Column(
