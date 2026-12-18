@@ -1737,4 +1737,5 @@
     <string name="live_background_subtitle">Tampilkan animasi Ciel di belakang antarmuka.</string>
     <string name="connect_track_not_portable">Lagu ini tidak dapat diputar di %1$s</string>
     <string name="connect_now_playing_here">Diputar secara lokal dari %1$s</string>
+    <string name="connect_pair_title">Pasangkan dengan %1$s?</string>
 </resources>

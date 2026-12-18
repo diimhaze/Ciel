@@ -1737,4 +1737,5 @@
     <string name="live_background_subtitle">在界面后方显示 Ciel 动画。</string>
     <string name="connect_track_not_portable">此曲目无法在 %1$s 上播放</string>
     <string name="connect_now_playing_here">正在从 %1$s 本地播放</string>
+    <string name="connect_pair_title">与 %1$s 配对？</string>
 </resources>

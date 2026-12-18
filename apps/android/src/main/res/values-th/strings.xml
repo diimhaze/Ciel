@@ -1743,4 +1743,5 @@
     <string name="live_background_subtitle">แสดงภาพเคลื่อนไหว Ciel ด้านหลังอินเทอร์เฟซ</string>
     <string name="connect_track_not_portable">ไม่สามารถเล่นแทร็กนี้บน %1$s</string>
     <string name="connect_now_playing_here">กำลังเล่นในเครื่องจาก %1$s</string>
+    <string name="connect_pair_title">จับคู่กับ %1$s หรือไม่</string>
 </resources>

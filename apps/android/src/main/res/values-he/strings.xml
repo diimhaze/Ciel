@@ -1793,4 +1793,5 @@
     <string name="live_background_subtitle">הצגת הנפשת Ciel מאחורי הממשק.</string>
     <string name="connect_track_not_portable">לא ניתן לנגן את הרצועה ב־%1$s</string>
     <string name="connect_now_playing_here">מתנגן מקומית מתוך %1$s</string>
+    <string name="connect_pair_title">לשייך ל־%1$s?</string>
 </resources>

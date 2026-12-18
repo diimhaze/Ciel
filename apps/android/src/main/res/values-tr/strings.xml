@@ -1720,4 +1720,5 @@
     <string name="live_background_subtitle">Ciel animasyonunu arayüzün arkasında göster.</string>
     <string name="connect_track_not_portable">Bu parça %1$s üzerinde çalınamıyor</string>
     <string name="connect_now_playing_here">%1$s kaynağından yerel olarak çalınıyor</string>
+    <string name="connect_pair_title">%1$s ile eşleştirilsin mi?</string>
 </resources>
