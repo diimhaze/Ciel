@@ -1774,4 +1774,5 @@
     <string name="connect_connected_to">Mit %1$s verbunden</string>
     <string name="connect_paired_count">%1$d gekoppelte Geräte</string>
     <string name="connect_visible">PC-Erkennung erlauben</string>
+    <string name="connect_visible_subtitle">Ciel in diesem Netzwerk darf dieses Gerät erkennen. Nur gekoppelte PCs können die Wiedergabe steuern.</string>
 </resources>

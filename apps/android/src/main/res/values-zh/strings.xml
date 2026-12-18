@@ -1748,4 +1748,5 @@
     <string name="connect_connected_to">已连接到 %1$s</string>
     <string name="connect_paired_count">%1$d 台已配对设备</string>
     <string name="connect_visible">允许电脑发现</string>
+    <string name="connect_visible_subtitle">允许此网络上的 Ciel 发现此设备。只有已配对的电脑可以控制播放。</string>
 </resources>

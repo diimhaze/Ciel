@@ -1813,4 +1813,5 @@
     <string name="connect_connected_to">Связано с %1$s</string>
     <string name="connect_paired_count">Сопряжённые устройства: %1$d</string>
     <string name="connect_visible">Разрешить обнаружение с ПК</string>
+    <string name="connect_visible_subtitle">Разрешить Ciel в этой сети обнаруживать устройство. Управлять воспроизведением могут только сопряжённые ПК.</string>
 </resources>

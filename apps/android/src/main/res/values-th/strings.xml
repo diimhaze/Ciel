@@ -1754,4 +1754,5 @@
     <string name="connect_connected_to">เชื่อมโยงกับ %1$s</string>
     <string name="connect_paired_count">อุปกรณ์ที่จับคู่ %1$d เครื่อง</string>
     <string name="connect_visible">อนุญาตให้ PC ค้นพบ</string>
+    <string name="connect_visible_subtitle">อนุญาตให้ Ciel ในเครือข่ายนี้ค้นพบอุปกรณ์นี้ เฉพาะ PC ที่จับคู่แล้วเท่านั้นที่ควบคุมการเล่นได้</string>
 </resources>

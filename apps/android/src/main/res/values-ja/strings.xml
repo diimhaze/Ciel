@@ -1749,4 +1749,5 @@
     <string name="connect_connected_to">%1$s に接続済み</string>
     <string name="connect_paired_count">%1$d 台のペア設定済み端末</string>
     <string name="connect_visible">PC からの検出を許可</string>
+    <string name="connect_visible_subtitle">同じネットワーク上の Ciel にこの端末の検出を許可します。再生を操作できるのはペア設定済み PC のみです。</string>
 </resources>

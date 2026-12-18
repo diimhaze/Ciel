@@ -1784,4 +1784,5 @@
     <string name="connect_connected_to">Ligado a %1$s</string>
     <string name="connect_paired_count">%1$d dispositivos emparelhados</string>
     <string name="connect_visible">Permitir descoberta pelo PC</string>
+    <string name="connect_visible_subtitle">Permita que o Ciel nesta rede descubra este dispositivo. Apenas PCs emparelhados podem controlar a reprodução.</string>
 </resources>
