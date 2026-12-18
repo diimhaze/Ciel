@@ -1830,4 +1830,5 @@
     <string name="connect_subtitle">Odtwarzaj w Ciel na komputerze przez Wi-Fi, hotspot lub USB.</string>
     <string name="connect_off">Wyłączone</string>
     <string name="connect_connected_to">Połączono z %1$s</string>
+    <string name="connect_paired_count">Sparowane urządzenia: %1$d</string>
 </resources>

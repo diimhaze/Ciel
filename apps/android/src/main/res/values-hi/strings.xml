@@ -1772,4 +1772,5 @@
     <string name="connect_subtitle">Wi-Fi, हॉटस्पॉट या USB से डेस्कटॉप के लिए Ciel पर चलाएँ।</string>
     <string name="connect_off">बंद</string>
     <string name="connect_connected_to">%1$s से जुड़ा है</string>
+    <string name="connect_paired_count">%1$d पेयर किए गए डिवाइस</string>
 </resources>

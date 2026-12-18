@@ -1746,4 +1746,5 @@
     <string name="connect_subtitle">透過 Wi-Fi、熱點或 USB 在桌面版 Ciel 上播放。</string>
     <string name="connect_off">已停用</string>
     <string name="connect_connected_to">已連結至 %1$s</string>
+    <string name="connect_paired_count">%1$d 台已配對裝置</string>
 </resources>

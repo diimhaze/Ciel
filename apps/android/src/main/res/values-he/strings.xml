@@ -1802,4 +1802,5 @@
     <string name="connect_subtitle">ניגון דרך Ciel למחשב באמצעות Wi-Fi, נקודה חמה או USB.</string>
     <string name="connect_off">מושבת</string>
     <string name="connect_connected_to">מקושר ל־%1$s</string>
+    <string name="connect_paired_count">%1$d מכשירים משויכים</string>
 </resources>

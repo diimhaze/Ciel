@@ -1782,4 +1782,5 @@
     <string name="connect_subtitle">Reproduza no Ciel para desktop por Wi-Fi, hotspot ou USB.</string>
     <string name="connect_off">Desativado</string>
     <string name="connect_connected_to">Ligado a %1$s</string>
+    <string name="connect_paired_count">%1$d dispositivos emparelhados</string>
 </resources>

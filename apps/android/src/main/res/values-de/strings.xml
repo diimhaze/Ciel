@@ -1772,4 +1772,5 @@
     <string name="connect_subtitle">Über Ciel für Desktop per WLAN, Hotspot oder USB abspielen.</string>
     <string name="connect_off">Deaktiviert</string>
     <string name="connect_connected_to">Mit %1$s verbunden</string>
+    <string name="connect_paired_count">%1$d gekoppelte Geräte</string>
 </resources>

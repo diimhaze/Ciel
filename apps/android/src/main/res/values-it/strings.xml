@@ -1716,4 +1716,5 @@
     <string name="connect_subtitle">Riproduci su Ciel per desktop tramite Wi-Fi, hotspot o USB.</string>
     <string name="connect_off">Disattivato</string>
     <string name="connect_connected_to">Collegato a %1$s</string>
+    <string name="connect_paired_count">%1$d dispositivi associati</string>
 </resources>

@@ -1606,4 +1606,5 @@
     <string name="connect_subtitle">Wi-Fi, 핫스팟 또는 USB로 데스크톱용 Ciel에서 재생하세요.</string>
     <string name="connect_off">비활성화됨</string>
     <string name="connect_connected_to">%1$s에 연결됨</string>
+    <string name="connect_paired_count">페어링된 기기 %1$d개</string>
 </resources>
