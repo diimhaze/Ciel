@@ -58,6 +58,7 @@
     <string name="already_downloaded">Déjà téléchargé</string>
     <plurals name="downloading_song_count">
         <item quantity="one">Téléchargement de %1$d chanson</item>
+        <item quantity="many">Téléchargement de %1$d chansons</item>
         <item quantity="other">Téléchargement de %1$d chansons</item>
     </plurals>
     <string name="source">Sources</string>
