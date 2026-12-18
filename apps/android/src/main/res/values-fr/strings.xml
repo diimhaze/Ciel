@@ -754,6 +754,7 @@
 
     <plurals name="track_count_plural">
         <item quantity="one">%1$d piste</item>
+        <item quantity="many">%1$d pistes</item>
         <item quantity="other">%1$d pistes</item>
     </plurals>
 

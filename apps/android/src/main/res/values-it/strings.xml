@@ -64,6 +64,7 @@
     </plurals>
     <plurals name="track_count_plural">
         <item quantity="one">%1$d traccia</item>
+        <item quantity="many">%1$d tracce</item>
         <item quantity="other">%1$d tracce</item>
     </plurals>
     <string name="songs">Brani</string>
