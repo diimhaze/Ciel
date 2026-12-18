@@ -4344,7 +4344,7 @@ private fun CielApp(
                         viewModel.addToPlaylists(picked, song) { added, alreadyThere, failed ->
                             showQueueNotice(
                                 when {
-                                    added > 1 -> context.resources.getQuantityString(
+                                    added > 1 -> resources.getQuantityString(
                                         R.plurals.added_to_playlists_notice, added, added,
                                     )
                                     added == 1 -> resources.getString(R.string.song_added_to_playlist)
@@ -4425,7 +4425,7 @@ private fun CielApp(
                         val result = OfflinePlaylists.add(picked.mapTo(HashSet()) { it.playlistId }, listOf(song))
                         showQueueNotice(
                             when {
-                                result.added > 1 -> context.resources.getQuantityString(
+                                result.added > 1 -> resources.getQuantityString(
                                     R.plurals.added_to_playlists_notice, result.added, result.added,
                                 )
                                 result.added == 1 -> resources.getString(R.string.song_added_to_playlist)
