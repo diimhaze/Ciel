@@ -4403,7 +4403,7 @@ private fun CielApp(
                     UserPlaylist(
                         playlistId = playlist.id,
                         title = playlist.title,
-                        subtitle = context.resources.getQuantityString(
+                        subtitle = resources.getQuantityString(
                             R.plurals.song_count_plural,
                             playlist.songs.size,
                             playlist.songs.size,
