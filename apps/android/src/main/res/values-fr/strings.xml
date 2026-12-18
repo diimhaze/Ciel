@@ -1240,7 +1240,7 @@
     <string name="spotify_import_matching">Recherche des titres %1$d sur %2$d</string>
     <string name="spotify_import_none">Aucun de ces titres n\'a été trouvé sur YouTube Music.</string>
     <string name="spotify_import_title">Importer une playlist Spotify</string>
-    <string name="spotify_import_unmatched">%1$d titres n\'ont pas été trouvés sur YouTube Music</string>
+    <string name="spotify_import_unmatched">YouTube Music · Titres introuvables: %1$d</string>
     <string name="spotify_library_subtitle">Vos playlists Spotify</string>
     <string name="spotify_sign_in">Se connecter avec Spotify</string>
     <string name="spotify_use_spdc_token">Utiliser un jeton sp_dc</string>

@@ -1200,7 +1200,7 @@
     <string name="spotify_import_matching">正在匹配歌曲 %1$d / %2$d</string>
     <string name="spotify_import_none">這些歌曲都未在 YouTube Music 上找到。</string>
     <string name="spotify_import_title">匯入 Spotify 播放列表</string>
-    <string name="spotify_import_unmatched">%1$d 首歌曲未在 YouTube Music 上找到</string>
+    <string name="spotify_import_unmatched">YouTube Music · 找不到的歌曲: %1$d</string>
     <string name="spotify_library_subtitle">你的 Spotify 播放列表</string>
     <string name="spotify_sign_in">使用 Spotify 登入</string>
     <string name="search_source_addons">外掛</string>

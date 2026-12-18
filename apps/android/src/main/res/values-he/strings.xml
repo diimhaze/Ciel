@@ -1249,7 +1249,7 @@
     <string name="spotify_import_matching">מתאים שירים %1$d מתוך %2$d</string>
     <string name="spotify_import_none">אף אחד מהשירים הללו לא נמצא ב-YouTube Music.</string>
     <string name="spotify_import_title">ייבוא פלייליסט מ-Spotify</string>
-    <string name="spotify_import_unmatched">%1$d שירים לא נמצאו ב-YouTube Music</string>
+    <string name="spotify_import_unmatched">YouTube Music · שירים שלא נמצאו: %1$d</string>
     <string name="spotify_library_subtitle">הפלייליסטים שלכם ב-Spotify</string>
     <string name="spotify_sign_in">התחברות עם Spotify</string>
     <string name="spotify_use_spdc_token">שימוש באסימון sp_dc</string>

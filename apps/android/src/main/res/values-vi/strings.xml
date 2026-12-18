@@ -1141,7 +1141,7 @@
     <string name="spotify_import_matching">Đang đối chiếu bài hát %1$d / %2$d</string>
     <string name="spotify_import_none">Không tìm thấy bài hát nào trong số đó trên YouTube Music.</string>
     <string name="spotify_import_title">Nhập danh sách phát Spotify</string>
-    <string name="spotify_import_unmatched">%1$d bài hát không tìm thấy trên YouTube Music</string>
+    <string name="spotify_import_unmatched">YouTube Music · Không tìm thấy bài: %1$d</string>
     <string name="spotify_library_subtitle">Danh sách phát Spotify của bạn</string>
     <string name="spotify_sign_in">Đăng nhập bằng Spotify</string>
     <string name="spotify_use_spdc_token">Dùng token sp_dc</string>

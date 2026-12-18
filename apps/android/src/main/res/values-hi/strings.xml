@@ -1220,7 +1220,7 @@
     <string name="spotify_import_matching">गाने मिलाए जा रहे हैं %1$d / %2$d</string>
     <string name="spotify_import_none">वे गाने YouTube Music पर नहीं मिले.</string>
     <string name="spotify_import_title">Spotify प्लेलिस्ट आयात करें</string>
-    <string name="spotify_import_unmatched">%1$d गाने YouTube Music पर नहीं मिले</string>
+    <string name="spotify_import_unmatched">YouTube Music · न मिले गाने: %1$d</string>
     <string name="spotify_library_subtitle">आपकी Spotify प्लेलिस्ट</string>
     <string name="spotify_sign_in">Spotify से साइन इन करें</string>
     <string name="spotify_use_spdc_token">sp_dc टोकन इस्तेमाल करें</string>
