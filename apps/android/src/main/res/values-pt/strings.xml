@@ -645,6 +645,7 @@
     </plurals>
     <plurals name="replay_artist_count">
         <item quantity="one">%1$s artista</item>
+        <item quantity="many">%1$s artistas</item>
         <item quantity="other">%1$s artistas</item>
     </plurals>
     <plurals name="replay_play_count">

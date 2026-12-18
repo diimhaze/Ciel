@@ -555,6 +555,7 @@
     <string name="your_replay">Votre Replay</string>
     <plurals name="replay_artist_count">
         <item quantity="one">%1$s artiste</item>
+        <item quantity="many">%1$s artistes</item>
         <item quantity="other">%1$s artistes</item>
     </plurals>
     <plurals name="replay_play_count">
