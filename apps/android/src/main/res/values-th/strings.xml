@@ -1520,7 +1520,7 @@
     <string name="customization_import_count">การตั้งค่าที่จะเปลี่ยน: %1$d</string>
     <string name="customization_import_skipped">ข้ามไป</string>
     <string name="customization_import_advice">ควรรู้</string>
-    <string name="customization_imported">นำเข้าโปรไฟล์แล้ว: เปลี่ยนการตั้งค่า %1$d รายการ</string>
+    <string name="customization_imported">โหลดโปรไฟล์แล้ว · การตั้งค่าที่เปลี่ยน: %1$d</string>
     <string name="customization_apply">ใช้</string>
     <string name="customization_section_layout">เลย์เอาต์</string>
     <string name="customization_section_motion">ไอคอนและการเคลื่อนไหว</string>

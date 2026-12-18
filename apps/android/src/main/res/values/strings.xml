@@ -1454,7 +1454,7 @@
     <string name="customization_import_count">Settings to change: %1$d</string>
     <string name="customization_import_skipped">Left out</string>
     <string name="customization_import_advice">Good to know</string>
-    <string name="customization_imported">Profile loaded, %1$d settings changed</string>
+    <string name="customization_imported">Profile loaded · Settings changed: %1$d</string>
     <string name="customization_apply">Apply</string>
     <string name="customization_section_layout">Layout</string>
     <string name="customization_section_motion">Icons and motion</string>

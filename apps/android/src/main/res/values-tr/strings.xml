@@ -1497,7 +1497,7 @@
     <string name="customization_import_count">Değişecek ayarlar: %1$d</string>
     <string name="customization_import_skipped">Atlandı</string>
     <string name="customization_import_advice">Bilmekte fayda var</string>
-    <string name="customization_imported">Profil içe aktarıldı: %1$d ayar değişti</string>
+    <string name="customization_imported">Profil yüklendi · Değişen ayarlar: %1$d</string>
     <string name="customization_apply">Uygula</string>
     <string name="customization_section_layout">Düzen</string>
     <string name="customization_section_motion">Simgeler ve hareket</string>

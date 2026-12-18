@@ -1537,7 +1537,7 @@
     <string name="customization_import_count">Ajustes que cambiarán: %1$d</string>
     <string name="customization_import_skipped">Omitidos</string>
     <string name="customization_import_advice">Para tener en cuenta</string>
-    <string name="customization_imported">Perfil importado: %1$d ajustes cambiados</string>
+    <string name="customization_imported">Perfil cargado · Ajustes cambiados: %1$d</string>
     <string name="customization_apply">Aplicar</string>
     <string name="customization_section_layout">Diseño</string>
     <string name="customization_section_motion">Iconos y movimiento</string>

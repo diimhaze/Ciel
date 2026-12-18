@@ -1514,7 +1514,7 @@
     <string name="customization_import_count">Pengaturan yang akan berubah: %1$d</string>
     <string name="customization_import_skipped">Dilewati</string>
     <string name="customization_import_advice">Perlu diketahui</string>
-    <string name="customization_imported">Profil diimpor: %1$d pengaturan diubah</string>
+    <string name="customization_imported">Profil dimuat · Pengaturan berubah: %1$d</string>
     <string name="customization_apply">Terapkan</string>
     <string name="customization_section_layout">Tata letak</string>
     <string name="customization_section_motion">Ikon dan gerakan</string>

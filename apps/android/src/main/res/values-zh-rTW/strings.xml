@@ -1514,7 +1514,7 @@
     <string name="customization_import_count">將變更的設定: %1$d</string>
     <string name="customization_import_skipped">已略過</string>
     <string name="customization_import_advice">注意事項</string>
-    <string name="customization_imported">設定檔已匯入：變更了 %1$d 項設定</string>
+    <string name="customization_imported">設定檔已載入 · 已變更設定: %1$d</string>
     <string name="customization_apply">套用</string>
     <string name="customization_section_layout">版面配置</string>
     <string name="customization_section_motion">圖示與動態</string>

@@ -1504,7 +1504,7 @@
     <string name="customization_import_count">Impostazioni da cambiare: %1$d</string>
     <string name="customization_import_skipped">Saltate</string>
     <string name="customization_import_advice">Da sapere</string>
-    <string name="customization_imported">Profilo importato: %1$d impostazioni modificate</string>
+    <string name="customization_imported">Profilo caricato · Impostazioni cambiate: %1$d</string>
     <string name="customization_apply">Applica</string>
     <string name="customization_section_layout">Layout</string>
     <string name="customization_section_motion">Icone e animazioni</string>

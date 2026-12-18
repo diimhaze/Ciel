@@ -1540,7 +1540,7 @@
     <string name="customization_import_count">Zu ändernde Einstellungen: %1$d</string>
     <string name="customization_import_skipped">Übersprungen</string>
     <string name="customization_import_advice">Gut zu wissen</string>
-    <string name="customization_imported">Profil importiert: %1$d Einstellungen geändert</string>
+    <string name="customization_imported">Profil geladen · Geänderte Einstellungen: %1$d</string>
     <string name="customization_apply">Übernehmen</string>
     <string name="customization_section_layout">Layout</string>
     <string name="customization_section_motion">Symbole und Bewegung</string>

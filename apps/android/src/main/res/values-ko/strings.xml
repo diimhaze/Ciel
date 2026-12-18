@@ -1374,7 +1374,7 @@
     <string name="customization_import_count">변경할 설정: %1$d</string>
     <string name="customization_import_skipped">건너뜀</string>
     <string name="customization_import_advice">참고 사항</string>
-    <string name="customization_imported">프로필 가져옴: 설정 %1$d개 변경</string>
+    <string name="customization_imported">프로필 불러옴 · 변경한 설정: %1$d</string>
     <string name="customization_apply">적용</string>
     <string name="customization_section_layout">레이아웃</string>
     <string name="customization_section_motion">아이콘 및 동작</string>

@@ -1570,7 +1570,7 @@
     <string name="customization_import_count">Configurações a alterar: %1$d</string>
     <string name="customization_import_skipped">Ignorados</string>
     <string name="customization_import_advice">Bom saber</string>
-    <string name="customization_imported">Perfil importado: %1$d configurações alteradas</string>
+    <string name="customization_imported">Perfil carregado · Configurações alteradas: %1$d</string>
     <string name="customization_apply">Aplicar</string>
     <string name="customization_section_layout">Layout</string>
     <string name="customization_section_motion">Ícones e movimento</string>

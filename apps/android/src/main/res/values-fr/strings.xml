@@ -1566,7 +1566,7 @@
     <string name="customization_import_count">Réglages à modifier: %1$d</string>
     <string name="customization_import_skipped">Ignorés</string>
     <string name="customization_import_advice">À savoir</string>
-    <string name="customization_imported">Profil importé : %1$d réglages modifiés</string>
+    <string name="customization_imported">Profil chargé · Réglages modifiés: %1$d</string>
     <string name="customization_apply">Appliquer</string>
     <string name="customization_section_layout">Disposition</string>
     <string name="customization_section_motion">Icônes et animations</string>

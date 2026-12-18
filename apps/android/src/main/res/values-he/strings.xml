@@ -1570,7 +1570,7 @@
     <string name="customization_import_count">הגדרות לשינוי: %1$d</string>
     <string name="customization_import_skipped">דולגו</string>
     <string name="customization_import_advice">כדאי לדעת</string>
-    <string name="customization_imported">הפרופיל יובא: %1$d הגדרות שונו</string>
+    <string name="customization_imported">הפרופיל נטען · הגדרות ששונו: %1$d</string>
     <string name="customization_apply">החלה</string>
     <string name="customization_section_layout">פריסה</string>
     <string name="customization_section_motion">סמלים ותנועה</string>

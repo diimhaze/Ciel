@@ -1515,7 +1515,7 @@
     <string name="customization_import_count">変更する設定: %1$d</string>
     <string name="customization_import_skipped">スキップ</string>
     <string name="customization_import_advice">注意点</string>
-    <string name="customization_imported">プロファイルを読み込みました: %1$d件の設定を変更</string>
+    <string name="customization_imported">プロフィールを読み込みました · 変更した設定: %1$d</string>
     <string name="customization_apply">適用</string>
     <string name="customization_section_layout">レイアウト</string>
     <string name="customization_section_motion">アイコンと動き</string>

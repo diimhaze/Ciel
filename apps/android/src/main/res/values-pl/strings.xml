@@ -1598,7 +1598,7 @@
     <string name="customization_import_count">Ustawienia do zmiany: %1$d</string>
     <string name="customization_import_skipped">Pominięte</string>
     <string name="customization_import_advice">Warto wiedzieć</string>
-    <string name="customization_imported">Profil zaimportowany: zmieniono ustawień: %1$d</string>
+    <string name="customization_imported">Wczytano profil · Zmienione ustawienia: %1$d</string>
     <string name="customization_apply">Zastosuj</string>
     <string name="customization_section_layout">Układ</string>
     <string name="customization_section_motion">Ikony i ruch</string>

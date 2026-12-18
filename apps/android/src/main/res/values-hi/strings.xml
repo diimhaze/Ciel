@@ -1540,7 +1540,7 @@
     <string name="customization_import_count">बदलने वाली सेटिंग्स: %1$d</string>
     <string name="customization_import_skipped">छोड़ी गईं</string>
     <string name="customization_import_advice">जानने योग्य</string>
-    <string name="customization_imported">प्रोफ़ाइल इम्पोर्ट हुई: %1$d सेटिंग्स बदलीं</string>
+    <string name="customization_imported">प्रोफ़ाइल लोड हुई · बदली गई सेटिंग्स: %1$d</string>
     <string name="customization_apply">लागू करें</string>
     <string name="customization_section_layout">लेआउट</string>
     <string name="customization_section_motion">आइकन और गति</string>

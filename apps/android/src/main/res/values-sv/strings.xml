@@ -1384,7 +1384,7 @@
     <string name="customization_import_count">Inställningar som ändras: %1$d</string>
     <string name="customization_import_skipped">Hoppades över</string>
     <string name="customization_import_advice">Bra att veta</string>
-    <string name="customization_imported">Profilen importerades: %1$d inställningar ändrade</string>
+    <string name="customization_imported">Profil inläst · Ändrade inställningar: %1$d</string>
     <string name="customization_apply">Använd</string>
     <string name="customization_section_layout">Layout</string>
     <string name="customization_section_motion">Ikoner och rörelse</string>

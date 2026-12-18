@@ -1455,7 +1455,7 @@
     <string name="customization_import_count">Cài đặt sẽ thay đổi: %1$d</string>
     <string name="customization_import_skipped">Đã bỏ qua</string>
     <string name="customization_import_advice">Nên biết</string>
-    <string name="customization_imported">Đã nhập hồ sơ: thay đổi %1$d cài đặt</string>
+    <string name="customization_imported">Đã tải hồ sơ · Cài đặt đã đổi: %1$d</string>
     <string name="customization_apply">Áp dụng</string>
     <string name="customization_section_layout">Bố cục</string>
     <string name="customization_section_motion">Biểu tượng và chuyển động</string>
