@@ -72,6 +72,8 @@ fun SpotifyLoginScreen(
     var webView by remember { mutableStateOf<WebView?>(null) }
     var canGoBack by remember { mutableStateOf(false) }
 
+    var generation by remember { androidx.compose.runtime.mutableIntStateOf(0) }
+    androidx.compose.runtime.key(generation) {
     AndroidView(
         modifier = modifier.fillMaxSize(),
         factory = { context ->
@@ -91,6 +93,13 @@ fun SpotifyLoginScreen(
                 webChromeClient = QuietWebChromeClient()
                 var sent = false
                 webViewClient = object : WebViewClient() {
+                    override fun onRenderProcessGone(view: WebView, detail: android.webkit.RenderProcessGoneDetail): Boolean {
+                        webView = null
+                        app.ciel.haze.data.web.disposeWebView(view)
+                        generation++
+                        return true
+                    }
+
                     override fun shouldOverrideUrlLoading(
                         view: WebView,
                         request: WebResourceRequest,
@@ -115,8 +124,9 @@ fun SpotifyLoginScreen(
                 loadUrl(LOGIN_URL)
             }
         },
-        onRelease = { it.destroy() },
+        onRelease = { app.ciel.haze.data.web.disposeWebView(it) },
     )
+    }
 
     BackHandler(enabled = canGoBack) {
         webView?.goBack()
