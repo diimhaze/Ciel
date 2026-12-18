@@ -1911,7 +1911,7 @@ private fun CielApp(
                 val message = if (songs.isEmpty()) {
                     resources.getString(R.string.already_downloaded)
                 } else {
-                    context.resources.getQuantityString(
+                    resources.getQuantityString(
                         R.plurals.downloading_song_count,
                         songs.size,
                         songs.size,
