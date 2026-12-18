@@ -1607,4 +1607,5 @@
     <string name="connect_off">비활성화됨</string>
     <string name="connect_connected_to">%1$s에 연결됨</string>
     <string name="connect_paired_count">페어링된 기기 %1$d개</string>
+    <string name="connect_visible">PC 검색 허용</string>
 </resources>

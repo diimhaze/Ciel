@@ -1773,4 +1773,5 @@
     <string name="connect_off">Deaktiviert</string>
     <string name="connect_connected_to">Mit %1$s verbunden</string>
     <string name="connect_paired_count">%1$d gekoppelte Geräte</string>
+    <string name="connect_visible">PC-Erkennung erlauben</string>
 </resources>

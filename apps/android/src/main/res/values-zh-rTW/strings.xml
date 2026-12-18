@@ -1747,4 +1747,5 @@
     <string name="connect_off">已停用</string>
     <string name="connect_connected_to">已連結至 %1$s</string>
     <string name="connect_paired_count">%1$d 台已配對裝置</string>
+    <string name="connect_visible">允許電腦探索</string>
 </resources>

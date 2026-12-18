@@ -1730,4 +1730,5 @@
     <string name="connect_off">Devre dışı</string>
     <string name="connect_connected_to">%1$s ile bağlı</string>
     <string name="connect_paired_count">%1$d eşleşen cihaz</string>
+    <string name="connect_visible">PC keşfine izin ver</string>
 </resources>

@@ -1747,4 +1747,5 @@
     <string name="connect_off">Nonaktif</string>
     <string name="connect_connected_to">Terhubung ke %1$s</string>
     <string name="connect_paired_count">%1$d perangkat terpasang</string>
+    <string name="connect_visible">Izinkan penemuan PC</string>
 </resources>

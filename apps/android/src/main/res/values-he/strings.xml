@@ -1803,4 +1803,5 @@
     <string name="connect_off">מושבת</string>
     <string name="connect_connected_to">מקושר ל־%1$s</string>
     <string name="connect_paired_count">%1$d מכשירים משויכים</string>
+    <string name="connect_visible">התרת גילוי במחשב</string>
 </resources>

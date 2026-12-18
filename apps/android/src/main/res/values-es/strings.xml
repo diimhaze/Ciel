@@ -1750,4 +1750,5 @@
     <string name="connect_off">Desactivado</string>
     <string name="connect_connected_to">Vinculado a %1$s</string>
     <string name="connect_paired_count">%1$d dispositivos vinculados</string>
+    <string name="connect_visible">Permitir detección del PC</string>
 </resources>

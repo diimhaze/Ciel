@@ -1779,4 +1779,5 @@
     <string name="connect_off">Désactivé</string>
     <string name="connect_connected_to">Lié à %1$s</string>
     <string name="connect_paired_count">%1$d appareils associés</string>
+    <string name="connect_visible">Autoriser la détection par le PC</string>
 </resources>

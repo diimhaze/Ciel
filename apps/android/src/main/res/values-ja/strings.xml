@@ -1748,4 +1748,5 @@
     <string name="connect_off">無効</string>
     <string name="connect_connected_to">%1$s に接続済み</string>
     <string name="connect_paired_count">%1$d 台のペア設定済み端末</string>
+    <string name="connect_visible">PC からの検出を許可</string>
 </resources>

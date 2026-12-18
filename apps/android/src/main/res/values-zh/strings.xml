@@ -1747,4 +1747,5 @@
     <string name="connect_off">已禁用</string>
     <string name="connect_connected_to">已连接到 %1$s</string>
     <string name="connect_paired_count">%1$d 台已配对设备</string>
+    <string name="connect_visible">允许电脑发现</string>
 </resources>

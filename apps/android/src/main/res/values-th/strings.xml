@@ -1753,4 +1753,5 @@
     <string name="connect_off">ปิดใช้งาน</string>
     <string name="connect_connected_to">เชื่อมโยงกับ %1$s</string>
     <string name="connect_paired_count">อุปกรณ์ที่จับคู่ %1$d เครื่อง</string>
+    <string name="connect_visible">อนุญาตให้ PC ค้นพบ</string>
 </resources>
