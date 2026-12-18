@@ -1527,7 +1527,7 @@
     <string name="canvas_community">Ciel Community</string>
     <string name="player_import">Bring in from another player</string>
     <string name="player_import_subtitle">Metrolist, InnerTune, OuterTune, ViMusic or RiMusic backups. Adds playlists, likes and plays without replacing anything.</string>
-    <string name="player_import_done">Brought in %1$d playlists, %2$d liked songs and %3$d plays</string>
+    <string name="player_import_done">Imported · Playlists: %1$d · Liked songs: %2$d · Plays: %3$d</string>
     <string name="ciel_account_name">Your name</string>
     <string name="ciel_account_change_photo">Change profile photo</string>
     <string name="ciel_account_reset_photo">Reset profile photo</string>

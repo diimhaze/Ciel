@@ -1650,7 +1650,7 @@
     <string name="canvas_community">Ciel कम्युनिटी</string>
     <string name="player_import">दूसरे प्लेयर से लाएँ</string>
     <string name="player_import_subtitle">Metrolist, InnerTune, OuterTune, ViMusic, RiMusic के बैकअप। कुछ भी बदले बिना प्लेलिस्ट, पसंद और प्ले जोड़ता है।</string>
-    <string name="player_import_done">%1$d प्लेलिस्ट, %2$d पसंदीदा गाने और %3$d प्ले लाए गए</string>
+    <string name="player_import_done">आयात हुआ · प्लेलिस्ट: %1$d · पसंदीदा गाने: %2$d · प्ले: %3$d</string>
     <string name="ciel_account_name">आपका नाम</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">प्लेलिस्ट स्टूडियो बटन</string>

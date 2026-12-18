@@ -1614,7 +1614,7 @@
     <string name="canvas_community">Community Ciel</string>
     <string name="player_import">Importa da un altro player</string>
     <string name="player_import_subtitle">Backup di Metrolist, InnerTune, OuterTune, ViMusic, RiMusic. Aggiunge playlist, mi piace e ascolti senza sostituire nulla.</string>
-    <string name="player_import_done">Importate %1$d playlist, %2$d brani preferiti e %3$d ascolti</string>
+    <string name="player_import_done">Importato · Playlist: %1$d · Brani preferiti: %2$d · Ascolti: %3$d</string>
     <string name="ciel_account_name">Il tuo nome</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">Pulsante Studio playlist</string>

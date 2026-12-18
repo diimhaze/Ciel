@@ -1624,7 +1624,7 @@
     <string name="canvas_community">Komunitas Ciel</string>
     <string name="player_import">Bawa dari pemutar lain</string>
     <string name="player_import_subtitle">Cadangan Metrolist, InnerTune, OuterTune, ViMusic, RiMusic. Menambah playlist, suka, dan putaran tanpa mengganti apa pun.</string>
-    <string name="player_import_done">Dibawa %1$d playlist, %2$d lagu disukai, dan %3$d putaran</string>
+    <string name="player_import_done">Diimpor · Playlist: %1$d · Lagu disukai: %2$d · Pemutaran: %3$d</string>
     <string name="ciel_account_name">Namamu</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">Tombol Studio Playlist</string>

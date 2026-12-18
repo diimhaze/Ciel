@@ -1708,7 +1708,7 @@
     <string name="canvas_community">Społeczność Ciel</string>
     <string name="player_import">Przenieś z innego odtwarzacza</string>
     <string name="player_import_subtitle">Kopie zapasowe z Metrolist, InnerTune, OuterTune, ViMusic, RiMusic. Dodaje playlisty, polubienia i odtworzenia bez zastępowania czegokolwiek.</string>
-    <string name="player_import_done">Przeniesiono playlisty: %1$d, polubione utwory: %2$d, odtworzenia: %3$d</string>
+    <string name="player_import_done">Zaimportowano · Playlisty: %1$d · Polubione utwory: %2$d · Odtworzenia: %3$d</string>
     <string name="ciel_account_name">Twoje imię</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">Przycisk Studia playlist</string>

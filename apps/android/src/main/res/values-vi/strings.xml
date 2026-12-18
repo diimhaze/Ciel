@@ -1565,7 +1565,7 @@
     <string name="canvas_community">Cộng đồng Ciel</string>
     <string name="player_import">Đưa vào từ trình phát khác</string>
     <string name="player_import_subtitle">Bản sao lưu của Metrolist, InnerTune, OuterTune, ViMusic, RiMusic. Thêm danh sách phát, lượt thích và lượt nghe mà không thay thế gì.</string>
-    <string name="player_import_done">Đã đưa vào %1$d danh sách phát, %2$d bài đã thích và %3$d lượt nghe</string>
+    <string name="player_import_done">Đã nhập · Danh sách phát: %1$d · Bài đã thích: %2$d · Lượt phát: %3$d</string>
     <string name="ciel_account_name">Tên của bạn</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">Nút Studio danh sách phát</string>

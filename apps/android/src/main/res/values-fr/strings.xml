@@ -1676,7 +1676,7 @@
     <string name="canvas_community">Communauté Ciel</string>
     <string name="player_import">Importer depuis un autre lecteur</string>
     <string name="player_import_subtitle">Sauvegardes de Metrolist, InnerTune, OuterTune, ViMusic, RiMusic. Ajoute playlists, j’aime et écoutes sans rien remplacer.</string>
-    <string name="player_import_done">%1$d playlists, %2$d titres aimés et %3$d écoutes importés</string>
+    <string name="player_import_done">Importé · Playlists: %1$d · Titres aimés: %2$d · Écoutes: %3$d</string>
     <string name="ciel_account_name">Ton nom</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">Bouton du Studio de playlists</string>

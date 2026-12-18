@@ -1484,7 +1484,7 @@
     <string name="canvas_community">Ciel 커뮤니티</string>
     <string name="player_import">다른 플레이어에서 가져오기</string>
     <string name="player_import_subtitle">Metrolist, InnerTune, OuterTune, ViMusic, RiMusic 백업. 아무것도 바꾸지 않고 플레이리스트, 좋아요, 재생 기록을 추가합니다.</string>
-    <string name="player_import_done">플레이리스트 %1$d개, 좋아요한 곡 %2$d개, 재생 %3$d회를 가져왔습니다</string>
+    <string name="player_import_done">가져옴 · 재생목록: %1$d · 좋아요한 곡: %2$d · 재생 횟수: %3$d</string>
     <string name="ciel_account_name">이름</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">플레이리스트 스튜디오 버튼</string>

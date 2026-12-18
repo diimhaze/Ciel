@@ -1650,7 +1650,7 @@
     <string name="canvas_community">Ciel-Community</string>
     <string name="player_import">Aus einem anderen Player übernehmen</string>
     <string name="player_import_subtitle">Backups von Metrolist, InnerTune, OuterTune, ViMusic, RiMusic. Fügt Playlists, Likes und Wiedergaben hinzu, ohne etwas zu ersetzen.</string>
-    <string name="player_import_done">%1$d Playlists, %2$d Lieblingssongs und %3$d Wiedergaben übernommen</string>
+    <string name="player_import_done">Importiert · Playlists: %1$d · Geliebte Songs: %2$d · Wiedergaben: %3$d</string>
     <string name="ciel_account_name">Dein Name</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">Playlist-Studio-Taste</string>

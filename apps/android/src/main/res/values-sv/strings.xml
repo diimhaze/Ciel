@@ -1494,7 +1494,7 @@
     <string name="canvas_community">Ciel-communityn</string>
     <string name="player_import">Hämta från en annan spelare</string>
     <string name="player_import_subtitle">Säkerhetskopior från Metrolist, InnerTune, OuterTune, ViMusic, RiMusic. Lägger till spellistor, gillanden och spelningar utan att ersätta något.</string>
-    <string name="player_import_done">Hämtade %1$d spellistor, %2$d gillade låtar och %3$d spelningar</string>
+    <string name="player_import_done">Importerade · Spellistor: %1$d · Gillade låtar: %2$d · Uppspelningar: %3$d</string>
     <string name="ciel_account_name">Ditt namn</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">Knapp för Spellistestudion</string>

@@ -1607,7 +1607,7 @@
     <string name="canvas_community">Ciel Topluluğu</string>
     <string name="player_import">Başka bir oynatıcıdan getir</string>
     <string name="player_import_subtitle">Metrolist, InnerTune, OuterTune, ViMusic, RiMusic yedekleri. Hiçbir şeyi değiştirmeden çalma listeleri, beğeniler ve dinlemeler ekler.</string>
-    <string name="player_import_done">%1$d çalma listesi, %2$d beğenilen şarkı ve %3$d dinleme getirildi</string>
+    <string name="player_import_done">İçe aktarıldı · Çalma listeleri: %1$d · Beğenilen şarkılar: %2$d · Oynatmalar: %3$d</string>
     <string name="ciel_account_name">Adın</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">Çalma Listesi Stüdyosu düğmesi</string>

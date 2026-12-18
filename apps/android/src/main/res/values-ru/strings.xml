@@ -1689,7 +1689,7 @@
     <string name="canvas_community">Сообщество Ciel</string>
     <string name="player_import">Перенести из другого плеера</string>
     <string name="player_import_subtitle">Резервные копии Metrolist, InnerTune, OuterTune, ViMusic, RiMusic. Добавляет плейлисты, лайки и прослушивания, ничего не заменяя.</string>
-    <string name="player_import_done">Перенесено плейлистов: %1$d, любимых треков: %2$d, прослушиваний: %3$d</string>
+    <string name="player_import_done">Импортировано · Плейлисты: %1$d · Любимые песни: %2$d · Воспроизведения: %3$d</string>
     <string name="ciel_account_name">Ваше имя</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">Кнопка Студии плейлистов</string>

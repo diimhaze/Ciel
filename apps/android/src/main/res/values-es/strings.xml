@@ -1647,7 +1647,7 @@
     <string name="canvas_community">Comunidad Ciel</string>
     <string name="player_import">Traer desde otro reproductor</string>
     <string name="player_import_subtitle">Copias de seguridad de Metrolist, InnerTune, OuterTune, ViMusic, RiMusic. Añade playlists, me gusta y reproducciones sin reemplazar nada.</string>
-    <string name="player_import_done">Se trajeron %1$d playlists, %2$d canciones que te gustan y %3$d reproducciones</string>
+    <string name="player_import_done">Importado · Listas de reproducción: %1$d · Canciones favoritas: %2$d · Reproducciones: %3$d</string>
     <string name="ciel_account_name">Tu nombre</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">Botón del Estudio de playlists</string>

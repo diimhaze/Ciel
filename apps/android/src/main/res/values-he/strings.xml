@@ -1680,7 +1680,7 @@
     <string name="canvas_community">קהילת Ciel</string>
     <string name="player_import">ייבוא מנגן אחר</string>
     <string name="player_import_subtitle">גיבויים של Metrolist, InnerTune, OuterTune, ViMusic, RiMusic. מוסיף פלייליסטים, לייקים והשמעות בלי להחליף כלום.</string>
-    <string name="player_import_done">יובאו %1$d פלייליסטים, %2$d שירים אהובים ו-%3$d השמעות</string>
+    <string name="player_import_done">יובא · פלייליסטים: %1$d · שירים אהובים: %2$d · השמעות: %3$d</string>
     <string name="ciel_account_name">השם שלך</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">כפתור סטודיו הפלייליסטים</string>

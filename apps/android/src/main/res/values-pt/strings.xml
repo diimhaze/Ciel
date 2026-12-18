@@ -1680,7 +1680,7 @@
     <string name="canvas_community">Comunidade Ciel</string>
     <string name="player_import">Trazer de outro player</string>
     <string name="player_import_subtitle">Backups do Metrolist, InnerTune, OuterTune, ViMusic, RiMusic. Adiciona playlists, curtidas e reproduções sem substituir nada.</string>
-    <string name="player_import_done">%1$d playlists, %2$d músicas curtidas e %3$d reproduções trazidas</string>
+    <string name="player_import_done">Importado · Playlists: %1$d · Músicas curtidas: %2$d · Reproduções: %3$d</string>
     <string name="ciel_account_name">Seu nome</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">Botão do Estúdio de playlists</string>

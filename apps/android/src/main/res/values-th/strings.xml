@@ -1630,7 +1630,7 @@
     <string name="canvas_community">ชุมชน Ciel</string>
     <string name="player_import">นำเข้าจากเครื่องเล่นอื่น</string>
     <string name="player_import_subtitle">ข้อมูลสำรองจาก Metrolist, InnerTune, OuterTune, ViMusic, RiMusic เพิ่มเพลย์ลิสต์ เพลงที่ชอบ และประวัติการเล่น โดยไม่แทนที่อะไรเลย</string>
-    <string name="player_import_done">นำเข้าเพลย์ลิสต์ %1$d รายการ เพลงที่ชอบ %2$d เพลง และการเล่น %3$d ครั้ง</string>
+    <string name="player_import_done">นำเข้าแล้ว · เพลย์ลิสต์: %1$d · เพลงที่ชอบ: %2$d · การเล่น: %3$d</string>
     <string name="ciel_account_name">ชื่อของคุณ</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">ปุ่มสตูดิโอเพลย์ลิสต์</string>

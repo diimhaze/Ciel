@@ -1624,7 +1624,7 @@
     <string name="canvas_community">Ciel 社群</string>
     <string name="player_import">從其他播放器匯入</string>
     <string name="player_import_subtitle">Metrolist, InnerTune, OuterTune, ViMusic, RiMusic 的備份。新增歌單、喜歡的歌曲和播放紀錄，不會取代任何內容。</string>
-    <string name="player_import_done">已匯入 %1$d 個歌單、%2$d 首喜歡的歌曲和 %3$d 次播放</string>
+    <string name="player_import_done">已匯入 · 播放列表: %1$d · 喜歡的歌曲: %2$d · 播放次數: %3$d</string>
     <string name="ciel_account_name">你的名字</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">播放清單工作室按鈕</string>

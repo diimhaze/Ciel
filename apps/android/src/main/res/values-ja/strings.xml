@@ -1625,7 +1625,7 @@
     <string name="canvas_community">Cielコミュニティ</string>
     <string name="player_import">他のプレーヤーから取り込む</string>
     <string name="player_import_subtitle">Metrolist, InnerTune, OuterTune, ViMusic, RiMusicのバックアップ。何も置き換えずにプレイリスト、高評価、再生履歴を追加します。</string>
-    <string name="player_import_done">プレイリスト%1$d件、お気に入り%2$d曲、再生%3$d回を取り込みました</string>
+    <string name="player_import_done">取り込み済み · プレイリスト: %1$d · お気に入りの曲: %2$d · 再生回数: %3$d</string>
     <string name="ciel_account_name">名前</string>
     <string name="ciel_intelligence">Ciel Intelligence</string>
     <string name="home_studio_button">プレイリストスタジオのボタン</string>
