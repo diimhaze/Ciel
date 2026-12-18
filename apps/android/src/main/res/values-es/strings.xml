@@ -46,6 +46,7 @@
     <string name="suggested">Sugerencias</string>
     <plurals name="song_count_plural">
         <item quantity="one">%1$d canción</item>
+        <item quantity="many">%1$d canciones</item>
         <item quantity="other">%1$d canciones</item>
     </plurals>
     <string name="songs">Canciones</string>

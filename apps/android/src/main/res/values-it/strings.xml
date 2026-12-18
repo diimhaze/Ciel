@@ -59,6 +59,7 @@
     <string name="suggested">Consigliati</string>
     <plurals name="song_count_plural">
         <item quantity="one">%1$d brano</item>
+        <item quantity="many">%1$d brani</item>
         <item quantity="other">%1$d brani</item>
     </plurals>
     <plurals name="track_count_plural">
