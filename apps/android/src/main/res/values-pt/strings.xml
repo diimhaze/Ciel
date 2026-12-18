@@ -609,6 +609,7 @@
     </plurals>
     <plurals name="download_done_count">
         <item quantity="one">%1$d concluído</item>
+        <item quantity="many">%1$d concluídos</item>
         <item quantity="other">%1$d concluídos</item>
     </plurals>
     <plurals name="download_failed_count">
