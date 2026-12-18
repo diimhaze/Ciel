@@ -1758,4 +1758,5 @@
     <string name="connect_peer_away">Di luar jaringan ini</string>
     <string name="connect_forget">Lepas pasangan perangkat</string>
     <string name="connect_addons_on">Add-on di %1$s</string>
+    <string name="connect_addon_add">Tambah add-on</string>
 </resources>

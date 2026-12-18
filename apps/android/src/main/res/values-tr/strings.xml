@@ -1741,4 +1741,5 @@
     <string name="connect_peer_away">Bu ağın dışında</string>
     <string name="connect_forget">Cihaz eşleşmesini kaldır</string>
     <string name="connect_addons_on">%1$s üzerindeki eklentiler</string>
+    <string name="connect_addon_add">Eklenti ekle</string>
 </resources>

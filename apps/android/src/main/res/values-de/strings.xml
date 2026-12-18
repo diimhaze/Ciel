@@ -1784,4 +1784,5 @@
     <string name="connect_peer_away">Außerhalb dieses Netzwerks</string>
     <string name="connect_forget">Gerät entkoppeln</string>
     <string name="connect_addons_on">Add-ons auf %1$s</string>
+    <string name="connect_addon_add">Add-on hinzufügen</string>
 </resources>

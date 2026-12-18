@@ -1764,4 +1764,5 @@
     <string name="connect_peer_away">นอกเครือข่ายนี้</string>
     <string name="connect_forget">ยกเลิกการจับคู่อุปกรณ์</string>
     <string name="connect_addons_on">ส่วนเสริมบน %1$s</string>
+    <string name="connect_addon_add">เพิ่มส่วนเสริม</string>
 </resources>

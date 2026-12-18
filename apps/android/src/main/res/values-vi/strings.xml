@@ -1699,4 +1699,5 @@
     <string name="connect_peer_away">Ngoài mạng này</string>
     <string name="connect_forget">Hủy ghép nối thiết bị</string>
     <string name="connect_addons_on">Tiện ích trên %1$s</string>
+    <string name="connect_addon_add">Thêm tiện ích</string>
 </resources>
