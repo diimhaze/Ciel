@@ -1719,7 +1719,7 @@
     <string name="yby_genre_hint">Genre, Sprache oder Künstler (optional)</string>
     <string name="yby_summary">%1$d Jahre · %2$d Songs pro Jahr · je ein Gewinner</string>
     <string name="yby_start">Challenge starten</string>
-    <string name="yby_progress">%1$d von %2$d Jahren</string>
+    <string name="yby_progress">Jahre: %1$d/%2$d</string>
     <string name="yby_not_selected">Noch nicht gewählt</string>
     <string name="yby_pick_for">Wähle deinen Song von %1$d</string>
     <string name="yby_pick">Wählen</string>

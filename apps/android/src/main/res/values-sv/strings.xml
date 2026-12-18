@@ -1563,7 +1563,7 @@
     <string name="yby_genre_hint">Genre, språk eller artist (valfritt)</string>
     <string name="yby_summary">%1$d år · %2$d låtar per år · en vinnare per år</string>
     <string name="yby_start">Starta utmaningen</string>
-    <string name="yby_progress">%1$d av %2$d år</string>
+    <string name="yby_progress">År: %1$d/%2$d</string>
     <string name="yby_not_selected">Inte vald än</string>
     <string name="yby_pick_for">Välj din låt från %1$d</string>
     <string name="yby_pick">Välj</string>

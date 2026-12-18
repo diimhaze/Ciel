@@ -1676,7 +1676,7 @@
     <string name="yby_genre_hint">Tür, dil veya sanatçı (isteğe bağlı)</string>
     <string name="yby_summary">%1$d yıl · yıl başına %2$d şarkı · her yıla bir kazanan</string>
     <string name="yby_start">Meydan okumayı başlat</string>
-    <string name="yby_progress">%2$d yılın %1$d tanesi</string>
+    <string name="yby_progress">Yıllar: %1$d/%2$d</string>
     <string name="yby_not_selected">Henüz seçilmedi</string>
     <string name="yby_pick_for">%1$d yılının şarkını seç</string>
     <string name="yby_pick">Seç</string>

@@ -1749,7 +1749,7 @@
     <string name="yby_genre_hint">ז\'אנר, שפה או אמן (לא חובה)</string>
     <string name="yby_summary">%1$d שנים · %2$d שירים לשנה · זוכה אחד לכל שנה</string>
     <string name="yby_start">התחלת האתגר</string>
-    <string name="yby_progress">%1$d מתוך %2$d שנים</string>
+    <string name="yby_progress">שנים: %1$d/%2$d</string>
     <string name="yby_not_selected">עדיין לא נבחר</string>
     <string name="yby_pick_for">בחרו את השיר שלכם מ-%1$d</string>
     <string name="yby_pick">בחירה</string>

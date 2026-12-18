@@ -1699,7 +1699,7 @@
     <string name="yby_genre_hint">แนวเพลง ภาษา หรือศิลปิน (ไม่บังคับ)</string>
     <string name="yby_summary">%1$d ปี · ปีละ %2$d เพลง · ปีละหนึ่งผู้ชนะ</string>
     <string name="yby_start">เริ่มชาเลนจ์</string>
-    <string name="yby_progress">%1$d จาก %2$d ปี</string>
+    <string name="yby_progress">ปี: %1$d/%2$d</string>
     <string name="yby_not_selected">ยังไม่ได้เลือก</string>
     <string name="yby_pick_for">เลือกเพลงของคุณจากปี %1$d</string>
     <string name="yby_pick">เลือก</string>

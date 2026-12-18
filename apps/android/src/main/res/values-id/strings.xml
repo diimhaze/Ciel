@@ -1693,7 +1693,7 @@
     <string name="yby_genre_hint">Genre, bahasa, atau artis (opsional)</string>
     <string name="yby_summary">%1$d tahun · %2$d lagu per tahun · satu pemenang per tahun</string>
     <string name="yby_start">Mulai tantangan</string>
-    <string name="yby_progress">%1$d dari %2$d tahun</string>
+    <string name="yby_progress">Tahun: %1$d/%2$d</string>
     <string name="yby_not_selected">Belum dipilih</string>
     <string name="yby_pick_for">Pilih lagumu dari %1$d</string>
     <string name="yby_pick">Pilih</string>

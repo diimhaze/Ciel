@@ -1719,7 +1719,7 @@
     <string name="yby_genre_hint">शैली, भाषा या कलाकार (वैकल्पिक)</string>
     <string name="yby_summary">%1$d साल · हर साल %2$d गाने · हर साल एक विजेता</string>
     <string name="yby_start">चैलेंज शुरू करें</string>
-    <string name="yby_progress">%2$d में से %1$d साल</string>
+    <string name="yby_progress">साल: %1$d/%2$d</string>
     <string name="yby_not_selected">अभी नहीं चुना गया</string>
     <string name="yby_pick_for">%1$d का अपना गाना चुनें</string>
     <string name="yby_pick">चुनें</string>

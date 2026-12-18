@@ -1745,7 +1745,7 @@
     <string name="yby_genre_hint">Genre, langue ou artiste (facultatif)</string>
     <string name="yby_summary">%1$d ans · %2$d chansons par année · une gagnante chacune</string>
     <string name="yby_start">Lancer le défi</string>
-    <string name="yby_progress">%1$d années sur %2$d</string>
+    <string name="yby_progress">Années: %1$d/%2$d</string>
     <string name="yby_not_selected">Pas encore choisie</string>
     <string name="yby_pick_for">Choisis ta chanson de %1$d</string>
     <string name="yby_pick">Choisir</string>

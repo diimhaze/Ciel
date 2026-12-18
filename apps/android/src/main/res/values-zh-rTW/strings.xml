@@ -1693,7 +1693,7 @@
     <string name="yby_genre_hint">曲風、語言或藝人（選填）</string>
     <string name="yby_summary">%1$d 年 · 每年 %2$d 首 · 每年一首獲選</string>
     <string name="yby_start">開始挑戰</string>
-    <string name="yby_progress">%1$d / %2$d 年</string>
+    <string name="yby_progress">年份: %1$d/%2$d</string>
     <string name="yby_not_selected">尚未選擇</string>
     <string name="yby_pick_for">選出你的 %1$d 年歌曲</string>
     <string name="yby_pick">選擇</string>

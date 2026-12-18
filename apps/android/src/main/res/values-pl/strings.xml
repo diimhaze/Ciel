@@ -1777,7 +1777,7 @@
     <string name="yby_genre_hint">Gatunek, język lub wykonawca (opcjonalnie)</string>
     <string name="yby_summary">Lata: %1$d · %2$d utworów na rok · jeden zwycięzca na rok</string>
     <string name="yby_start">Rozpocznij wyzwanie</string>
-    <string name="yby_progress">%1$d z %2$d lat</string>
+    <string name="yby_progress">Lata: %1$d/%2$d</string>
     <string name="yby_not_selected">Jeszcze nie wybrano</string>
     <string name="yby_pick_for">Wybierz swoją piosenkę z %1$d</string>
     <string name="yby_pick">Wybierz</string>

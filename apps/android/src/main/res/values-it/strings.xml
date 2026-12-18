@@ -1683,7 +1683,7 @@
     <string name="yby_genre_hint">Genere, lingua o artista (facoltativo)</string>
     <string name="yby_summary">%1$d anni · %2$d brani per anno · una vincitrice ciascuno</string>
     <string name="yby_start">Inizia la sfida</string>
-    <string name="yby_progress">%1$d anni su %2$d</string>
+    <string name="yby_progress">Anni: %1$d/%2$d</string>
     <string name="yby_not_selected">Non ancora scelta</string>
     <string name="yby_pick_for">Scegli la tua canzone del %1$d</string>
     <string name="yby_pick">Scegli</string>

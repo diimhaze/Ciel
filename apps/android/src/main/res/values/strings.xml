@@ -1576,7 +1576,7 @@
     <string name="yby_genre_hint">Genre, language or artist (optional)</string>
     <string name="yby_summary">%1$d years · %2$d songs per year · one winner each</string>
     <string name="yby_start">Start challenge</string>
-    <string name="yby_progress">%1$d of %2$d years</string>
+    <string name="yby_progress">Years: %1$d/%2$d</string>
     <string name="yby_not_selected">Not selected yet</string>
     <string name="yby_pick_for">Choose your song of %1$d</string>
     <string name="yby_pick">Pick</string>
