@@ -1757,4 +1757,5 @@
     <string name="connect_peer_playing">正在播放 %1$s</string>
     <string name="connect_peer_away">不在此網路中</string>
     <string name="connect_forget">取消裝置配對</string>
+    <string name="connect_addons_on">%1$s 上的附加元件</string>
 </resources>

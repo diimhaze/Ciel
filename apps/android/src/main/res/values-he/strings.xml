@@ -1813,4 +1813,5 @@
     <string name="connect_peer_playing">מנגן %1$s</string>
     <string name="connect_peer_away">מחוץ לרשת זו</string>
     <string name="connect_forget">ביטול שיוך המכשיר</string>
+    <string name="connect_addons_on">תוספים ב־%1$s</string>
 </resources>

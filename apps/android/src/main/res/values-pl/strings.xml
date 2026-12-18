@@ -1841,4 +1841,5 @@
     <string name="connect_peer_playing">Odtwarzanie %1$s</string>
     <string name="connect_peer_away">Poza tą siecią</string>
     <string name="connect_forget">Rozłącz parę urządzeń</string>
+    <string name="connect_addons_on">Dodatki na %1$s</string>
 </resources>

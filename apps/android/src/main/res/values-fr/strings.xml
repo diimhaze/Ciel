@@ -1789,4 +1789,5 @@
     <string name="connect_peer_playing">Lecture de %1$s</string>
     <string name="connect_peer_away">Hors de ce réseau</string>
     <string name="connect_forget">Dissocier l’appareil</string>
+    <string name="connect_addons_on">Extensions sur %1$s</string>
 </resources>

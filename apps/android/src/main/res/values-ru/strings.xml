@@ -1822,4 +1822,5 @@
     <string name="connect_peer_playing">Воспроизводится %1$s</string>
     <string name="connect_peer_away">Вне этой сети</string>
     <string name="connect_forget">Разорвать сопряжение</string>
+    <string name="connect_addons_on">Дополнения на %1$s</string>
 </resources>

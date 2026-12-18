@@ -1727,4 +1727,5 @@
     <string name="connect_peer_playing">Riproduzione di %1$s</string>
     <string name="connect_peer_away">Fuori da questa rete</string>
     <string name="connect_forget">Dissocia dispositivo</string>
+    <string name="connect_addons_on">Componenti aggiuntivi su %1$s</string>
 </resources>

@@ -1793,4 +1793,5 @@
     <string name="connect_peer_playing">Reproduzindo %1$s</string>
     <string name="connect_peer_away">Fora desta rede</string>
     <string name="connect_forget">Desemparelhar dispositivo</string>
+    <string name="connect_addons_on">Complementos em %1$s</string>
 </resources>

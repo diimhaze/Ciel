@@ -1783,4 +1783,5 @@
     <string name="connect_peer_playing">%1$s चल रहा है</string>
     <string name="connect_peer_away">इस नेटवर्क से बाहर</string>
     <string name="connect_forget">डिवाइस अनपेयर करें</string>
+    <string name="connect_addons_on">%1$s पर ऐड-ऑन</string>
 </resources>
