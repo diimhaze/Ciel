@@ -1770,4 +1770,5 @@
     <string name="connect_playing_on">Wiedergabe auf %1$s</string>
     <string name="connect_to_pc">PC-Verbindung</string>
     <string name="connect_subtitle">Über Ciel für Desktop per WLAN, Hotspot oder USB abspielen.</string>
+    <string name="connect_off">Deaktiviert</string>
 </resources>

@@ -1685,4 +1685,5 @@
     <string name="connect_playing_on">Phát trên %1$s</string>
     <string name="connect_to_pc">Kết nối PC</string>
     <string name="connect_subtitle">Phát qua Ciel cho máy tính bằng Wi-Fi, điểm phát sóng hoặc USB.</string>
+    <string name="connect_off">Đã tắt</string>
 </resources>

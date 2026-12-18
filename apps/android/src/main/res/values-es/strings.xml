@@ -1747,4 +1747,5 @@
     <string name="connect_playing_on">Reproducción en %1$s</string>
     <string name="connect_to_pc">Conexión al PC</string>
     <string name="connect_subtitle">Reproduce en Ciel para escritorio por Wi-Fi, punto de acceso o USB.</string>
+    <string name="connect_off">Desactivado</string>
 </resources>
