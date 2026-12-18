@@ -332,6 +332,7 @@
     </plurals>
     <plurals name="download_waiting_count">
         <item quantity="one">%1$d en espera</item>
+        <item quantity="many">%1$d en espera</item>
         <item quantity="other">%1$d en espera</item>
     </plurals>
     <plurals name="download_done_count">

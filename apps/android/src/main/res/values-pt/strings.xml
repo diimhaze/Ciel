@@ -605,6 +605,7 @@
     </plurals>
     <plurals name="download_waiting_count">
         <item quantity="one">%1$d aguardando</item>
+        <item quantity="many">%1$d aguardando</item>
         <item quantity="other">%1$d aguardando</item>
     </plurals>
     <plurals name="download_done_count">
