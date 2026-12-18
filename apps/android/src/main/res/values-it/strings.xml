@@ -1298,7 +1298,7 @@
     <string name="queue_undo_action">Annulla</string>
     <string name="queue_cleared">Coda svuotata</string>
     <string name="queue_selected_count">Selezionati: %1$d</string>
-    <string name="queue_playlist_added">Aggiunti %1$d brani su %2$d</string>
+    <string name="queue_playlist_added">Brani aggiunti: %1$d/%2$d</string>
     <string name="queue_playlist_partial">%1$s (%2$d incompatibili, %3$d già presenti, %4$d non riusciti)</string>
     <string name="drive_backup_title">Backup su Google Drive</string>
     <string name="drive_backup_unavailable">Il backup su Google Drive richiede i servizi Google Play, non presenti su questo dispositivo.</string>

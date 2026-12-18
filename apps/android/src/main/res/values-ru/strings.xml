@@ -1368,7 +1368,7 @@
     <string name="queue_undo_action">Отменить</string>
     <string name="queue_cleared">Очередь очищена</string>
     <string name="queue_selected_count">Выбрано: %1$d</string>
-    <string name="queue_playlist_added">Добавлено %1$d из %2$d треков</string>
+    <string name="queue_playlist_added">Добавленные песни: %1$d/%2$d</string>
     <string name="queue_playlist_partial">%1$s (несовместимых: %2$d, уже есть: %3$d, ошибок: %4$d)</string>
     <string name="drive_backup_title">Резервная копия в Google Диске</string>
     <string name="drive_backup_unavailable">Для резервного копирования в Google Диск нужны сервисы Google Play, которых нет на этом устройстве.</string>

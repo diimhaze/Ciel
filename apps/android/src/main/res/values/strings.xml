@@ -1264,7 +1264,7 @@
     <string name="queue_undo_action">Undo</string>
     <string name="queue_cleared">Queue emptied</string>
     <string name="queue_selected_count">%1$d selected</string>
-    <string name="queue_playlist_added">%1$d of %2$d songs added</string>
+    <string name="queue_playlist_added">Songs added: %1$d/%2$d</string>
     <string name="queue_playlist_partial">%1$s (%2$d unsupported, %3$d already there, %4$d didn\'t work)</string>
     <string name="drive_backup_title">Google Drive backup</string>
     <string name="drive_backup_unavailable">Drive backup needs Google Play services, and this phone doesn\'t have them.</string>

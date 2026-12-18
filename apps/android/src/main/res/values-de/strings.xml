@@ -1339,7 +1339,7 @@
     <string name="queue_undo_action">Rückgängig</string>
     <string name="queue_cleared">Warteschlange geleert</string>
     <string name="queue_selected_count">%1$d ausgewählt</string>
-    <string name="queue_playlist_added">%1$d von %2$d Songs hinzugefügt</string>
+    <string name="queue_playlist_added">Hinzugefügte Songs: %1$d/%2$d</string>
     <string name="queue_playlist_partial">%1$s (%2$d nicht kompatibel, %3$d bereits vorhanden, %4$d fehlgeschlagen)</string>
     <string name="drive_backup_title">Google Drive-Sicherung</string>
     <string name="drive_backup_unavailable">Die Google Drive-Sicherung benötigt Google Play-Dienste, die auf diesem Gerät fehlen.</string>

@@ -1324,7 +1324,7 @@
     <string name="queue_undo_action">เลิกทำ</string>
     <string name="queue_cleared">ล้างคิวแล้ว</string>
     <string name="queue_selected_count">เลือก %1$d รายการ</string>
-    <string name="queue_playlist_added">เพิ่มแล้ว %1$d จาก %2$d เพลง</string>
+    <string name="queue_playlist_added">เพลงที่เพิ่ม: %1$d/%2$d</string>
     <string name="queue_playlist_partial">%1$s (ใช้ไม่ได้ %2$d, มีอยู่แล้ว %3$d, ล้มเหลว %4$d)</string>
     <string name="drive_backup_title">สำรองข้อมูลไปยัง Google ไดรฟ์</string>
     <string name="drive_backup_unavailable">การสำรองข้อมูลไปยัง Google ไดรฟ์ต้องใช้บริการ Google Play ซึ่งอุปกรณ์นี้ไม่มี</string>

@@ -1387,7 +1387,7 @@
     <string name="queue_undo_action">Cofnij</string>
     <string name="queue_cleared">Kolejka wyczyszczona</string>
     <string name="queue_selected_count">Wybrano: %1$d</string>
-    <string name="queue_playlist_added">Dodano %1$d z %2$d utworów</string>
+    <string name="queue_playlist_added">Dodane utwory: %1$d/%2$d</string>
     <string name="queue_playlist_partial">%1$s (niezgodne: %2$d, już dodane: %3$d, błędy: %4$d)</string>
     <string name="drive_backup_title">Kopia zapasowa na Dysku Google</string>
     <string name="drive_backup_unavailable">Kopia na Dysku Google wymaga Usług Google Play, których nie ma na tym urządzeniu.</string>

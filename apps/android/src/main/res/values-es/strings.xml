@@ -1331,7 +1331,7 @@
     <string name="queue_undo_action">Deshacer</string>
     <string name="queue_cleared">Cola vaciada</string>
     <string name="queue_selected_count">Seleccionadas: %1$d</string>
-    <string name="queue_playlist_added">Se añadieron %1$d de %2$d canciones</string>
+    <string name="queue_playlist_added">Canciones añadidas: %1$d/%2$d</string>
     <string name="queue_playlist_partial">%1$s (%2$d incompatibles, %3$d ya estaban, %4$d fallaron)</string>
     <string name="drive_backup_title">Copia de seguridad en Google Drive</string>
     <string name="drive_backup_unavailable">La copia en Google Drive necesita los servicios de Google Play, que este dispositivo no tiene.</string>

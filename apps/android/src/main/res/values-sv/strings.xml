@@ -1188,7 +1188,7 @@
     <string name="queue_undo_action">Ångra</string>
     <string name="queue_cleared">Kön rensad</string>
     <string name="queue_selected_count">%1$d markerade</string>
-    <string name="queue_playlist_added">Lade till %1$d av %2$d låtar</string>
+    <string name="queue_playlist_added">Tillagda låtar: %1$d/%2$d</string>
     <string name="queue_playlist_partial">%1$s (%2$d inkompatibla, %3$d fanns redan, %4$d misslyckades)</string>
     <string name="drive_backup_title">Säkerhetskopiering till Google Drive</string>
     <string name="drive_backup_unavailable">Säkerhetskopiering till Google Drive kräver Google Play-tjänster, som den här enheten inte har.</string>
