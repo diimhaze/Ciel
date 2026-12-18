@@ -1690,7 +1690,7 @@
     <string name="artist_catalog_loading">กำลังโหลดแค็ตตาล็อก…</string>
     <string name="artist_catalog_progress">กำลังดาวน์โหลด %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">ดาวน์โหลดแล้ว</string>
-    <string name="artist_catalog_confirm">ดาวน์โหลดทั้ง %1$d เพลงของศิลปินนี้หรือไม่</string>
+    <string name="artist_catalog_confirm">ดาวน์โหลดแทร็กของศิลปินหรือไม่ (%1$d)</string>
     <string name="yby_title">ปีต่อปี</string>
     <string name="yby_intro">เลือกเพลงโปรดของคุณจากทุกปี ผู้ชนะแต่ละเพลงจะเข้าเพลย์ลิสต์ของชาเลนจ์ทันทีตามลำดับปี</string>
     <string name="yby_start_year">ปีเริ่มต้น: %1$d</string>

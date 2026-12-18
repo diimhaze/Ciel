@@ -1667,7 +1667,7 @@
     <string name="artist_catalog_loading">Katalog yükleniyor…</string>
     <string name="artist_catalog_progress">İndiriliyor %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">İndirildi</string>
-    <string name="artist_catalog_confirm">Bu sanatçının %1$d parçasının tümü indirilsin mi?</string>
+    <string name="artist_catalog_confirm">Sanatçının parçaları indirilsin mi? (%1$d)</string>
     <string name="yby_title">Yıl Yıl</string>
     <string name="yby_intro">Her yıldan en sevdiğin şarkıyı seç. Her kazanan, yıl sırasıyla doğrudan meydan okumanın çalma listesine girer.</string>
     <string name="yby_start_year">Başlangıç yılı: %1$d</string>

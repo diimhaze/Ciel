@@ -1684,7 +1684,7 @@
     <string name="artist_catalog_loading">正在載入目錄…</string>
     <string name="artist_catalog_progress">正在下載 %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">已下載</string>
-    <string name="artist_catalog_confirm">下載這位藝人的全部 %1$d 首曲目？</string>
+    <string name="artist_catalog_confirm">下載這位藝人的曲目？ (%1$d)</string>
     <string name="yby_title">逐年挑戰</string>
     <string name="yby_intro">從每一年中選出你最愛的歌曲。每首獲選歌曲會立即依年份順序加入挑戰的播放清單。</string>
     <string name="yby_start_year">起始年份：%1$d</string>

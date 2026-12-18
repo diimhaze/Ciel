@@ -1554,7 +1554,7 @@
     <string name="artist_catalog_loading">Läser in katalog…</string>
     <string name="artist_catalog_progress">Hämtar %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">Hämtad</string>
-    <string name="artist_catalog_confirm">Hämta alla %1$d spår av artisten?</string>
+    <string name="artist_catalog_confirm">Hämta artistens spår? (%1$d)</string>
     <string name="yby_title">År för år</string>
     <string name="yby_intro">Välj din favoritlåt från varje år. Varje vinnare hamnar direkt i utmaningens spellista, i årsordning.</string>
     <string name="yby_start_year">Startår: %1$d</string>

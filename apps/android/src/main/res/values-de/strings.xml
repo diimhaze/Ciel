@@ -1710,7 +1710,7 @@
     <string name="artist_catalog_loading">Katalog wird geladen…</string>
     <string name="artist_catalog_progress">%1$d/%2$d werden heruntergeladen</string>
     <string name="artist_catalog_downloaded">Heruntergeladen</string>
-    <string name="artist_catalog_confirm">Alle %1$d Titel dieses Künstlers herunterladen?</string>
+    <string name="artist_catalog_confirm">Titel dieses Künstlers herunterladen (%1$d)</string>
     <string name="yby_title">Jahr für Jahr</string>
     <string name="yby_intro">Wähle deinen Lieblingssong aus jedem Jahr. Jeder Gewinner landet sofort in der Playlist der Challenge, nach Jahren sortiert.</string>
     <string name="yby_start_year">Startjahr: %1$d</string>

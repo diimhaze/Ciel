@@ -1684,7 +1684,7 @@
     <string name="artist_catalog_loading">Memuat katalog…</string>
     <string name="artist_catalog_progress">Mengunduh %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">Diunduh</string>
-    <string name="artist_catalog_confirm">Unduh semua %1$d lagu artis ini?</string>
+    <string name="artist_catalog_confirm">Unduh lagu artis ini? (%1$d)</string>
     <string name="yby_title">Tahun demi Tahun</string>
     <string name="yby_intro">Pilih lagu favoritmu dari setiap tahun. Setiap pemenang langsung masuk ke playlist tantangan, urut berdasarkan tahun.</string>
     <string name="yby_start_year">Tahun mulai: %1$d</string>

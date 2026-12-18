@@ -1685,7 +1685,7 @@
     <string name="artist_catalog_loading">カタログを読み込み中…</string>
     <string name="artist_catalog_progress">ダウンロード中 %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">ダウンロード済み</string>
-    <string name="artist_catalog_confirm">このアーティストの全%1$d曲をダウンロードしますか？</string>
+    <string name="artist_catalog_confirm">アーティストの曲をダウンロードしますか？ (%1$d)</string>
     <string name="yby_title">イヤー・バイ・イヤー</string>
     <string name="yby_intro">毎年からお気に入りの1曲を選びましょう。選んだ曲はすぐにチャレンジのプレイリストに年順で追加されます。</string>
     <string name="yby_start_year">開始年: %1$d</string>

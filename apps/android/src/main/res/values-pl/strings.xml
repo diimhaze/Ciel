@@ -1768,7 +1768,7 @@
     <string name="artist_catalog_loading">Wczytywanie katalogu…</string>
     <string name="artist_catalog_progress">Pobieranie %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">Pobrano</string>
-    <string name="artist_catalog_confirm">Pobrać wszystkie utwory tego artysty (%1$d)?</string>
+    <string name="artist_catalog_confirm">Pobrać utwory artysty? (%1$d)</string>
     <string name="yby_title">Rok po roku</string>
     <string name="yby_intro">Wybierz ulubioną piosenkę z każdego roku. Każdy zwycięzca od razu trafia do playlisty wyzwania, w kolejności lat.</string>
     <string name="yby_start_year">Rok początkowy: %1$d</string>

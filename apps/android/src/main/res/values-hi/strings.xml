@@ -1710,7 +1710,7 @@
     <string name="artist_catalog_loading">कैटलॉग लोड हो रहा है…</string>
     <string name="artist_catalog_progress">डाउनलोड हो रहा है %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">डाउनलोड किया गया</string>
-    <string name="artist_catalog_confirm">इस कलाकार के सभी %1$d ट्रैक डाउनलोड करें?</string>
+    <string name="artist_catalog_confirm">कलाकार के ट्रैक डाउनलोड करें? (%1$d)</string>
     <string name="yby_title">साल-दर-साल</string>
     <string name="yby_intro">हर साल से अपना पसंदीदा गाना चुनें। हर विजेता सीधे चैलेंज की प्लेलिस्ट में साल के क्रम में जाता है।</string>
     <string name="yby_start_year">शुरुआती साल: %1$d</string>

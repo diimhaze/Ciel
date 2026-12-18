@@ -1567,7 +1567,7 @@
     <string name="artist_catalog_loading">Loading catalog…</string>
     <string name="artist_catalog_progress">Downloading %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">Downloaded</string>
-    <string name="artist_catalog_confirm">Download all %1$d tracks by this artist?</string>
+    <string name="artist_catalog_confirm">Download this artist’s tracks? (%1$d)</string>
     <string name="yby_title">Year by Year</string>
     <string name="yby_intro">Pick your favourite song from every year. Each winner goes straight into the challenge\'s playlist, in year order.</string>
     <string name="yby_start_year">Starting year: %1$d</string>

@@ -1674,7 +1674,7 @@
     <string name="artist_catalog_loading">Caricamento catalogo…</string>
     <string name="artist_catalog_progress">Download %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">Scaricato</string>
-    <string name="artist_catalog_confirm">Scaricare tutti i %1$d brani di questo artista?</string>
+    <string name="artist_catalog_confirm">Scaricare i brani dell’artista? (%1$d)</string>
     <string name="yby_title">Anno per anno</string>
     <string name="yby_intro">Scegli la tua canzone preferita di ogni anno. Ogni vincitrice entra subito nella playlist della sfida, in ordine di anno.</string>
     <string name="yby_start_year">Anno di inizio: %1$d</string>

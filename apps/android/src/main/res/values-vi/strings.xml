@@ -1625,7 +1625,7 @@
     <string name="artist_catalog_loading">Đang tải danh mục…</string>
     <string name="artist_catalog_progress">Đang tải xuống %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">Đã tải xuống</string>
-    <string name="artist_catalog_confirm">Tải xuống toàn bộ %1$d bài của nghệ sĩ này?</string>
+    <string name="artist_catalog_confirm">Tải các bài của nghệ sĩ? (%1$d)</string>
     <string name="yby_title">Từng năm một</string>
     <string name="yby_intro">Chọn bài hát yêu thích của bạn từ mỗi năm. Mỗi bài thắng được thêm ngay vào danh sách phát của thử thách, theo thứ tự năm.</string>
     <string name="yby_start_year">Năm bắt đầu: %1$d</string>

@@ -1544,7 +1544,7 @@
     <string name="artist_catalog_loading">카탈로그 불러오는 중…</string>
     <string name="artist_catalog_progress">다운로드 중 %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">다운로드됨</string>
-    <string name="artist_catalog_confirm">이 아티스트의 곡 %1$d개를 모두 다운로드할까요?</string>
+    <string name="artist_catalog_confirm">아티스트의 곡을 다운로드할까요? (%1$d)</string>
     <string name="yby_title">연도별 챌린지</string>
     <string name="yby_intro">매년 가장 좋아하는 노래를 하나씩 고르세요. 고른 곡은 바로 챌린지 재생목록에 연도순으로 들어갑니다.</string>
     <string name="yby_start_year">시작 연도: %1$d</string>

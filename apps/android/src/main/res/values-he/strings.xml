@@ -1740,7 +1740,7 @@
     <string name="artist_catalog_loading">הקטלוג נטען…</string>
     <string name="artist_catalog_progress">מוריד %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">הורד</string>
-    <string name="artist_catalog_confirm">להוריד את כל %1$d הרצועות של האמן?</string>
+    <string name="artist_catalog_confirm">להוריד את רצועות האמן? (%1$d)</string>
     <string name="yby_title">שנה אחר שנה</string>
     <string name="yby_intro">בחרו את השיר האהוב עליכם מכל שנה. כל זוכה נכנס ישר לפלייליסט של האתגר, לפי סדר השנים.</string>
     <string name="yby_start_year">שנת התחלה: %1$d</string>

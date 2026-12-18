@@ -1749,7 +1749,7 @@
     <string name="artist_catalog_loading">Загрузка каталога…</string>
     <string name="artist_catalog_progress">Скачивание %1$d/%2$d</string>
     <string name="artist_catalog_downloaded">Скачано</string>
-    <string name="artist_catalog_confirm">Скачать все треки этого исполнителя (%1$d)?</string>
+    <string name="artist_catalog_confirm">Скачать треки исполнителя? (%1$d)</string>
     <string name="yby_title">Год за годом</string>
     <string name="yby_intro">Выберите любимую песню каждого года. Каждый победитель сразу попадает в плейлист испытания, по порядку лет.</string>
     <string name="yby_start_year">Начальный год: %1$d</string>
