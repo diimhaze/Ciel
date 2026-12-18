@@ -1730,4 +1730,5 @@
     <string name="equalizer_curve_brighter">明るさを上げる</string>
     <string name="equalizer_curve_warmer">温かみを増やす</string>
     <string name="equalizer_curve_higher">中音域を上げる</string>
+    <string name="equalizer_curve_lower">中音域を下げる</string>
 </resources>

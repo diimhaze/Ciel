@@ -1794,4 +1794,5 @@
     <string name="equalizer_curve_brighter">Повысить яркость</string>
     <string name="equalizer_curve_warmer">Добавить теплоту</string>
     <string name="equalizer_curve_higher">Повысить средние частоты</string>
+    <string name="equalizer_curve_lower">Понизить средние частоты</string>
 </resources>

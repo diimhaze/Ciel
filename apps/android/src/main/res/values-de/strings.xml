@@ -1755,4 +1755,5 @@
     <string name="equalizer_curve_brighter">Helligkeit erhöhen</string>
     <string name="equalizer_curve_warmer">Wärme erhöhen</string>
     <string name="equalizer_curve_higher">Mitten anheben</string>
+    <string name="equalizer_curve_lower">Mitten absenken</string>
 </resources>

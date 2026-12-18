@@ -1729,4 +1729,5 @@
     <string name="equalizer_curve_brighter">提高明亮度</string>
     <string name="equalizer_curve_warmer">增加溫暖度</string>
     <string name="equalizer_curve_higher">提高中頻</string>
+    <string name="equalizer_curve_lower">降低中頻</string>
 </resources>

@@ -1670,4 +1670,5 @@
     <string name="equalizer_curve_brighter">Tăng độ sáng</string>
     <string name="equalizer_curve_warmer">Tăng độ ấm</string>
     <string name="equalizer_curve_higher">Tăng âm trung</string>
+    <string name="equalizer_curve_lower">Giảm âm trung</string>
 </resources>
