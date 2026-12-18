@@ -107,6 +107,8 @@ fun DiscordLoginScreen(
     var webView by remember { mutableStateOf<WebView?>(null) }
     var canGoBack by remember { mutableStateOf(false) }
 
+    var generation by remember { androidx.compose.runtime.mutableIntStateOf(0) }
+    androidx.compose.runtime.key(generation) {
     AndroidView(
         modifier = modifier.fillMaxSize(),
         factory = { context ->
@@ -138,6 +140,13 @@ fun DiscordLoginScreen(
                 }
 
                 webViewClient = object : WebViewClient() {
+                    override fun onRenderProcessGone(view: WebView, detail: android.webkit.RenderProcessGoneDetail): Boolean {
+                        webView = null
+                        app.ciel.haze.data.web.disposeWebView(view)
+                        generation++
+                        return true
+                    }
+
                     @Deprecated("Deprecated in Java")
                     override fun shouldOverrideUrlLoading(view: WebView, url: String): Boolean {
                         if (!isAllowedDiscordWebUrl(url)) return true
@@ -193,7 +202,9 @@ fun DiscordLoginScreen(
                 loadUrl("https://discord.com/login")
             }
         },
+        onRelease = { app.ciel.haze.data.web.disposeWebView(it) },
     )
+    }
 
     BackHandler(enabled = canGoBack) {
         webView?.goBack()
