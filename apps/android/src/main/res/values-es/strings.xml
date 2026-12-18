@@ -362,6 +362,7 @@
     <string name="less">Menos</string>
     <plurals name="songs_will_play_next">
         <item quantity="one">%1$d canción se reproducirá a continuación</item>
+        <item quantity="many">%1$d canciones se reproducirán a continuación</item>
         <item quantity="other">%1$d canciones se reproducirán a continuación</item>
     </plurals>
     <plurals name="songs_added_to_queue">

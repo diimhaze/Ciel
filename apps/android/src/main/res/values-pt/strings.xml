@@ -629,6 +629,7 @@
     </plurals>
     <plurals name="songs_will_play_next">
         <item quantity="one">%1$d música tocará a seguir</item>
+        <item quantity="many">%1$d músicas tocarão a seguir</item>
         <item quantity="other">%1$d músicas tocarão a seguir</item>
     </plurals>
     <plurals name="songs_added_to_queue">
