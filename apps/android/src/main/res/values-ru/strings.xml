@@ -1645,7 +1645,7 @@
     <string name="studio_less_like">Меньше такого</string>
     <string name="studio_avoiding">Без: %1$s</string>
     <string name="studio_like">На основе: %1$s</string>
-    <string name="studio_song_count">Около %1$d треков</string>
+    <string name="studio_song_count">≈ %1$d · Песни</string>
     <string name="studio_discovery">Знакомое ↔ новое для вас</string>
     <string name="studio_underground">Популярное ↔ андеграунд</string>
     <string name="studio_energy_steady">Ровно</string>

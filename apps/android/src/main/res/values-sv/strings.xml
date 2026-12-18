@@ -1450,7 +1450,7 @@
     <string name="studio_less_like">Mindre sådant</string>
     <string name="studio_avoiding">Utelämnat: %1$s</string>
     <string name="studio_like">Utgår från: %1$s</string>
-    <string name="studio_song_count">Ungefär %1$d låtar</string>
+    <string name="studio_song_count">≈ %1$d · Låtar</string>
     <string name="studio_discovery">Bekant ↔ nytt för dig</string>
     <string name="studio_underground">Populärt ↔ underground</string>
     <string name="studio_energy_steady">Jämnt</string>

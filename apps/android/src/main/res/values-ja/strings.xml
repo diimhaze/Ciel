@@ -1581,7 +1581,7 @@
     <string name="studio_less_like">似た曲を減らす</string>
     <string name="studio_avoiding">除外：%1$s</string>
     <string name="studio_like">起点：%1$s</string>
-    <string name="studio_song_count">約%1$d曲</string>
+    <string name="studio_song_count">≈ %1$d · 曲</string>
     <string name="studio_discovery">おなじみ ↔ 初めて</string>
     <string name="studio_underground">人気 ↔ アンダーグラウンド</string>
     <string name="studio_energy_steady">一定</string>

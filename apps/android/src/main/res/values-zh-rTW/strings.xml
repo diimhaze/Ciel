@@ -1580,7 +1580,7 @@
     <string name="studio_less_like">少來點類似的</string>
     <string name="studio_avoiding">排除：%1$s</string>
     <string name="studio_like">參考：%1$s</string>
-    <string name="studio_song_count">約 %1$d 首歌</string>
+    <string name="studio_song_count">≈ %1$d · 歌曲</string>
     <string name="studio_discovery">熟悉 ↔ 新鮮</string>
     <string name="studio_underground">熱門 ↔ 小眾</string>
     <string name="studio_energy_steady">平穩</string>

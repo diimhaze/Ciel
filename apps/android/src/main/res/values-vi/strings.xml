@@ -1521,7 +1521,7 @@
     <string name="studio_less_like">Bớt bài như này</string>
     <string name="studio_avoiding">Bỏ qua: %1$s</string>
     <string name="studio_like">Bắt đầu từ: %1$s</string>
-    <string name="studio_song_count">Khoảng %1$d bài</string>
+    <string name="studio_song_count">≈ %1$d · Bài hát</string>
     <string name="studio_discovery">Quen thuộc ↔ mới với bạn</string>
     <string name="studio_underground">Phổ biến ↔ underground</string>
     <string name="studio_energy_steady">Đều đặn</string>

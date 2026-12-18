@@ -1636,7 +1636,7 @@
     <string name="studio_less_like">פחות כאלה</string>
     <string name="studio_avoiding">בלי: %1$s</string>
     <string name="studio_like">החל מ: %1$s</string>
-    <string name="studio_song_count">בערך %1$d שירים</string>
+    <string name="studio_song_count">≈ %1$d · שירים</string>
     <string name="studio_discovery">מוכר ↔ חדש לך</string>
     <string name="studio_underground">פופולרי ↔ אנדרגראונד</string>
     <string name="studio_energy_steady">יציב</string>

@@ -1664,7 +1664,7 @@
     <string name="studio_less_like">Mniej takich</string>
     <string name="studio_avoiding">Pominięte: %1$s</string>
     <string name="studio_like">Na bazie: %1$s</string>
-    <string name="studio_song_count">Około %1$d utworów</string>
+    <string name="studio_song_count">≈ %1$d · Piosenki</string>
     <string name="studio_discovery">Znane ↔ nowe dla ciebie</string>
     <string name="studio_underground">Popularne ↔ underground</string>
     <string name="studio_energy_steady">Równo</string>

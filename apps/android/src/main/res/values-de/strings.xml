@@ -1606,7 +1606,7 @@
     <string name="studio_less_like">Weniger davon</string>
     <string name="studio_avoiding">Ausgelassen: %1$s</string>
     <string name="studio_like">Ausgehend von: %1$s</string>
-    <string name="studio_song_count">Etwa %1$d Songs</string>
+    <string name="studio_song_count">≈ %1$d · Songs</string>
     <string name="studio_discovery">Vertraut ↔ neu für dich</string>
     <string name="studio_underground">Bekannt ↔ Underground</string>
     <string name="studio_energy_steady">Gleichmäßig</string>

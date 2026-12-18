@@ -1580,7 +1580,7 @@
     <string name="studio_less_like">Kurangi seperti ini</string>
     <string name="studio_avoiding">Tanpa: %1$s</string>
     <string name="studio_like">Mulai dari: %1$s</string>
-    <string name="studio_song_count">Sekitar %1$d lagu</string>
+    <string name="studio_song_count">≈ %1$d · Lagu</string>
     <string name="studio_discovery">Familier ↔ baru untukmu</string>
     <string name="studio_underground">Populer ↔ underground</string>
     <string name="studio_energy_steady">Stabil</string>

@@ -1606,7 +1606,7 @@
     <string name="studio_less_like">ऐसे कम</string>
     <string name="studio_avoiding">छोड़े गए: %1$s</string>
     <string name="studio_like">इनसे शुरू: %1$s</string>
-    <string name="studio_song_count">लगभग %1$d गाने</string>
+    <string name="studio_song_count">≈ %1$d · गाने</string>
     <string name="studio_discovery">जाने-पहचाने ↔ आपके लिए नए</string>
     <string name="studio_underground">लोकप्रिय ↔ अंडरग्राउंड</string>
     <string name="studio_energy_steady">एक जैसा</string>

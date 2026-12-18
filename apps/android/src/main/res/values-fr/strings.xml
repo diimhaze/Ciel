@@ -1632,7 +1632,7 @@
     <string name="studio_less_like">Moins comme ça</string>
     <string name="studio_avoiding">Exclu : %1$s</string>
     <string name="studio_like">À partir de : %1$s</string>
-    <string name="studio_song_count">Environ %1$d titres</string>
+    <string name="studio_song_count">≈ %1$d · Chansons</string>
     <string name="studio_discovery">Connu ↔ nouveau pour toi</string>
     <string name="studio_underground">Populaire ↔ underground</string>
     <string name="studio_energy_steady">Régulier</string>
