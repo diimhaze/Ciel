@@ -38,7 +38,7 @@
     <string name="studio_energy_wind_down">Wind down</string>
     <string name="studio_progress">Songs: %1$d · Catalogues searched: %2$d/%3$d</string>
     <string name="studio_some_failed">Some catalogues didn’t answer. The draft uses the rest.</string>
-    <string name="studio_shortfall">Found %1$d fewer songs than asked for. Try a broader description.</string>
+    <string name="studio_shortfall">Song shortfall: %1$d. Try a broader description.</string>
     <string name="studio_saved">Saved “%1$s”</string>
     <string name="studio_saved_here">Saved “%1$s” on this device</string>
     <string name="studio_describe_instead">Describe it and let Ciel build it</string>

@@ -1641,7 +1641,7 @@
     <string name="studio_energy_wind_down">Retour au calme</string>
     <string name="studio_progress">Chansons: %1$d · Catalogues consultés: %2$d/%3$d</string>
     <string name="studio_some_failed">Certains catalogues n’ont pas répondu. Le brouillon utilise les autres.</string>
-    <string name="studio_shortfall">%1$d titres de moins que demandé. Essaie une description plus large.</string>
+    <string name="studio_shortfall">Titres manquants: %1$d. Essayez une description plus large.</string>
     <string name="studio_saved">« %1$s » enregistrée</string>
     <string name="studio_saved_here">« %1$s » enregistrée sur cet appareil</string>
     <string name="studio_describe_instead">Décris-la et laisse Ciel la créer</string>

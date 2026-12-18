@@ -1572,7 +1572,7 @@
     <string name="studio_energy_wind_down">Sakinleşen</string>
     <string name="studio_progress">Şarkılar: %1$d · Aranan kataloglar: %2$d/%3$d</string>
     <string name="studio_some_failed">Bazı kataloglar yanıt vermedi. Taslak diğerlerini kullanıyor.</string>
-    <string name="studio_shortfall">İstenenden %1$d şarkı az bulundu. Daha geniş bir tarif dene.</string>
+    <string name="studio_shortfall">Eksik şarkılar: %1$d. Daha geniş bir açıklama deneyin.</string>
     <string name="studio_saved">“%1$s” kaydedildi</string>
     <string name="studio_saved_here">“%1$s” bu cihaza kaydedildi</string>
     <string name="studio_describe_instead">Anlat, Ciel oluştursun</string>

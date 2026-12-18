@@ -1615,7 +1615,7 @@
     <string name="studio_energy_wind_down">Ausklingend</string>
     <string name="studio_progress">Songs: %1$d · Durchsuchte Kataloge: %2$d/%3$d</string>
     <string name="studio_some_failed">Einige Kataloge haben nicht geantwortet. Der Entwurf nutzt die übrigen.</string>
-    <string name="studio_shortfall">%1$d Songs weniger gefunden als gewünscht. Versuch eine breitere Beschreibung.</string>
+    <string name="studio_shortfall">Fehlende Songs: %1$d. Versuche eine breitere Beschreibung.</string>
     <string name="studio_saved">„%1$s“ gespeichert</string>
     <string name="studio_saved_here">„%1$s“ auf diesem Gerät gespeichert</string>
     <string name="studio_describe_instead">Beschreiben und Ciel bauen lassen</string>

@@ -1595,7 +1595,7 @@
     <string name="studio_energy_wind_down">ค่อยๆ ผ่อนคลาย</string>
     <string name="studio_progress">เพลง: %1$d · แค็ตตาล็อกที่ค้นหา: %2$d/%3$d</string>
     <string name="studio_some_failed">บางแคตตาล็อกไม่ตอบ ร่างนี้ใช้ส่วนที่เหลือ</string>
-    <string name="studio_shortfall">พบเพลงน้อยกว่าที่ขอ %1$d เพลง ลองอธิบายให้กว้างขึ้น</string>
+    <string name="studio_shortfall">เพลงที่ขาด: %1$d. ลองใช้คำอธิบายที่กว้างขึ้น.</string>
     <string name="studio_saved">บันทึก “%1$s” แล้ว</string>
     <string name="studio_saved_here">บันทึก “%1$s” ในอุปกรณ์นี้แล้ว</string>
     <string name="studio_describe_instead">อธิบายแล้วให้ Ciel สร้างให้</string>

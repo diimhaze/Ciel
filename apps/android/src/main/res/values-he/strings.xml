@@ -1645,7 +1645,7 @@
     <string name="studio_energy_wind_down">הרגעה</string>
     <string name="studio_progress">שירים: %1$d · קטלוגים שנסרקו: %2$d/%3$d</string>
     <string name="studio_some_failed">חלק מהקטלוגים לא ענו. הטיוטה משתמשת בשאר.</string>
-    <string name="studio_shortfall">נמצאו %1$d שירים פחות ממה שביקשת. נסה תיאור רחב יותר.</string>
+    <string name="studio_shortfall">שירים חסרים: %1$d. נסו תיאור רחב יותר.</string>
     <string name="studio_saved">„%1$s” נשמר</string>
     <string name="studio_saved_here">„%1$s” נשמר במכשיר הזה</string>
     <string name="studio_describe_instead">תאר ו-Ciel יבנה</string>

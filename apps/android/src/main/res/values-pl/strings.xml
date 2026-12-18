@@ -1673,7 +1673,7 @@
     <string name="studio_energy_wind_down">Wyciszenie</string>
     <string name="studio_progress">Piosenki: %1$d · Przeszukane katalogi: %2$d/%3$d</string>
     <string name="studio_some_failed">Niektóre katalogi nie odpowiedziały. Szkic korzysta z pozostałych.</string>
-    <string name="studio_shortfall">Znaleziono o %1$d utworów mniej niż chciałeś. Spróbuj szerszego opisu.</string>
+    <string name="studio_shortfall">Brakujące utwory: %1$d. Wypróbuj szerszy opis.</string>
     <string name="studio_saved">Zapisano „%1$s”</string>
     <string name="studio_saved_here">Zapisano „%1$s” na tym urządzeniu</string>
     <string name="studio_describe_instead">Opisz, a Ciel ją zbuduje</string>

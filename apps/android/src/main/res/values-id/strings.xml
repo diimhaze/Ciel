@@ -1589,7 +1589,7 @@
     <string name="studio_energy_wind_down">Makin tenang</string>
     <string name="studio_progress">Lagu: %1$d · Katalog yang dicari: %2$d/%3$d</string>
     <string name="studio_some_failed">Beberapa katalog tidak merespons. Draf memakai sisanya.</string>
-    <string name="studio_shortfall">Ditemukan %1$d lagu lebih sedikit dari permintaan. Coba deskripsi yang lebih luas.</string>
+    <string name="studio_shortfall">Lagu kurang: %1$d. Coba deskripsi yang lebih luas.</string>
     <string name="studio_saved">“%1$s” disimpan</string>
     <string name="studio_saved_here">“%1$s” disimpan di perangkat ini</string>
     <string name="studio_describe_instead">Jelaskan dan biarkan Ciel membuatnya</string>

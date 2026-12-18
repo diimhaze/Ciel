@@ -1589,7 +1589,7 @@
     <string name="studio_energy_wind_down">渐缓</string>
     <string name="studio_progress">歌曲: %1$d · 已搜索的目录: %2$d/%3$d</string>
     <string name="studio_some_failed">部分曲库没有响应，草稿使用其余曲库生成。</string>
-    <string name="studio_shortfall">比要求少找到 %1$d 首歌。试试更宽泛的描述。</string>
+    <string name="studio_shortfall">缺少的歌曲: %1$d. 请尝试更宽泛的描述.</string>
     <string name="studio_saved">已保存“%1$s”</string>
     <string name="studio_saved_here">已将“%1$s”保存到此设备</string>
     <string name="studio_describe_instead">描述一下，让 Ciel 来做</string>

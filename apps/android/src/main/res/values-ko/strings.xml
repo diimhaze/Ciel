@@ -1449,7 +1449,7 @@
     <string name="studio_energy_wind_down">차분하게 마무리</string>
     <string name="studio_progress">음악: %1$d · 검색한 카탈로그: %2$d/%3$d</string>
     <string name="studio_some_failed">일부 카탈로그가 응답하지 않았습니다. 나머지로 초안을 만들었습니다.</string>
-    <string name="studio_shortfall">요청보다 %1$d곡 적게 찾았습니다. 더 넓게 설명해 보세요.</string>
+    <string name="studio_shortfall">부족한 곡: %1$d. 더 폭넓은 설명을 시도하세요.</string>
     <string name="studio_saved">“%1$s” 저장됨</string>
     <string name="studio_saved_here">“%1$s”을(를) 이 기기에 저장함</string>
     <string name="studio_describe_instead">설명하면 Ciel이 만들어 드려요</string>

@@ -1459,7 +1459,7 @@
     <string name="studio_energy_wind_down">Nedvarvning</string>
     <string name="studio_progress">Låtar: %1$d · Genomsökta kataloger: %2$d/%3$d</string>
     <string name="studio_some_failed">Vissa kataloger svarade inte. Utkastet använder resten.</string>
-    <string name="studio_shortfall">Hittade %1$d färre låtar än önskat. Prova en bredare beskrivning.</string>
+    <string name="studio_shortfall">Saknade låtar: %1$d. Prova en bredare beskrivning.</string>
     <string name="studio_saved">Sparade ”%1$s”</string>
     <string name="studio_saved_here">Sparade ”%1$s” på den här enheten</string>
     <string name="studio_describe_instead">Beskriv den och låt Ciel bygga den</string>
