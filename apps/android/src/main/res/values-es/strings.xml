@@ -1132,6 +1132,7 @@
     </plurals>
     <plurals name="added_to_playlists_notice">
         <item quantity="one">Agregada a %1$d playlist</item>
+        <item quantity="many">Agregada a %1$d playlists</item>
         <item quantity="other">Agregada a %1$d playlists</item>
     </plurals>
     <string name="party_queue_full">La cola está llena (máximo %d canciones en la fiesta)</string>

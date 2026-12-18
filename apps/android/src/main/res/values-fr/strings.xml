@@ -1161,6 +1161,7 @@
     </plurals>
     <plurals name="added_to_playlists_notice">
         <item quantity="one">Ajouté à %1$d playlist</item>
+        <item quantity="many">Ajouté à %1$d playlists</item>
         <item quantity="other">Ajouté à %1$d playlists</item>
     </plurals>
     <string name="party_queue_full">La file est pleine (%d titres maximum dans la session)</string>
