@@ -1739,4 +1739,5 @@
     <string name="connect_peer_connected">Bağlantı etkin</string>
     <string name="connect_peer_playing">%1$s çalınıyor</string>
     <string name="connect_peer_away">Bu ağın dışında</string>
+    <string name="connect_forget">Cihaz eşleşmesini kaldır</string>
 </resources>

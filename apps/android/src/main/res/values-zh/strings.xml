@@ -1756,4 +1756,5 @@
     <string name="connect_peer_connected">连接中</string>
     <string name="connect_peer_playing">正在播放 %1$s</string>
     <string name="connect_peer_away">不在此网络中</string>
+    <string name="connect_forget">取消设备配对</string>
 </resources>

@@ -1757,4 +1757,5 @@
     <string name="connect_peer_connected">接続中</string>
     <string name="connect_peer_playing">%1$s を再生中</string>
     <string name="connect_peer_away">このネットワークの外</string>
+    <string name="connect_forget">ペア設定を解除</string>
 </resources>

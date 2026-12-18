@@ -1626,4 +1626,5 @@
     <string name="connect_peer_connected">Anslutning aktiv</string>
     <string name="connect_peer_playing">Spelar %1$s</string>
     <string name="connect_peer_away">Utanför detta nätverk</string>
+    <string name="connect_forget">Avsluta parkoppling</string>
 </resources>

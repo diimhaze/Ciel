@@ -1782,4 +1782,5 @@
     <string name="connect_peer_connected">Verbindung aktiv</string>
     <string name="connect_peer_playing">%1$s wird wiedergegeben</string>
     <string name="connect_peer_away">Außerhalb dieses Netzwerks</string>
+    <string name="connect_forget">Gerät entkoppeln</string>
 </resources>

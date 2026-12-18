@@ -1616,4 +1616,5 @@
     <string name="connect_peer_connected">연결 활성</string>
     <string name="connect_peer_playing">%1$s 재생 중</string>
     <string name="connect_peer_away">이 네트워크 외부</string>
+    <string name="connect_forget">기기 페어링 해제</string>
 </resources>

@@ -1762,4 +1762,5 @@
     <string name="connect_peer_connected">การเชื่อมต่อทำงานอยู่</string>
     <string name="connect_peer_playing">กำลังเล่น %1$s</string>
     <string name="connect_peer_away">นอกเครือข่ายนี้</string>
+    <string name="connect_forget">ยกเลิกการจับคู่อุปกรณ์</string>
 </resources>

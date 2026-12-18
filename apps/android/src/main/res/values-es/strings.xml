@@ -1759,4 +1759,5 @@
     <string name="connect_peer_connected">Conexión activa</string>
     <string name="connect_peer_playing">Reproduciendo %1$s</string>
     <string name="connect_peer_away">Fuera de esta red</string>
+    <string name="connect_forget">Desvincular dispositivo</string>
 </resources>

@@ -1756,4 +1756,5 @@
     <string name="connect_peer_connected">Koneksi aktif</string>
     <string name="connect_peer_playing">Memutar %1$s</string>
     <string name="connect_peer_away">Di luar jaringan ini</string>
+    <string name="connect_forget">Lepas pasangan perangkat</string>
 </resources>
