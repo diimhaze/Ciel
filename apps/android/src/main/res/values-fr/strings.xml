@@ -1345,6 +1345,7 @@
     <string name="disable_spotify_canvas_subtitle">Ne jamais utiliser Spotify Canvas. Les pochettes animées viennent des autres sources</string>
     <plurals name="queue_removed_count">
         <item quantity="one">%1$d titre retiré</item>
+        <item quantity="many">%1$d titres retirés</item>
         <item quantity="other">%1$d titres retirés</item>
     </plurals>
     <string name="queue_removed_song">%1$s retiré</string>

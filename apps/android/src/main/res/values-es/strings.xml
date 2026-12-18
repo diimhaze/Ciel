@@ -1316,6 +1316,7 @@
     <string name="disable_spotify_canvas_subtitle">No usar nunca Spotify Canvas. Las portadas animadas vendrán de las demás fuentes</string>
     <plurals name="queue_removed_count">
         <item quantity="one">Se quitó %1$d canción</item>
+        <item quantity="many">Se quitaron %1$d canciones</item>
         <item quantity="other">Se quitaron %1$d canciones</item>
     </plurals>
     <string name="queue_removed_song">Se quitó %1$s</string>

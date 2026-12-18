@@ -1283,6 +1283,7 @@
     <string name="disable_spotify_canvas_subtitle">Non usare mai Spotify Canvas. Le copertine animate arrivano dalle altre fonti</string>
     <plurals name="queue_removed_count">
         <item quantity="one">%1$d brano rimosso</item>
+        <item quantity="many">%1$d brani rimossi</item>
         <item quantity="other">%1$d brani rimossi</item>
     </plurals>
     <string name="queue_removed_song">%1$s rimosso</string>
