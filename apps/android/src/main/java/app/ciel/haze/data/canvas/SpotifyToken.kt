@@ -133,6 +133,14 @@ object SpotifyToken {
                 webChromeClient = QuietWebChromeClient()
 
                 webViewClient = object : WebViewClient() {
+                    override fun onRenderProcessGone(view: WebView, detail: android.webkit.RenderProcessGoneDetail): Boolean {
+                        deferred.complete(null)
+                        (view.parent as? android.view.ViewGroup)?.removeView(view)
+                        view.destroy()
+                        webView = null
+                        return true
+                    }
+
                     override fun shouldOverrideUrlLoading(view: WebView, url: String): Boolean =
                         !isAllowedSpotifyWebUrl(url)
 
