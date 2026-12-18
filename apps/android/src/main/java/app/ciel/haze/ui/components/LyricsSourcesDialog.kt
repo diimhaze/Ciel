@@ -286,7 +286,7 @@ private fun ReorderableSourceList(
         }
     }
 
-    val screenHeight = LocalConfiguration.current.screenHeightDp.dp
+    val screenHeight = app.ciel.haze.ui.components.windowHeight()
     val dynamicMaxHeight = (screenHeight * 0.42f).coerceIn(180.dp, SOURCES_MAX_HEIGHT)
 
     Column(
