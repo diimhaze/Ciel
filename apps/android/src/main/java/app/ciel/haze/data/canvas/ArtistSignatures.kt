@@ -2,6 +2,7 @@ package app.ciel.haze.data.canvas
 
 import app.ciel.haze.data.DebugLog as Log
 import app.ciel.haze.data.Http
+import app.ciel.haze.data.sources.addon.AddonAuth
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -83,8 +84,7 @@ object ArtistSignatureRepository {
         runCatching {
             val base = normalizeBaseUrl(baseUrl)
             if (!isValidBaseUrl(base)) return@runCatching false
-            val request = Request.Builder().url("$base/v1/health").get().build()
-            Http.client.newCall(request).execute().use { it.isSuccessful }
+            get("$base/v1/health") != null
         }.getOrDefault(false)
     }
 
@@ -94,7 +94,7 @@ object ArtistSignatureRepository {
         return "${normalizeBaseUrl(baseUrl)}\n$name"
     }
 
-    private fun lookup(artistName: String, baseUrl: String): Entry? {
+    private suspend fun lookup(artistName: String, baseUrl: String): Entry? {
         val base = normalizeBaseUrl(baseUrl)
         if (!isValidBaseUrl(base)) return Entry(null)
         val url = "$base/v1/signatures?artist=${URLEncoder.encode(artistName, "UTF-8")}"
@@ -185,9 +185,13 @@ object ArtistSignatureRepository {
         return w.toLong() * h
     }
 
-    private fun get(url: String): String? {
-        val request = Request.Builder().url(url).get().build()
-        Http.client.newCall(request).execute().use { response ->
+    private suspend fun get(url: String): String? {
+        val builder = Request.Builder().url(url).get()
+        val target = java.net.URI(url)
+        val official = target.scheme == "https" && target.host == "signature.ciel.party" && (target.port == -1 || target.port == 443)
+        if (official) AddonAuth.headersFor("signature.ciel.party").forEach { (name, value) -> builder.header(name, value) }
+        val client = if (official) Http.transportClient.newBuilder().followRedirects(false).followSslRedirects(false).build() else Http.client
+        client.newCall(builder.build()).execute().use { response ->
             if (!response.isSuccessful) return null
             return response.body?.string()
         }

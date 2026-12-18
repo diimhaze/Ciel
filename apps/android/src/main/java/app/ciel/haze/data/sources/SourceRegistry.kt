@@ -118,7 +118,7 @@ object SourceRegistry {
         }
         val defaults = if (!seedDefaultAddons) emptyList() else DEFAULT_ADDONS
             .filter { url -> stored.none { it.kind == SourceKind.ADDON && it.baseUrl.trimEnd('/') == url } }
-            .map { SourceConfig(kind = SourceKind.ADDON, baseUrl = it, enabled = it != DEFAULT_ADDONS[1]) }
+            .map { SourceConfig(kind = SourceKind.ADDON, baseUrl = it, enabled = it == DEFAULT_ADDONS[0]) }
         val seeded = defaults + stored + BUILT_IN_KINDS
             .filter { kind -> stored.none { it.kind == kind } }
             .map { SourceConfig(kind = it) }
@@ -393,7 +393,9 @@ object SourceRegistry {
     private const val KEY_JIOSAAVN_OPT_IN_V1 = "jiosaavn_opt_in_v1"
     private const val KEY_DEFAULT_ADDONS_V1 = "default_addons_v1"
     private const val KEY_ARCHIVE_OPT_IN = "archive_opt_in_v1"
-    internal val DEFAULT_ADDONS = listOf("https://flachires.ciel.party", "https://archive.ciel.party")
+    internal val DEFAULT_ADDONS = listOf("https://flachires.ciel.party", "https://archive.ciel.party",
+        "https://monochrome.ciel.party", "https://hires.ciel.party", "https://flaclo.ciel.party",
+        "https://trueloss.ciel.party", "https://selfflac.ciel.party", "https://loless.ciel.party")
     private val ARCHIVE_HOST_MIGRATION = Regex("(?<=://)archives(?=\\.ciel\\.party(?:[/:?#]|$))", RegexOption.IGNORE_CASE)
     private const val PREFIX = "src:"
     private const val SEPARATOR = "::"

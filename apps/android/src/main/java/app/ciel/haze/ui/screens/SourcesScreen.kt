@@ -100,6 +100,32 @@ fun SourcesScreen(
     modifier: Modifier = Modifier,
 ) {
     val context = LocalContext.current
+    var showPairing by remember { mutableStateOf(false) }
+    val pairScope = rememberCoroutineScope()
+    var pairCode by remember { mutableStateOf("") }
+    var pairing by remember { mutableStateOf(false) }
+    if (showPairing) {
+        androidx.compose.material3.AlertDialog(onDismissRequest = { if (!pairing) showPairing = false },
+            title = { Text("Ciel device pairing") },
+            text = { androidx.compose.material3.OutlinedTextField(value = pairCode, onValueChange = { pairCode = it },
+                label = { Text("One-time pairing code") }, singleLine = true,
+                visualTransformation = androidx.compose.ui.text.input.PasswordVisualTransformation()) },
+            confirmButton = { androidx.compose.material3.TextButton(enabled = !pairing && app.ciel.haze.data.sources.addon.AddonAuth.normalizeTesterCode(pairCode).length == 25,
+                onClick = {
+                    pairing = true
+                    pairScope.launch {
+                        val result = withContext(Dispatchers.IO) { runCatching {
+                            app.ciel.haze.data.sources.addon.AddonAuth.setTesterCode(pairCode)
+                            app.ciel.haze.data.sources.addon.AddonAuth.headersFor("flachires.ciel.party")
+                        } }
+                        pairing = false
+                        result.onSuccess { pairCode = ""; showPairing = false
+                            android.widget.Toast.makeText(context, "Device paired", android.widget.Toast.LENGTH_SHORT).show() }
+                            .onFailure { android.widget.Toast.makeText(context, it.message ?: "Pairing failed", android.widget.Toast.LENGTH_LONG).show() }
+                    }
+                }) { Text("Pair") } },
+            dismissButton = { androidx.compose.material3.TextButton(onClick = { showPairing = false; pairCode = "" }) { Text("Cancel") } })
+    }
     val configs by SourceRegistry.configs.collectAsStateWithLifecycle()
     var showNeteaseAccount by remember { mutableStateOf(false) }
     if (showNeteaseAccount) {
@@ -227,6 +253,8 @@ fun SourcesScreen(
             AddSourceRow(
                 onClick = { onEditSource(SourceConfig(kind = SourceKind.ADDON)) },
             )
+            RowDivider()
+            androidx.compose.material3.TextButton(onClick = { showPairing = true }, modifier = Modifier.padding(12.dp)) { Text("Pair Ciel device") }
         }
 
         RemoteLibrarySection(

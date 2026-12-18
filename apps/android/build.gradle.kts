@@ -30,10 +30,10 @@ val lastfmSecret: String = (
 val listenTogetherServer = "https://listen.ciel.party"
 
 val addonAuthServer: String = (
-    localProps.getProperty("ADDON_AUTH_SERVER")
-        ?: System.getenv("ADDON_AUTH_SERVER")
+    localProps.getProperty("CIEL_PAIR_AUTH_SERVER")
+        ?: System.getenv("CIEL_PAIR_AUTH_SERVER")
         ?: ""
-    ).trim().trimEnd('/')
+    ).trim().trimEnd('/').ifBlank { "https://addon-auth.ciel.party" }
 if (addonAuthServer.isEmpty()) {
     logger.warn("ADDON_AUTH_SERVER is not set (local.properties): addons that ask for Ciel auth won't work in this build.")
 }
