@@ -1810,4 +1810,5 @@
     <string name="connect_to_pc">Подключение к ПК</string>
     <string name="connect_subtitle">Воспроизводите в Ciel для компьютера по Wi-Fi, через точку доступа или USB.</string>
     <string name="connect_off">Отключено</string>
+    <string name="connect_connected_to">Связано с %1$s</string>
 </resources>

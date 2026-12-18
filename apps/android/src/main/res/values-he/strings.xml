@@ -1801,4 +1801,5 @@
     <string name="connect_to_pc">חיבור למחשב</string>
     <string name="connect_subtitle">ניגון דרך Ciel למחשב באמצעות Wi-Fi, נקודה חמה או USB.</string>
     <string name="connect_off">מושבת</string>
+    <string name="connect_connected_to">מקושר ל־%1$s</string>
 </resources>

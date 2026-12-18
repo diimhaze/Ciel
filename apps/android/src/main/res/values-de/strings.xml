@@ -1771,4 +1771,5 @@
     <string name="connect_to_pc">PC-Verbindung</string>
     <string name="connect_subtitle">Über Ciel für Desktop per WLAN, Hotspot oder USB abspielen.</string>
     <string name="connect_off">Deaktiviert</string>
+    <string name="connect_connected_to">Mit %1$s verbunden</string>
 </resources>
