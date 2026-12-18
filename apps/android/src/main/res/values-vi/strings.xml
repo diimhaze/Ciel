@@ -1677,4 +1677,5 @@
     <string name="live_background">Nền chuyển động</string>
     <string name="live_background_subtitle">Hiển thị hoạt ảnh Ciel phía sau giao diện.</string>
     <string name="connect_track_not_portable">Không thể phát bài này trên %1$s</string>
+    <string name="connect_now_playing_here">Đang phát cục bộ từ %1$s</string>
 </resources>

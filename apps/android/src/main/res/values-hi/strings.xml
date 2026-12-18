@@ -1762,4 +1762,5 @@
     <string name="live_background">एनिमेटेड बैकग्राउंड</string>
     <string name="live_background_subtitle">इंटरफ़ेस के पीछे Ciel का ऐनिमेशन दिखाएँ।</string>
     <string name="connect_track_not_portable">यह ट्रैक %1$s पर नहीं चल सकता</string>
+    <string name="connect_now_playing_here">%1$s से स्थानीय रूप से चल रहा है</string>
 </resources>

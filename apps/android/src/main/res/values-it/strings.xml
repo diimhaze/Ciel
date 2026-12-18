@@ -1706,4 +1706,5 @@
     <string name="live_background">Sfondo animato</string>
     <string name="live_background_subtitle">Mostra l’animazione di Ciel dietro l’interfaccia.</string>
     <string name="connect_track_not_portable">Questo brano non può essere riprodotto su %1$s</string>
+    <string name="connect_now_playing_here">Riproduzione locale da %1$s</string>
 </resources>

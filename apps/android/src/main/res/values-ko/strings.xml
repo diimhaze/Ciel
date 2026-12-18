@@ -1596,4 +1596,5 @@
     <string name="live_background">움직이는 배경</string>
     <string name="live_background_subtitle">인터페이스 뒤에 Ciel 애니메이션을 표시합니다.</string>
     <string name="connect_track_not_portable">%1$s에서 이 트랙을 재생할 수 없습니다</string>
+    <string name="connect_now_playing_here">%1$s에서 로컬 재생 중</string>
 </resources>

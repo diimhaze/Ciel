@@ -1768,4 +1768,5 @@
     <string name="live_background">Arrière-plan animé</string>
     <string name="live_background_subtitle">Afficher l’animation Ciel derrière l’interface.</string>
     <string name="connect_track_not_portable">Ce titre ne peut pas être lu sur %1$s</string>
+    <string name="connect_now_playing_here">Lecture locale depuis %1$s</string>
 </resources>

@@ -1820,4 +1820,5 @@
     <string name="live_background">Animowane tło</string>
     <string name="live_background_subtitle">Pokaż animację Ciel za interfejsem.</string>
     <string name="connect_track_not_portable">Tego utworu nie można odtworzyć na %1$s</string>
+    <string name="connect_now_playing_here">Odtwarzanie lokalne z %1$s</string>
 </resources>
