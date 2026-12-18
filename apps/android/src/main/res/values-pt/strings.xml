@@ -1795,4 +1795,5 @@
     <string name="connect_forget">Desemparelhar dispositivo</string>
     <string name="connect_addons_on">Complementos em %1$s</string>
     <string name="connect_addon_add">Adicionar complemento</string>
+    <string name="connect_addon_added_short">Adicionado</string>
 </resources>

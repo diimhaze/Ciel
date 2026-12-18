@@ -1760,4 +1760,5 @@
     <string name="connect_forget">ペア設定を解除</string>
     <string name="connect_addons_on">%1$s のアドオン</string>
     <string name="connect_addon_add">アドオンを追加</string>
+    <string name="connect_addon_added_short">追加済み</string>
 </resources>

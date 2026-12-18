@@ -1791,4 +1791,5 @@
     <string name="connect_forget">Dissocier l’appareil</string>
     <string name="connect_addons_on">Extensions sur %1$s</string>
     <string name="connect_addon_add">Ajouter une extension</string>
+    <string name="connect_addon_added_short">Ajouté</string>
 </resources>

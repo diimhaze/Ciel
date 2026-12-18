@@ -1765,4 +1765,5 @@
     <string name="connect_forget">ยกเลิกการจับคู่อุปกรณ์</string>
     <string name="connect_addons_on">ส่วนเสริมบน %1$s</string>
     <string name="connect_addon_add">เพิ่มส่วนเสริม</string>
+    <string name="connect_addon_added_short">เพิ่มแล้ว</string>
 </resources>

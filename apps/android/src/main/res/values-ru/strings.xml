@@ -1824,4 +1824,5 @@
     <string name="connect_forget">Разорвать сопряжение</string>
     <string name="connect_addons_on">Дополнения на %1$s</string>
     <string name="connect_addon_add">Добавить дополнение</string>
+    <string name="connect_addon_added_short">Добавлено</string>
 </resources>
