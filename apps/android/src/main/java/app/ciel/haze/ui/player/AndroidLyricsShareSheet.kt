@@ -148,7 +148,7 @@ internal fun AndroidLyricsShareSheet(
         onDismiss = onDismiss,
         modifier = modifier,
         titleGap = 2.dp,
-        maxHeight = (LocalConfiguration.current.screenHeightDp * DRAWER_SCREEN_SHARE).dp,
+        maxHeight = app.ciel.haze.ui.components.windowHeight() * DRAWER_SCREEN_SHARE,
     ) {
         Column(
             modifier = Modifier.fillMaxWidth(),
