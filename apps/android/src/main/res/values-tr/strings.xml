@@ -1744,4 +1744,5 @@
     <string name="connect_addon_add">Eklenti ekle</string>
     <string name="connect_addon_added_short">Eklendi</string>
     <string name="connect_addon_added">%1$s eklendi</string>
+    <string name="connect_addon_already">%1$s zaten burada</string>
 </resources>

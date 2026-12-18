@@ -1631,4 +1631,5 @@
     <string name="connect_addon_add">Lägg till tillägg</string>
     <string name="connect_addon_added_short">Tillagt</string>
     <string name="connect_addon_added">La till %1$s</string>
+    <string name="connect_addon_already">%1$s finns redan här</string>
 </resources>

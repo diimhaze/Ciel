@@ -1621,4 +1621,5 @@
     <string name="connect_addon_add">애드온 추가</string>
     <string name="connect_addon_added_short">추가됨</string>
     <string name="connect_addon_added">%1$s 추가됨</string>
+    <string name="connect_addon_already">%1$s이(가) 이미 있습니다</string>
 </resources>

@@ -1761,4 +1761,5 @@
     <string name="connect_addon_add">新增附加元件</string>
     <string name="connect_addon_added_short">已新增</string>
     <string name="connect_addon_added">已新增 %1$s</string>
+    <string name="connect_addon_already">%1$s 已存在</string>
 </resources>

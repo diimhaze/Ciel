@@ -1761,4 +1761,5 @@
     <string name="connect_addon_add">Tambah add-on</string>
     <string name="connect_addon_added_short">Ditambahkan</string>
     <string name="connect_addon_added">%1$s ditambahkan</string>
+    <string name="connect_addon_already">%1$s sudah ada</string>
 </resources>

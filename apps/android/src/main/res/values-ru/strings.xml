@@ -1826,4 +1826,5 @@
     <string name="connect_addon_add">Добавить дополнение</string>
     <string name="connect_addon_added_short">Добавлено</string>
     <string name="connect_addon_added">%1$s добавлено</string>
+    <string name="connect_addon_already">%1$s уже здесь</string>
 </resources>

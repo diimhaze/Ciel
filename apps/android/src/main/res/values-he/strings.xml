@@ -1817,4 +1817,5 @@
     <string name="connect_addon_add">הוספת תוסף</string>
     <string name="connect_addon_added_short">נוסף</string>
     <string name="connect_addon_added">%1$s נוסף</string>
+    <string name="connect_addon_already">%1$s כבר נמצא כאן</string>
 </resources>

@@ -1731,4 +1731,5 @@
     <string name="connect_addon_add">Aggiungi componente</string>
     <string name="connect_addon_added_short">Aggiunto</string>
     <string name="connect_addon_added">%1$s aggiunto</string>
+    <string name="connect_addon_already">%1$s è già presente</string>
 </resources>

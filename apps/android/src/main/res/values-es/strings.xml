@@ -1764,4 +1764,5 @@
     <string name="connect_addon_add">Añadir complemento</string>
     <string name="connect_addon_added_short">Añadido</string>
     <string name="connect_addon_added">Se añadió %1$s</string>
+    <string name="connect_addon_already">%1$s ya está aquí</string>
 </resources>

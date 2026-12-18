@@ -1767,4 +1767,5 @@
     <string name="connect_addon_add">เพิ่มส่วนเสริม</string>
     <string name="connect_addon_added_short">เพิ่มแล้ว</string>
     <string name="connect_addon_added">เพิ่ม %1$s แล้ว</string>
+    <string name="connect_addon_already">มี %1$s อยู่แล้ว</string>
 </resources>
