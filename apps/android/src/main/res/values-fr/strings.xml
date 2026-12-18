@@ -561,6 +561,7 @@
     </plurals>
     <plurals name="replay_play_count">
         <item quantity="one">%1$s écoute</item>
+        <item quantity="many">%1$s écoutes</item>
         <item quantity="other">%1$s écoutes</item>
     </plurals>
     <plurals name="replay_song_count">

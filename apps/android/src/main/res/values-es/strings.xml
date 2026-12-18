@@ -573,6 +573,7 @@
     </plurals>
     <plurals name="replay_play_count">
         <item quantity="one">%1$s reproducción</item>
+        <item quantity="many">%1$s reproducciones</item>
         <item quantity="other">%1$s reproducciones</item>
     </plurals>
     <plurals name="replay_song_count">
