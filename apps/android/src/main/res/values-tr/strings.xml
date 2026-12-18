@@ -1702,4 +1702,5 @@
     <string name="hide_long_songs_subtitle">Uzun parçaları Ana Sayfa, arama, mix\'ler, radyo ve otomatik oynatmadan uzak tutar. Michael Jackson ve Queen gibi efsaneler kalır.</string>
     <string name="mini_player_previous">Oynatma çubuğunda önceki düğmesi</string>
     <string name="mini_player_previous_subtitle">Sekmelerin üzerindeki çubukta oynat düğmesinden önce bir önceki düğmesi ekler</string>
+    <string name="content_countries">Akış ülkeleri</string>
 </resources>

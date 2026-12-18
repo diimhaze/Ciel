@@ -1803,4 +1803,5 @@
     <string name="hide_long_songs_subtitle">Trzyma długie utwory z dala od strony głównej, wyszukiwania, miksów, radia i autoodtwarzania. Legendy jak Michael Jackson i Queen zostają.</string>
     <string name="mini_player_previous">Przycisk poprzedni na pasku odtwarzania</string>
     <string name="mini_player_previous_subtitle">Dodaje przycisk poprzedni przed przyciskiem odtwarzania na pasku nad kartami</string>
+    <string name="content_countries">Kraje kanału</string>
 </resources>

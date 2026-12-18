@@ -1660,4 +1660,5 @@
     <string name="hide_long_songs_subtitle">Giữ bài dài ngoài Trang chủ, tìm kiếm, mix, radio và tự phát. Huyền thoại như Michael Jackson và Queen vẫn được giữ.</string>
     <string name="mini_player_previous">Nút trước trong thanh phát</string>
     <string name="mini_player_previous_subtitle">Thêm nút trước vào trước nút phát trên thanh phía trên các thẻ</string>
+    <string name="content_countries">Quốc gia của bảng tin</string>
 </resources>

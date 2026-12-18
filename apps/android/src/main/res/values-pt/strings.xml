@@ -1755,4 +1755,5 @@
     <string name="hide_long_songs_subtitle">Mantém faixas longas fora do Início, busca, mixes, rádio e reprodução automática. Lendas como Michael Jackson e Queen ficam.</string>
     <string name="mini_player_previous">Botão anterior na barra de reprodução</string>
     <string name="mini_player_previous_subtitle">Adiciona um botão anterior antes de reproduzir na barra acima das abas</string>
+    <string name="content_countries">Países do feed</string>
 </resources>

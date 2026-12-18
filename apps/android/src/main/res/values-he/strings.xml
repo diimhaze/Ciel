@@ -1775,4 +1775,5 @@
     <string name="hide_long_songs_subtitle">מרחיק רצועות ארוכות מהבית, החיפוש, המיקסים, הרדיו וההשמעה האוטומטית. אגדות כמו מייקל ג׳קסון וקווין נשארים.</string>
     <string name="mini_player_previous">כפתור הקודם בסרגל ההפעלה</string>
     <string name="mini_player_previous_subtitle">מוסיף כפתור הקודם לפני כפתור ההפעלה בסרגל שמעל הלשוניות</string>
+    <string name="content_countries">מדינות הפיד</string>
 </resources>

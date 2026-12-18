@@ -1784,4 +1784,5 @@
     <string name="hide_long_songs_subtitle">Убирает длинные треки из главной, поиска, миксов, радио и автовоспроизведения. Легенды вроде Майкла Джексона и Queen остаются.</string>
     <string name="mini_player_previous">Кнопка предыдущего трека на панели воспроизведения</string>
     <string name="mini_player_previous_subtitle">Добавляет кнопку предыдущего трека перед кнопкой воспроизведения на панели над вкладками</string>
+    <string name="content_countries">Страны ленты</string>
 </resources>

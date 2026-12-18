@@ -1719,4 +1719,5 @@
     <string name="hide_long_songs_subtitle">讓長曲目不出現在首頁、搜尋、混音、電台和自動播放中。麥可·傑克森、皇后樂團等傳奇除外。</string>
     <string name="mini_player_previous">播放列中的上一首按鈕</string>
     <string name="mini_player_previous_subtitle">在分頁上方的列中，在播放按鈕前加入上一首按鈕</string>
+    <string name="content_countries">內容地區</string>
 </resources>

@@ -1719,4 +1719,5 @@
     <string name="hide_long_songs_subtitle">让长曲目不出现在首页、搜索、混音、电台和自动播放中。迈克尔·杰克逊、皇后乐队等传奇除外。</string>
     <string name="mini_player_previous">播放栏中的上一首按钮</string>
     <string name="mini_player_previous_subtitle">在标签上方的栏中，在播放按钮前添加上一首按钮</string>
+    <string name="content_countries">内容地区</string>
 </resources>

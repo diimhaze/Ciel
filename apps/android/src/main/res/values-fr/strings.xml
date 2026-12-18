@@ -1751,4 +1751,5 @@
     <string name="hide_long_songs_subtitle">Écarte les titres longs de l’accueil, de la recherche, des mix, de la radio et de la lecture auto. Les légendes comme Michael Jackson et Queen restent.</string>
     <string name="mini_player_previous">Bouton précédent dans la barre de lecture</string>
     <string name="mini_player_previous_subtitle">Ajoute un bouton précédent avant lecture dans la barre au-dessus des onglets</string>
+    <string name="content_countries">Pays du fil</string>
 </resources>

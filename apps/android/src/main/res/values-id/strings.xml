@@ -1719,4 +1719,5 @@
     <string name="hide_long_songs_subtitle">Menjauhkan lagu panjang dari Beranda, pencarian, mix, radio, dan putar otomatis. Legenda seperti Michael Jackson dan Queen tetap ada.</string>
     <string name="mini_player_previous">Tombol sebelumnya di bilah pemutaran</string>
     <string name="mini_player_previous_subtitle">Menambahkan tombol sebelumnya sebelum putar di bilah di atas tab</string>
+    <string name="content_countries">Negara feed</string>
 </resources>

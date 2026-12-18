@@ -1689,4 +1689,5 @@
     <string name="hide_long_songs_subtitle">Tiene i brani lunghi fuori da Home, ricerca, mix, radio e riproduzione automatica. Leggende come Michael Jackson e i Queen restano.</string>
     <string name="mini_player_previous">Pulsante precedente nella barra di riproduzione</string>
     <string name="mini_player_previous_subtitle">Aggiunge un pulsante precedente prima di riproduci nella barra sopra le schede</string>
+    <string name="content_countries">Paesi del feed</string>
 </resources>

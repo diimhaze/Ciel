@@ -1725,4 +1725,5 @@
     <string name="hide_long_songs_subtitle">กันเพลงยาวออกจากหน้าแรก การค้นหา มิกซ์ วิทยุ และเล่นอัตโนมัติ ตำนานอย่าง Michael Jackson และ Queen ยังอยู่</string>
     <string name="mini_player_previous">ปุ่มก่อนหน้าในแถบเล่นเพลง</string>
     <string name="mini_player_previous_subtitle">เพิ่มปุ่มก่อนหน้าก่อนปุ่มเล่นในแถบเหนือแท็บ</string>
+    <string name="content_countries">ประเทศของฟีด</string>
 </resources>

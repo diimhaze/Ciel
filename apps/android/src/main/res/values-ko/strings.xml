@@ -1579,4 +1579,5 @@
     <string name="hide_long_songs_subtitle">긴 곡을 홈, 검색, 믹스, 라디오, 자동 재생에서 뺍니다. 마이클 잭슨, 퀸 같은 전설은 남습니다.</string>
     <string name="mini_player_previous">재생 바의 이전 곡 버튼</string>
     <string name="mini_player_previous_subtitle">탭 위의 바에서 재생 버튼 앞에 이전 곡 버튼을 추가합니다</string>
+    <string name="content_countries">피드 국가</string>
 </resources>

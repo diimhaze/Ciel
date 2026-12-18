@@ -1720,4 +1720,5 @@
     <string name="hide_long_songs_subtitle">長い曲をホーム、検索、ミックス、ラジオ、自動再生から外します。マイケル・ジャクソンやクイーンなどのレジェンドは残ります。</string>
     <string name="mini_player_previous">再生バーの前の曲ボタン</string>
     <string name="mini_player_previous_subtitle">タブの上のバーで再生ボタンの前に前の曲ボタンを追加します</string>
+    <string name="content_countries">フィードの国</string>
 </resources>
