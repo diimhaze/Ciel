@@ -1799,4 +1799,5 @@
     <string name="connect_pair_decline">דחייה</string>
     <string name="connect_playing_on">ניגון ב־%1$s</string>
     <string name="connect_to_pc">חיבור למחשב</string>
+    <string name="connect_subtitle">ניגון דרך Ciel למחשב באמצעות Wi-Fi, נקודה חמה או USB.</string>
 </resources>

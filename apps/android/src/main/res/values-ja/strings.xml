@@ -1744,4 +1744,5 @@
     <string name="connect_pair_decline">拒否</string>
     <string name="connect_playing_on">%1$s で再生中</string>
     <string name="connect_to_pc">PC 接続</string>
+    <string name="connect_subtitle">Wi-Fi、ホットスポット、USB でデスクトップ版 Ciel から再生します。</string>
 </resources>

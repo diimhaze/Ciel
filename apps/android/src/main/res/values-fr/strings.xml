@@ -1775,4 +1775,5 @@
     <string name="connect_pair_decline">Refuser</string>
     <string name="connect_playing_on">Lecture sur %1$s</string>
     <string name="connect_to_pc">Connexion au PC</string>
+    <string name="connect_subtitle">Écoutez sur Ciel pour ordinateur via Wi-Fi, point d’accès ou USB.</string>
 </resources>

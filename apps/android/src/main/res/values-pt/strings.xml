@@ -1779,4 +1779,5 @@
     <string name="connect_pair_decline">Recusar</string>
     <string name="connect_playing_on">Reprodução em %1$s</string>
     <string name="connect_to_pc">Conexão com PC</string>
+    <string name="connect_subtitle">Reproduza no Ciel para desktop por Wi-Fi, hotspot ou USB.</string>
 </resources>

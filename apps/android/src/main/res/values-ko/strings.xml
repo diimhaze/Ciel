@@ -1603,4 +1603,5 @@
     <string name="connect_pair_decline">거절</string>
     <string name="connect_playing_on">%1$s에서 재생 중</string>
     <string name="connect_to_pc">PC 연결</string>
+    <string name="connect_subtitle">Wi-Fi, 핫스팟 또는 USB로 데스크톱용 Ciel에서 재생하세요.</string>
 </resources>

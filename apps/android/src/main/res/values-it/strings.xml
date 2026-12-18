@@ -1713,4 +1713,5 @@
     <string name="connect_pair_decline">Rifiuta</string>
     <string name="connect_playing_on">Riproduzione su %1$s</string>
     <string name="connect_to_pc">Connessione PC</string>
+    <string name="connect_subtitle">Riproduci su Ciel per desktop tramite Wi-Fi, hotspot o USB.</string>
 </resources>

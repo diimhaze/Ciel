@@ -1769,4 +1769,5 @@
     <string name="connect_pair_decline">अस्वीकार करें</string>
     <string name="connect_playing_on">%1$s पर प्लेबैक</string>
     <string name="connect_to_pc">PC कनेक्शन</string>
+    <string name="connect_subtitle">Wi-Fi, हॉटस्पॉट या USB से डेस्कटॉप के लिए Ciel पर चलाएँ।</string>
 </resources>
