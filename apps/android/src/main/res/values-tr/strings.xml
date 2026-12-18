@@ -1709,4 +1709,5 @@
     <string name="content_countries_cancel">İptal</string>
     <string name="content_countries_apply">Uygula</string>
     <string name="equalizer_curve_description">Ton eğrisi. Sıcaklığı veya parlaklığı ayarlamak için uçları sürükleyin. Orta frekansları ayarlamak için ortayı sürükleyin.</string>
+    <string name="equalizer_curve_brighter">Parlaklığı artır</string>
 </resources>

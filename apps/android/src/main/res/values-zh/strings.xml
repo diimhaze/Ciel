@@ -1726,4 +1726,5 @@
     <string name="content_countries_cancel">取消</string>
     <string name="content_countries_apply">应用</string>
     <string name="equalizer_curve_description">音调曲线。拖动任一端以调整温暖度或明亮度。拖动中间以调整中频。</string>
+    <string name="equalizer_curve_brighter">提高明亮度</string>
 </resources>

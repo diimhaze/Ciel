@@ -1810,4 +1810,5 @@
     <string name="content_countries_cancel">Anuluj</string>
     <string name="content_countries_apply">Zastosuj</string>
     <string name="equalizer_curve_description">Krzywa barwy. Przeciągnij koniec, aby zmienić ciepło lub jasność. Przeciągnij środek, aby zmienić średnie tony.</string>
+    <string name="equalizer_curve_brighter">Zwiększ jasność</string>
 </resources>
