@@ -1835,4 +1835,5 @@
     <string name="connect_visible_subtitle">Pozwól Ciel w tej sieci wykryć urządzenie. Tylko sparowane komputery mogą sterować odtwarzaniem.</string>
     <string name="connect_this_phone">Nazwa urządzenia</string>
     <string name="connect_your_pcs">Sparowane komputery</string>
+    <string name="connect_no_pcs">Brak sparowanych komputerów</string>
 </resources>

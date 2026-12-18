@@ -1777,4 +1777,5 @@
     <string name="connect_visible_subtitle">Ciel in diesem Netzwerk darf dieses Gerät erkennen. Nur gekoppelte PCs können die Wiedergabe steuern.</string>
     <string name="connect_this_phone">Gerätename</string>
     <string name="connect_your_pcs">Gekoppelte PCs</string>
+    <string name="connect_no_pcs">Keine gekoppelten PCs</string>
 </resources>

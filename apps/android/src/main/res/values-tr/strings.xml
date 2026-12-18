@@ -1734,4 +1734,5 @@
     <string name="connect_visible_subtitle">Bu ağdaki Ciel uygulamasının cihazı keşfetmesine izin verin. Yalnızca eşleşen PC’ler oynatmayı kontrol edebilir.</string>
     <string name="connect_this_phone">Cihaz adı</string>
     <string name="connect_your_pcs">Eşleşen PC’ler</string>
+    <string name="connect_no_pcs">Eşleşen PC yok</string>
 </resources>

@@ -1754,4 +1754,5 @@
     <string name="connect_visible_subtitle">Permite que Ciel en esta red detecte este dispositivo. Solo los PC vinculados pueden controlar la reproducción.</string>
     <string name="connect_this_phone">Nombre del dispositivo</string>
     <string name="connect_your_pcs">PC vinculados</string>
+    <string name="connect_no_pcs">No hay PC vinculados</string>
 </resources>

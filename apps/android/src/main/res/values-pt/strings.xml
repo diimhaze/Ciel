@@ -1787,4 +1787,5 @@
     <string name="connect_visible_subtitle">Permita que o Ciel nesta rede descubra este dispositivo. Apenas PCs emparelhados podem controlar a reprodução.</string>
     <string name="connect_this_phone">Nome do dispositivo</string>
     <string name="connect_your_pcs">PCs emparelhados</string>
+    <string name="connect_no_pcs">Nenhum PC emparelhado</string>
 </resources>

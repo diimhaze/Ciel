@@ -1751,4 +1751,5 @@
     <string name="connect_visible_subtitle">允許此網路上的 Ciel 探索此裝置。只有已配對的電腦可以控制播放。</string>
     <string name="connect_this_phone">裝置名稱</string>
     <string name="connect_your_pcs">已配對電腦</string>
+    <string name="connect_no_pcs">沒有已配對電腦</string>
 </resources>

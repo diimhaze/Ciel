@@ -1692,4 +1692,5 @@
     <string name="connect_visible_subtitle">Cho phép Ciel trên mạng này tìm thấy thiết bị. Chỉ PC đã ghép nối mới điều khiển được phát.</string>
     <string name="connect_this_phone">Tên thiết bị</string>
     <string name="connect_your_pcs">PC đã ghép nối</string>
+    <string name="connect_no_pcs">Chưa có PC ghép nối</string>
 </resources>

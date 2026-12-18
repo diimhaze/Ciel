@@ -1757,4 +1757,5 @@
     <string name="connect_visible_subtitle">อนุญาตให้ Ciel ในเครือข่ายนี้ค้นพบอุปกรณ์นี้ เฉพาะ PC ที่จับคู่แล้วเท่านั้นที่ควบคุมการเล่นได้</string>
     <string name="connect_this_phone">ชื่ออุปกรณ์</string>
     <string name="connect_your_pcs">PC ที่จับคู่แล้ว</string>
+    <string name="connect_no_pcs">ไม่มี PC ที่จับคู่</string>
 </resources>

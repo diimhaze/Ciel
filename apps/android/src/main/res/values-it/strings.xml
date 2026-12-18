@@ -1721,4 +1721,5 @@
     <string name="connect_visible_subtitle">Consenti a Ciel su questa rete di rilevare il dispositivo. Solo i PC associati possono controllare la riproduzione.</string>
     <string name="connect_this_phone">Nome dispositivo</string>
     <string name="connect_your_pcs">PC associati</string>
+    <string name="connect_no_pcs">Nessun PC associato</string>
 </resources>
