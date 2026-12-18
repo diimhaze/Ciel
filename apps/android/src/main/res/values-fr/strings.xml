@@ -329,6 +329,7 @@
     </plurals>
     <plurals name="download_failed_count">
         <item quantity="one">%1$d échec</item>
+        <item quantity="many">%1$d échecs</item>
         <item quantity="other">%1$d échecs</item>
     </plurals>
     <plurals name="all_songs_downloaded">

@@ -341,6 +341,7 @@
     </plurals>
     <plurals name="download_failed_count">
         <item quantity="one">%1$d fallida</item>
+        <item quantity="many">%1$d fallidas</item>
         <item quantity="other">%1$d fallidas</item>
     </plurals>
     <plurals name="all_songs_downloaded">

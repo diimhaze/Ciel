@@ -364,6 +364,7 @@
     </plurals>
     <plurals name="download_failed_count">
         <item quantity="one">%1$d non riuscito</item>
+        <item quantity="many">%1$d non riusciti</item>
         <item quantity="other">%1$d non riusciti</item>
     </plurals>
     <plurals name="all_songs_downloaded">
