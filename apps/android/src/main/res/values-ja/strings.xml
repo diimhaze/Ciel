@@ -1740,4 +1740,5 @@
     <string name="connect_now_playing_here">%1$s からローカル再生中</string>
     <string name="connect_pair_title">%1$s とペア設定しますか？</string>
     <string name="connect_pair_body">%1$s に同じコードが表示されていることを確認してください。ペア設定した端末は再生を操作し、アドオンをコピーできます。</string>
+    <string name="connect_pair_accept">ペア設定を確認</string>
 </resources>

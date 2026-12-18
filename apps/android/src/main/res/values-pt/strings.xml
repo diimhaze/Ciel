@@ -1775,4 +1775,5 @@
     <string name="connect_now_playing_here">Reproduzindo localmente de %1$s</string>
     <string name="connect_pair_title">Emparelhar com %1$s?</string>
     <string name="connect_pair_body">Confirme que %1$s mostra o mesmo código. Dispositivos emparelhados podem controlar a reprodução e copiar complementos.</string>
+    <string name="connect_pair_accept">Confirmar emparelhamento</string>
 </resources>

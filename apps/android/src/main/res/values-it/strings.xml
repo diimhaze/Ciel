@@ -1709,4 +1709,5 @@
     <string name="connect_now_playing_here">Riproduzione locale da %1$s</string>
     <string name="connect_pair_title">Associare a %1$s?</string>
     <string name="connect_pair_body">Conferma che %1$s mostri lo stesso codice. I dispositivi associati possono controllare la riproduzione e copiare componenti aggiuntivi.</string>
+    <string name="connect_pair_accept">Conferma associazione</string>
 </resources>
