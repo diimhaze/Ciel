@@ -1695,4 +1695,5 @@
     <string name="connect_no_pcs">Chưa có PC ghép nối</string>
     <string name="connect_how_to_pair">Trên PC, mở Ciel → Thiết bị → Ghép nối điện thoại. Chấp nhận mã tại đây.</string>
     <string name="connect_peer_connected">Kết nối đang hoạt động</string>
+    <string name="connect_peer_playing">Đang phát %1$s</string>
 </resources>

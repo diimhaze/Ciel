@@ -1757,4 +1757,5 @@
     <string name="connect_no_pcs">No hay PC vinculados</string>
     <string name="connect_how_to_pair">En tu PC, abre Ciel → Dispositivos → Vincular un teléfono. Acepta aquí el código.</string>
     <string name="connect_peer_connected">Conexión activa</string>
+    <string name="connect_peer_playing">Reproduciendo %1$s</string>
 </resources>

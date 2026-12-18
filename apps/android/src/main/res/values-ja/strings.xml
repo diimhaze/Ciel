@@ -1755,4 +1755,5 @@
     <string name="connect_no_pcs">ペア設定済み PC はありません</string>
     <string name="connect_how_to_pair">PC で Ciel → デバイス → 電話をペア設定 を開き、ここでコードを承認してください。</string>
     <string name="connect_peer_connected">接続中</string>
+    <string name="connect_peer_playing">%1$s を再生中</string>
 </resources>

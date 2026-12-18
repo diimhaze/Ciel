@@ -1819,4 +1819,5 @@
     <string name="connect_no_pcs">Нет сопряжённых ПК</string>
     <string name="connect_how_to_pair">На ПК откройте Ciel → Устройства → Сопрячь телефон. Подтвердите код здесь.</string>
     <string name="connect_peer_connected">Подключение активно</string>
+    <string name="connect_peer_playing">Воспроизводится %1$s</string>
 </resources>

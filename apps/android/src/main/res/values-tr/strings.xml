@@ -1737,4 +1737,5 @@
     <string name="connect_no_pcs">Eşleşen PC yok</string>
     <string name="connect_how_to_pair">PC’de Ciel → Cihazlar → Telefon eşleştir bölümünü açın. Kodu burada kabul edin.</string>
     <string name="connect_peer_connected">Bağlantı etkin</string>
+    <string name="connect_peer_playing">%1$s çalınıyor</string>
 </resources>

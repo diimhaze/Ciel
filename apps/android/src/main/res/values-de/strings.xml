@@ -1780,4 +1780,5 @@
     <string name="connect_no_pcs">Keine gekoppelten PCs</string>
     <string name="connect_how_to_pair">Öffne auf deinem PC Ciel → Geräte → Telefon koppeln. Bestätige hier den Code.</string>
     <string name="connect_peer_connected">Verbindung aktiv</string>
+    <string name="connect_peer_playing">%1$s wird wiedergegeben</string>
 </resources>

@@ -1754,4 +1754,5 @@
     <string name="connect_no_pcs">Tidak ada PC terpasang</string>
     <string name="connect_how_to_pair">Di PC, buka Ciel → Perangkat → Pasangkan ponsel. Terima kode di sini.</string>
     <string name="connect_peer_connected">Koneksi aktif</string>
+    <string name="connect_peer_playing">Memutar %1$s</string>
 </resources>
