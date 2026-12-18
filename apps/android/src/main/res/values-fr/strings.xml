@@ -1782,4 +1782,5 @@
     <string name="connect_visible">Autoriser la détection par le PC</string>
     <string name="connect_visible_subtitle">Autoriser Ciel sur ce réseau à détecter cet appareil. Seuls les PC associés peuvent contrôler la lecture.</string>
     <string name="connect_this_phone">Nom de l’appareil</string>
+    <string name="connect_your_pcs">PC associés</string>
 </resources>

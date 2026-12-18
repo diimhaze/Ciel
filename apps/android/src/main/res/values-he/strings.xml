@@ -1806,4 +1806,5 @@
     <string name="connect_visible">התרת גילוי במחשב</string>
     <string name="connect_visible_subtitle">לאפשר ל־Ciel ברשת זו לגלות את המכשיר. רק מחשבים משויכים יכולים לשלוט בניגון.</string>
     <string name="connect_this_phone">שם המכשיר</string>
+    <string name="connect_your_pcs">מחשבים משויכים</string>
 </resources>

@@ -1751,4 +1751,5 @@
     <string name="connect_visible">PC からの検出を許可</string>
     <string name="connect_visible_subtitle">同じネットワーク上の Ciel にこの端末の検出を許可します。再生を操作できるのはペア設定済み PC のみです。</string>
     <string name="connect_this_phone">端末名</string>
+    <string name="connect_your_pcs">ペア設定済み PC</string>
 </resources>
