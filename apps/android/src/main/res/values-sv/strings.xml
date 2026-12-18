@@ -1050,7 +1050,7 @@
     <string name="spotify_import_local_fallback">Kunde inte skapa den på YouTube Music, så ’%1$s’ sparades på den här enheten istället.</string>
     <string name="spotify_import_done">Importerade ’%1$s’</string>
     <string name="spotify_import_unmatched">YouTube Music · Låtar som saknas: %1$d</string>
-    <string name="local_playlist_subtitle">%1$d låtar · På den här enheten</string>
+    <string name="local_playlist_subtitle">Låtar: %1$d · På den här telefonen</string>
     <string name="folders">Mappar</string>
     <string name="folder">Mapp</string>
     <string name="no_local_folders">Inga mappar med musik i</string>

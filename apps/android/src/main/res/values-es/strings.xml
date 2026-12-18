@@ -1188,7 +1188,7 @@
     <string name="song_cache_unlimited_subtitle">Sin límite. El audio en caché puede crecer hasta llenar tu almacenamiento.</string>
     <string name="clear_song_cache_title">¿Borrar caché de canciones?</string>
     <string name="clear_song_cache_warning">Se eliminarán todas las canciones en caché y la carpeta de canciones en caché quedará vacía. Se volverán a transmitir la próxima vez que las reproduzcas.</string>
-    <string name="local_playlist_subtitle">%1$d canciones · En este dispositivo</string>
+    <string name="local_playlist_subtitle">Canciones: %1$d · En este teléfono</string>
     <string name="lossless_output_permission_denied">El permiso de dispositivos cercanos está desactivado</string>
     <string name="lossless_output_permission_denied_detail">Toca para abrir Ajustes y permitir dispositivos cercanos; sin él no podemos leer tu códec Bluetooth</string>
     <string name="recent_album">Álbum reciente</string>

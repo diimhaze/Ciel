@@ -1177,7 +1177,7 @@
     <string name="song_cache_unlimited_subtitle">无上限。缓存的音频会一直增长，直到存储空间用完。</string>
     <string name="clear_song_cache_title">清除歌曲缓存？</string>
     <string name="clear_song_cache_warning">所有已缓存的歌曲都将被删除，已缓存歌曲文件夹也会被清空。下次播放时会重新在线播放。</string>
-    <string name="local_playlist_subtitle">%1$d 首歌曲 · 本设备上</string>
+    <string name="local_playlist_subtitle">歌曲: %1$d · 在此手机上</string>
     <string name="lossless_output_permission_denied">附近设备权限未开启</string>
     <string name="lossless_output_permission_denied_detail">点按以打开设置并允许「附近设备」——没有它就无法读取你的蓝牙编解码器</string>
     <string name="recent_album">最近的专辑</string>

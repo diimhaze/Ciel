@@ -1207,7 +1207,7 @@
     <string name="spotify_import_local_fallback">YouTube Music wouldn\'t create it, so \'%1$s\' is saved on this phone instead.</string>
     <string name="spotify_import_done">\'%1$s\' is in</string>
     <string name="spotify_import_unmatched">YouTube Music · Songs not found: %1$d</string>
-    <string name="local_playlist_subtitle">%1$d songs · On this phone</string>
+    <string name="local_playlist_subtitle">Songs: %1$d · On this phone</string>
     <string name="folders">Folders</string>
     <string name="folder">Folder</string>
     <string name="no_local_folders">No folders have music in them</string>

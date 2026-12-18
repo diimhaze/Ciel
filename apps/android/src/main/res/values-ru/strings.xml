@@ -1224,7 +1224,7 @@
     <string name="song_cache_unlimited_subtitle">Без ограничений. Кэшированное аудио может расти, пока не заполнится память.</string>
     <string name="clear_song_cache_title">Очистить кэш треков?</string>
     <string name="clear_song_cache_warning">Все кэшированные треки будут удалены, а папка кэшированных треков опустеет. При следующем воспроизведении они снова будут загружаться потоком.</string>
-    <string name="local_playlist_subtitle">%1$d треков · На этом устройстве</string>
+    <string name="local_playlist_subtitle">Песни: %1$d · На этом телефоне</string>
     <string name="lossless_output_permission_denied">Разрешение «Устройства поблизости» выключено</string>
     <string name="lossless_output_permission_denied_detail">Нажмите, чтобы открыть настройки и разрешить «Устройства поблизости» — без него мы не сможем определить ваш кодек Bluetooth</string>
     <string name="recent_album">Недавний альбом</string>

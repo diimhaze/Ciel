@@ -1226,7 +1226,7 @@
     <string name="song_cache_unlimited_subtitle">אין מגבלה. האודיו במטמון יכול לגדול עד שהאחסון יתמלא.</string>
     <string name="clear_song_cache_title">לנקות את מטמון השירים?</string>
     <string name="clear_song_cache_warning">כל השירים במטמון יימחקו ותיקיית השירים במטמון תתרוקן. הם יוזרמו שוב בפעם הבאה שתנגן אותם.</string>
-    <string name="local_playlist_subtitle">%1$d שירים · במכשיר זה</string>
+    <string name="local_playlist_subtitle">שירים: %1$d · בטלפון הזה</string>
     <string name="lossless_output_permission_denied">הרשאת מכשירים בקרבת מקום כבויה</string>
     <string name="lossless_output_permission_denied_detail">הקישו לפתיחת ההגדרות ולאישור מכשירים בקרבת מקום — בלעדיה לא נוכל לזהות את מקודד ה-Bluetooth שלכם</string>
     <string name="recent_album">אלבום אחרון</string>

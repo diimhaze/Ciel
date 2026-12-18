@@ -1197,7 +1197,7 @@
     <string name="song_cache_unlimited_subtitle">Kein Limit. Zwischengespeicherte Audiodaten können wachsen, bis dein Speicher voll ist.</string>
     <string name="clear_song_cache_title">Song-Cache leeren?</string>
     <string name="clear_song_cache_warning">Alle zwischengespeicherten Songs werden gelöscht und der Ordner für zwischengespeicherte Songs wird geleert. Beim nächsten Abspielen werden sie erneut gestreamt.</string>
-    <string name="local_playlist_subtitle">%1$d Titel · Auf diesem Gerät</string>
+    <string name="local_playlist_subtitle">Songs: %1$d · Auf diesem Telefon</string>
     <string name="lossless_output_permission_denied">Berechtigung für Geräte in der Nähe ist aus</string>
     <string name="lossless_output_permission_denied_detail">Tippe, um die Einstellungen zu öffnen und Geräte in der Nähe zuzulassen — sonst kann dein Bluetooth-Codec nicht gelesen werden</string>
     <string name="recent_album">Neues Album</string>
