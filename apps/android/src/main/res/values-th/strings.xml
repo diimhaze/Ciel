@@ -1761,4 +1761,5 @@
     <string name="connect_how_to_pair">บน PC ให้เปิด Ciel → อุปกรณ์ → จับคู่โทรศัพท์ แล้วยอมรับรหัสที่นี่</string>
     <string name="connect_peer_connected">การเชื่อมต่อทำงานอยู่</string>
     <string name="connect_peer_playing">กำลังเล่น %1$s</string>
+    <string name="connect_peer_away">นอกเครือข่ายนี้</string>
 </resources>

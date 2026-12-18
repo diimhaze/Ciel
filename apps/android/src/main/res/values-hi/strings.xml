@@ -1781,4 +1781,5 @@
     <string name="connect_how_to_pair">अपने PC पर Ciel → डिवाइस → फ़ोन पेयर करें खोलें। यहाँ कोड स्वीकार करें।</string>
     <string name="connect_peer_connected">कनेक्शन सक्रिय</string>
     <string name="connect_peer_playing">%1$s चल रहा है</string>
+    <string name="connect_peer_away">इस नेटवर्क से बाहर</string>
 </resources>

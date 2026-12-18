@@ -1625,4 +1625,5 @@
     <string name="connect_how_to_pair">Öppna Ciel → Enheter → Parkoppla telefon på datorn. Godkänn koden här.</string>
     <string name="connect_peer_connected">Anslutning aktiv</string>
     <string name="connect_peer_playing">Spelar %1$s</string>
+    <string name="connect_peer_away">Utanför detta nätverk</string>
 </resources>

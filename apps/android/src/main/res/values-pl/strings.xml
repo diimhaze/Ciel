@@ -1839,4 +1839,5 @@
     <string name="connect_how_to_pair">Na komputerze otwórz Ciel → Urządzenia → Sparuj telefon. Zaakceptuj tutaj kod.</string>
     <string name="connect_peer_connected">Połączenie aktywne</string>
     <string name="connect_peer_playing">Odtwarzanie %1$s</string>
+    <string name="connect_peer_away">Poza tą siecią</string>
 </resources>

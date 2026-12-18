@@ -1615,4 +1615,5 @@
     <string name="connect_how_to_pair">PC에서 Ciel → 기기 → 휴대폰 페어링을 열고 여기서 코드를 승인하세요.</string>
     <string name="connect_peer_connected">연결 활성</string>
     <string name="connect_peer_playing">%1$s 재생 중</string>
+    <string name="connect_peer_away">이 네트워크 외부</string>
 </resources>

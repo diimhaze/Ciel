@@ -1811,4 +1811,5 @@
     <string name="connect_how_to_pair">במחשב יש לפתוח Ciel → מכשירים → שיוך טלפון. יש לאשר כאן את הקוד.</string>
     <string name="connect_peer_connected">החיבור פעיל</string>
     <string name="connect_peer_playing">מנגן %1$s</string>
+    <string name="connect_peer_away">מחוץ לרשת זו</string>
 </resources>

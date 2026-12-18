@@ -1725,4 +1725,5 @@
     <string name="connect_how_to_pair">Sul PC apri Ciel → Dispositivi → Associa un telefono. Accetta qui il codice.</string>
     <string name="connect_peer_connected">Connessione attiva</string>
     <string name="connect_peer_playing">Riproduzione di %1$s</string>
+    <string name="connect_peer_away">Fuori da questa rete</string>
 </resources>
