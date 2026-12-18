@@ -1758,4 +1758,5 @@
     <string name="content_countries">Países do feed</string>
     <string name="content_countries_auto">Usar região do dispositivo</string>
     <string name="content_countries_description">Escolha países para Início e Explorar. O primeiro também define a região de outras solicitações de música.</string>
+    <string name="content_countries_search">Pesquisar países</string>
 </resources>

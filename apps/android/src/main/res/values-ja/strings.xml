@@ -1723,4 +1723,5 @@
     <string name="content_countries">フィードの国</string>
     <string name="content_countries_auto">デバイスの地域を使用</string>
     <string name="content_countries_description">ホームと探索の国を選択します。最初の国は他の音楽リクエストの地域にも使用されます。</string>
+    <string name="content_countries_search">国を検索</string>
 </resources>

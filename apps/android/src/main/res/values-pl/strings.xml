@@ -1806,4 +1806,5 @@
     <string name="content_countries">Kraje kanału</string>
     <string name="content_countries_auto">Użyj regionu urządzenia</string>
     <string name="content_countries_description">Wybierz kraje dla ekranu głównego i Eksploruj. Pierwszy kraj ustala też region pozostałych zapytań muzycznych.</string>
+    <string name="content_countries_search">Szukaj krajów</string>
 </resources>

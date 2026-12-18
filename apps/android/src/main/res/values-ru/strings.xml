@@ -1787,4 +1787,5 @@
     <string name="content_countries">Страны ленты</string>
     <string name="content_countries_auto">Использовать регион устройства</string>
     <string name="content_countries_description">Выберите страны для главной и раздела «Обзор». Первая страна также задаёт регион других музыкальных запросов.</string>
+    <string name="content_countries_search">Поиск стран</string>
 </resources>
