@@ -1675,4 +1675,5 @@
     <string name="glass_settings">Bảng cài đặt dạng kính</string>
     <string name="glass_settings_summary">Dùng nền kính của các bảng cho Cài đặt và các trang con.</string>
     <string name="live_background">Nền chuyển động</string>
+    <string name="live_background_subtitle">Hiển thị hoạt ảnh Ciel phía sau giao diện.</string>
 </resources>

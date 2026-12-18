@@ -1734,4 +1734,5 @@
     <string name="glass_settings">玻璃设置面板</string>
     <string name="glass_settings_summary">在设置及其页面中使用面板的玻璃背景。</string>
     <string name="live_background">动态背景</string>
+    <string name="live_background_subtitle">在界面后方显示 Ciel 动画。</string>
 </resources>

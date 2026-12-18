@@ -1737,4 +1737,5 @@
     <string name="glass_settings">Paneles de ajustes de cristal</string>
     <string name="glass_settings_summary">Usar el fondo de cristal de las hojas en Ajustes y sus páginas.</string>
     <string name="live_background">Fondo animado</string>
+    <string name="live_background_subtitle">Mostrar la animación de Ciel detrás de la interfaz.</string>
 </resources>

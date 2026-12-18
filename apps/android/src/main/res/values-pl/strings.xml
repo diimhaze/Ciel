@@ -1818,4 +1818,5 @@
     <string name="glass_settings">Szklane panele ustawień</string>
     <string name="glass_settings_summary">Użyj szklanego tła arkuszy w ustawieniach i ich podstronach.</string>
     <string name="live_background">Animowane tło</string>
+    <string name="live_background_subtitle">Pokaż animację Ciel za interfejsem.</string>
 </resources>

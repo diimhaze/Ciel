@@ -1766,4 +1766,5 @@
     <string name="glass_settings">Panneaux de réglages en verre</string>
     <string name="glass_settings_summary">Utiliser le fond en verre des feuilles pour les réglages et leurs pages.</string>
     <string name="live_background">Arrière-plan animé</string>
+    <string name="live_background_subtitle">Afficher l’animation Ciel derrière l’interface.</string>
 </resources>
