@@ -1773,4 +1773,5 @@
     <string name="connect_pair_body">Vérifiez que %1$s affiche le même code. Les appareils associés peuvent contrôler la lecture et copier des extensions.</string>
     <string name="connect_pair_accept">Confirmer l’association</string>
     <string name="connect_pair_decline">Refuser</string>
+    <string name="connect_playing_on">Lecture sur %1$s</string>
 </resources>

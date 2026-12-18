@@ -1777,4 +1777,5 @@
     <string name="connect_pair_body">Confirme que %1$s mostra o mesmo código. Dispositivos emparelhados podem controlar a reprodução e copiar complementos.</string>
     <string name="connect_pair_accept">Confirmar emparelhamento</string>
     <string name="connect_pair_decline">Recusar</string>
+    <string name="connect_playing_on">Reprodução em %1$s</string>
 </resources>

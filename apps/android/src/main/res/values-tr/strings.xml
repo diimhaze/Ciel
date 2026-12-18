@@ -1724,4 +1724,5 @@
     <string name="connect_pair_body">%1$s üzerinde aynı kodun göründüğünü doğrulayın. Eşleşen cihazlar oynatmayı kontrol edebilir ve eklentileri kopyalayabilir.</string>
     <string name="connect_pair_accept">Eşleştirmeyi onayla</string>
     <string name="connect_pair_decline">Reddet</string>
+    <string name="connect_playing_on">%1$s üzerinde oynatma</string>
 </resources>

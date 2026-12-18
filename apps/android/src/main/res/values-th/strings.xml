@@ -1747,4 +1747,5 @@
     <string name="connect_pair_body">ยืนยันว่า %1$s แสดงรหัสเดียวกัน อุปกรณ์ที่จับคู่แล้วสามารถควบคุมการเล่นและคัดลอกส่วนเสริมได้</string>
     <string name="connect_pair_accept">ยืนยันการจับคู่</string>
     <string name="connect_pair_decline">ปฏิเสธ</string>
+    <string name="connect_playing_on">เล่นบน %1$s</string>
 </resources>

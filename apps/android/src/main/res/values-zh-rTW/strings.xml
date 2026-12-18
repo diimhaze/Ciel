@@ -1741,4 +1741,5 @@
     <string name="connect_pair_body">請確認 %1$s 顯示相同的代碼。已配對裝置可以控制播放並複製附加元件。</string>
     <string name="connect_pair_accept">確認配對</string>
     <string name="connect_pair_decline">拒絕</string>
+    <string name="connect_playing_on">在 %1$s 上播放</string>
 </resources>

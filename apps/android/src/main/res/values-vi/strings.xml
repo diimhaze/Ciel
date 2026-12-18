@@ -1682,4 +1682,5 @@
     <string name="connect_pair_body">Xác nhận %1$s hiển thị cùng mã. Thiết bị đã ghép nối có thể điều khiển phát và sao chép tiện ích.</string>
     <string name="connect_pair_accept">Xác nhận ghép nối</string>
     <string name="connect_pair_decline">Từ chối</string>
+    <string name="connect_playing_on">Phát trên %1$s</string>
 </resources>

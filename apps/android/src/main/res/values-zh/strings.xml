@@ -1741,4 +1741,5 @@
     <string name="connect_pair_body">请确认 %1$s 显示相同的代码。已配对设备可以控制播放并复制扩展。</string>
     <string name="connect_pair_accept">确认配对</string>
     <string name="connect_pair_decline">拒绝</string>
+    <string name="connect_playing_on">在 %1$s 上播放</string>
 </resources>

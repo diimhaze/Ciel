@@ -1806,4 +1806,5 @@
     <string name="connect_pair_body">Убедитесь, что на %1$s показан тот же код. Сопряжённые устройства могут управлять воспроизведением и копировать дополнения.</string>
     <string name="connect_pair_accept">Подтвердить сопряжение</string>
     <string name="connect_pair_decline">Отклонить</string>
+    <string name="connect_playing_on">Воспроизведение на %1$s</string>
 </resources>
