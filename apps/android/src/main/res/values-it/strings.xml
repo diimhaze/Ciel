@@ -352,6 +352,7 @@
     <string name="unknown_artist">Artista sconosciuto</string>
     <plurals name="downloads_failed_count">
         <item quantity="one">Download · %1$d non riuscito</item>
+        <item quantity="many">Download · %1$d non riusciti</item>
         <item quantity="other">Download · %1$d non riusciti</item>
     </plurals>
     <plurals name="download_waiting_count">

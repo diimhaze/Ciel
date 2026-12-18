@@ -602,6 +602,7 @@
     <string name="all_time">Todo o tempo</string>
     <plurals name="downloads_failed_count">
         <item quantity="one">Downloads · %1$d falhou</item>
+        <item quantity="many">Downloads · %1$d falharam</item>
         <item quantity="other">Downloads · %1$d falharam</item>
     </plurals>
     <plurals name="download_waiting_count">
