@@ -566,6 +566,7 @@
     </plurals>
     <plurals name="replay_song_count">
         <item quantity="one">%1$s chanson</item>
+        <item quantity="many">%1$s chansons</item>
         <item quantity="other">%1$s chansons</item>
     </plurals>
     <string name="all_audio_folders">Tous les dossiers audio</string>

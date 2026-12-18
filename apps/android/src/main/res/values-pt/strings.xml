@@ -656,6 +656,7 @@
     </plurals>
     <plurals name="replay_song_count">
         <item quantity="one">%1$s música</item>
+        <item quantity="many">%1$s músicas</item>
         <item quantity="other">%1$s músicas</item>
     </plurals>
     <plurals name="listening_month_count">
