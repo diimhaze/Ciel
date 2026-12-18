@@ -1722,4 +1722,5 @@
     <string name="connect_this_phone">Nome dispositivo</string>
     <string name="connect_your_pcs">PC associati</string>
     <string name="connect_no_pcs">Nessun PC associato</string>
+    <string name="connect_how_to_pair">Sul PC apri Ciel → Dispositivi → Associa un telefono. Accetta qui il codice.</string>
 </resources>

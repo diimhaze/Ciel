@@ -1788,4 +1788,5 @@
     <string name="connect_this_phone">Nome do dispositivo</string>
     <string name="connect_your_pcs">PCs emparelhados</string>
     <string name="connect_no_pcs">Nenhum PC emparelhado</string>
+    <string name="connect_how_to_pair">No PC, abra Ciel → Dispositivos → Emparelhar telefone. Aceite o código aqui.</string>
 </resources>

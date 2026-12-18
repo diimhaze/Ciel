@@ -1784,4 +1784,5 @@
     <string name="connect_this_phone">Nom de l’appareil</string>
     <string name="connect_your_pcs">PC associés</string>
     <string name="connect_no_pcs">Aucun PC associé</string>
+    <string name="connect_how_to_pair">Sur votre PC, ouvrez Ciel → Appareils → Associer un téléphone. Acceptez le code ici.</string>
 </resources>

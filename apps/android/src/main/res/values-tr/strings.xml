@@ -1735,4 +1735,5 @@
     <string name="connect_this_phone">Cihaz adı</string>
     <string name="connect_your_pcs">Eşleşen PC’ler</string>
     <string name="connect_no_pcs">Eşleşen PC yok</string>
+    <string name="connect_how_to_pair">PC’de Ciel → Cihazlar → Telefon eşleştir bölümünü açın. Kodu burada kabul edin.</string>
 </resources>

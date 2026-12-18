@@ -1752,4 +1752,5 @@
     <string name="connect_this_phone">裝置名稱</string>
     <string name="connect_your_pcs">已配對電腦</string>
     <string name="connect_no_pcs">沒有已配對電腦</string>
+    <string name="connect_how_to_pair">在電腦上開啟 Ciel → 裝置 → 配對手機。在此接受代碼。</string>
 </resources>

@@ -1778,4 +1778,5 @@
     <string name="connect_this_phone">Gerätename</string>
     <string name="connect_your_pcs">Gekoppelte PCs</string>
     <string name="connect_no_pcs">Keine gekoppelten PCs</string>
+    <string name="connect_how_to_pair">Öffne auf deinem PC Ciel → Geräte → Telefon koppeln. Bestätige hier den Code.</string>
 </resources>
