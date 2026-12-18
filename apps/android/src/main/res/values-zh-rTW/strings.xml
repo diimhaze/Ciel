@@ -1732,4 +1732,5 @@
     <string name="equalizer_curve_lower">降低中頻</string>
     <string name="equalizer_curve_reset">重設音調</string>
     <string name="glass_settings">玻璃設定面板</string>
+    <string name="glass_settings_summary">在設定及其頁面中使用面板的玻璃背景。</string>
 </resources>

@@ -1702,4 +1702,5 @@
     <string name="equalizer_curve_lower">Abbassa i medi</string>
     <string name="equalizer_curve_reset">Reimposta tono</string>
     <string name="glass_settings">Pannelli impostazioni in vetro</string>
+    <string name="glass_settings_summary">Usa lo sfondo in vetro dei fogli per le impostazioni e le relative pagine.</string>
 </resources>

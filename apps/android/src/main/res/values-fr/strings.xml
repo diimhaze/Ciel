@@ -1764,4 +1764,5 @@
     <string name="equalizer_curve_lower">Réduire les médiums</string>
     <string name="equalizer_curve_reset">Réinitialiser la tonalité</string>
     <string name="glass_settings">Panneaux de réglages en verre</string>
+    <string name="glass_settings_summary">Utiliser le fond en verre des feuilles pour les réglages et leurs pages.</string>
 </resources>

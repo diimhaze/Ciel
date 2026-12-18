@@ -1715,4 +1715,5 @@
     <string name="equalizer_curve_lower">Orta frekansları düşür</string>
     <string name="equalizer_curve_reset">Tonu sıfırla</string>
     <string name="glass_settings">Cam ayar panelleri</string>
+    <string name="glass_settings_summary">Ayarlar ve sayfalarında sayfa panellerinin cam arka planını kullan.</string>
 </resources>

@@ -1797,4 +1797,5 @@
     <string name="equalizer_curve_lower">Понизить средние частоты</string>
     <string name="equalizer_curve_reset">Сбросить тон</string>
     <string name="glass_settings">Стеклянные панели настроек</string>
+    <string name="glass_settings_summary">Использовать стеклянный фон листов в настройках и на их страницах.</string>
 </resources>

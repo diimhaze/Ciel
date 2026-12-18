@@ -1738,4 +1738,5 @@
     <string name="equalizer_curve_lower">ลดเสียงกลาง</string>
     <string name="equalizer_curve_reset">รีเซ็ตโทนเสียง</string>
     <string name="glass_settings">แผงการตั้งค่าแบบกระจก</string>
+    <string name="glass_settings_summary">ใช้พื้นหลังกระจกของแผ่นในหน้าการตั้งค่าและหน้าย่อย</string>
 </resources>

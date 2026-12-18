@@ -1602,4 +1602,5 @@
     <string name="equalizer_curve_lower">Sänk mellanregistret</string>
     <string name="equalizer_curve_reset">Återställ ton</string>
     <string name="glass_settings">Glaspaneler för inställningar</string>
+    <string name="glass_settings_summary">Använd arkens glasbakgrund för inställningar och deras sidor.</string>
 </resources>

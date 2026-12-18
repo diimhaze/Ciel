@@ -1592,4 +1592,5 @@
     <string name="equalizer_curve_lower">중음 낮추기</string>
     <string name="equalizer_curve_reset">톤 초기화</string>
     <string name="glass_settings">유리 설정 패널</string>
+    <string name="glass_settings_summary">설정과 하위 페이지에 시트의 유리 배경을 사용합니다.</string>
 </resources>

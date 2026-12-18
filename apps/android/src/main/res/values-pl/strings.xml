@@ -1816,4 +1816,5 @@
     <string name="equalizer_curve_lower">Obniż średnie tony</string>
     <string name="equalizer_curve_reset">Resetuj barwę</string>
     <string name="glass_settings">Szklane panele ustawień</string>
+    <string name="glass_settings_summary">Użyj szklanego tła arkuszy w ustawieniach i ich podstronach.</string>
 </resources>
