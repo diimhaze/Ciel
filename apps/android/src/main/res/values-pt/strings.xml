@@ -633,6 +633,7 @@
     </plurals>
     <plurals name="songs_added_to_queue">
         <item quantity="one">Adicionada %1$d música à fila</item>
+        <item quantity="many">Adicionadas %1$d músicas à fila</item>
         <item quantity="other">Adicionadas %1$d músicas à fila</item>
     </plurals>
     <plurals name="log_copied_line_count">

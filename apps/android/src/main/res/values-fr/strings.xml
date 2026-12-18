@@ -354,6 +354,7 @@
     </plurals>
     <plurals name="songs_added_to_queue">
         <item quantity="one">%1$d chanson ajoutée à la file d\'attente</item>
+        <item quantity="many">%1$d chansons ajoutées à la file d\'attente</item>
         <item quantity="other">%1$d chansons ajoutées à la file d\'attente</item>
     </plurals>
     <plurals name="log_copied_line_count">

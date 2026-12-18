@@ -389,6 +389,7 @@
     </plurals>
     <plurals name="songs_added_to_queue">
         <item quantity="one">Aggiunto %1$d brano alla coda</item>
+        <item quantity="many">Aggiunti %1$d brani alla coda</item>
         <item quantity="other">Aggiunti %1$d brani alla coda</item>
     </plurals>
     <plurals name="log_copied_line_count">
