@@ -421,7 +421,7 @@ private fun ColumnScope.Minutes(summary: ReplaySummary, headline: List<HeadlineR
             if (summary.hours >= 1) {
                 append(", ")
             }
-            append(context.resources.getQuantityString(
+            append(resources.getQuantityString(
                 R.plurals.replay_play_count,
                 summary.totalPlays,
                 grouped(summary.totalPlays.toLong()),
