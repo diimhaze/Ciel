@@ -1822,4 +1822,5 @@
     <string name="connect_track_not_portable">Tego utworu nie można odtworzyć na %1$s</string>
     <string name="connect_now_playing_here">Odtwarzanie lokalne z %1$s</string>
     <string name="connect_pair_title">Sparować z %1$s?</string>
+    <string name="connect_pair_body">Upewnij się, że %1$s wyświetla ten sam kod. Sparowane urządzenia mogą sterować odtwarzaniem i kopiować dodatki.</string>
 </resources>

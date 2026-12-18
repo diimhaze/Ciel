@@ -1803,4 +1803,5 @@
     <string name="connect_track_not_portable">Этот трек нельзя воспроизвести на %1$s</string>
     <string name="connect_now_playing_here">Локальное воспроизведение из %1$s</string>
     <string name="connect_pair_title">Сопрячь с %1$s?</string>
+    <string name="connect_pair_body">Убедитесь, что на %1$s показан тот же код. Сопряжённые устройства могут управлять воспроизведением и копировать дополнения.</string>
 </resources>

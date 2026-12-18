@@ -1764,4 +1764,5 @@
     <string name="connect_track_not_portable">Dieser Titel kann auf %1$s nicht abgespielt werden</string>
     <string name="connect_now_playing_here">Lokale Wiedergabe von %1$s</string>
     <string name="connect_pair_title">Mit %1$s koppeln?</string>
+    <string name="connect_pair_body">Bestätige, dass %1$s denselben Code anzeigt. Gekoppelte Geräte können die Wiedergabe steuern und Add-ons kopieren.</string>
 </resources>

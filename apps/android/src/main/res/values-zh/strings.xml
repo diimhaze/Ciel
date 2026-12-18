@@ -1738,4 +1738,5 @@
     <string name="connect_track_not_portable">此曲目无法在 %1$s 上播放</string>
     <string name="connect_now_playing_here">正在从 %1$s 本地播放</string>
     <string name="connect_pair_title">与 %1$s 配对？</string>
+    <string name="connect_pair_body">请确认 %1$s 显示相同的代码。已配对设备可以控制播放并复制扩展。</string>
 </resources>

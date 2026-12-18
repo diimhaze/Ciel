@@ -1608,4 +1608,5 @@
     <string name="connect_track_not_portable">Det här spåret kan inte spelas på %1$s</string>
     <string name="connect_now_playing_here">Spelar lokalt från %1$s</string>
     <string name="connect_pair_title">Parkoppla med %1$s?</string>
+    <string name="connect_pair_body">Bekräfta att %1$s visar samma kod. Parkopplade enheter kan styra uppspelning och kopiera tillägg.</string>
 </resources>

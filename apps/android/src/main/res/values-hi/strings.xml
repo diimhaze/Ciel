@@ -1764,4 +1764,5 @@
     <string name="connect_track_not_portable">यह ट्रैक %1$s पर नहीं चल सकता</string>
     <string name="connect_now_playing_here">%1$s से स्थानीय रूप से चल रहा है</string>
     <string name="connect_pair_title">%1$s से पेयर करें?</string>
+    <string name="connect_pair_body">पुष्टि करें कि %1$s पर वही कोड दिख रहा है। पेयर किए गए डिवाइस प्लेबैक नियंत्रित और ऐड-ऑन कॉपी कर सकते हैं।</string>
 </resources>

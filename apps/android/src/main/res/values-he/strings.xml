@@ -1794,4 +1794,5 @@
     <string name="connect_track_not_portable">לא ניתן לנגן את הרצועה ב־%1$s</string>
     <string name="connect_now_playing_here">מתנגן מקומית מתוך %1$s</string>
     <string name="connect_pair_title">לשייך ל־%1$s?</string>
+    <string name="connect_pair_body">יש לוודא שב־%1$s מוצג אותו קוד. מכשירים משויכים יכולים לשלוט בניגון ולהעתיק תוספים.</string>
 </resources>
