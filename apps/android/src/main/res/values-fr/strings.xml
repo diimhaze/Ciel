@@ -1757,4 +1757,5 @@
     <string name="content_countries_search">Rechercher des pays</string>
     <string name="content_countries_cancel">Annuler</string>
     <string name="content_countries_apply">Appliquer</string>
+    <string name="equalizer_curve_description">Courbe de tonalité. Faites glisser une extrémité pour régler la chaleur ou la brillance. Faites glisser le centre pour régler les médiums.</string>
 </resources>

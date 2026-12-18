@@ -1725,4 +1725,5 @@
     <string name="content_countries_search">搜尋國家</string>
     <string name="content_countries_cancel">取消</string>
     <string name="content_countries_apply">套用</string>
+    <string name="equalizer_curve_description">音調曲線。拖曳任一端以調整溫暖度或明亮度。拖曳中間以調整中頻。</string>
 </resources>

@@ -1666,4 +1666,5 @@
     <string name="content_countries_search">Tìm quốc gia</string>
     <string name="content_countries_cancel">Hủy</string>
     <string name="content_countries_apply">Áp dụng</string>
+    <string name="equalizer_curve_description">Đường cong âm sắc. Kéo một đầu để chỉnh độ ấm hoặc độ sáng. Kéo giữa để chỉnh âm trung.</string>
 </resources>

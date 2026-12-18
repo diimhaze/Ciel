@@ -1751,4 +1751,5 @@
     <string name="content_countries_search">देश खोजें</string>
     <string name="content_countries_cancel">रद्द करें</string>
     <string name="content_countries_apply">लागू करें</string>
+    <string name="equalizer_curve_description">टोन कर्व। गर्माहट या चमक बदलने के लिए किसी सिरे को खींचें। मध्य स्वर बदलने के लिए बीच को खींचें।</string>
 </resources>

@@ -1731,4 +1731,5 @@
     <string name="content_countries_search">ค้นหาประเทศ</string>
     <string name="content_countries_cancel">ยกเลิก</string>
     <string name="content_countries_apply">นำไปใช้</string>
+    <string name="equalizer_curve_description">เส้นโค้งโทนเสียง ลากปลายเพื่อปรับความอบอุ่นหรือความสว่าง ลากตรงกลางเพื่อปรับเสียงกลาง</string>
 </resources>

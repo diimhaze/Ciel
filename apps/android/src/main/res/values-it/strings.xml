@@ -1695,4 +1695,5 @@
     <string name="content_countries_search">Cerca paesi</string>
     <string name="content_countries_cancel">Annulla</string>
     <string name="content_countries_apply">Applica</string>
+    <string name="equalizer_curve_description">Curva tonale. Trascina un’estremità per regolare calore o brillantezza. Trascina il centro per regolare i medi.</string>
 </resources>

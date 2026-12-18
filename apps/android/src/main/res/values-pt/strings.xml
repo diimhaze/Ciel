@@ -1761,4 +1761,5 @@
     <string name="content_countries_search">Pesquisar países</string>
     <string name="content_countries_cancel">Cancelar</string>
     <string name="content_countries_apply">Aplicar</string>
+    <string name="equalizer_curve_description">Curva de tom. Arraste uma ponta para ajustar o calor ou o brilho. Arraste o centro para ajustar os médios.</string>
 </resources>

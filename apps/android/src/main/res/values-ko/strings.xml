@@ -1585,4 +1585,5 @@
     <string name="content_countries_search">국가 검색</string>
     <string name="content_countries_cancel">취소</string>
     <string name="content_countries_apply">적용</string>
+    <string name="equalizer_curve_description">톤 곡선입니다. 양 끝을 드래그해 따뜻함이나 밝기를 조절하세요. 가운데를 드래그해 중음을 조절하세요.</string>
 </resources>

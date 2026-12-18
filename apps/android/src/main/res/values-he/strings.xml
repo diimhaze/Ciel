@@ -1781,4 +1781,5 @@
     <string name="content_countries_search">חיפוש מדינות</string>
     <string name="content_countries_cancel">ביטול</string>
     <string name="content_countries_apply">החלה</string>
+    <string name="equalizer_curve_description">עקומת צליל. גררו קצה כדי לכוון חום או בהירות. גררו את המרכז כדי לכוון תדרי אמצע.</string>
 </resources>
