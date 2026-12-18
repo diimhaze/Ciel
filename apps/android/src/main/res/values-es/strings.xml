@@ -369,6 +369,7 @@
     </plurals>
     <plurals name="log_copied_line_count">
         <item quantity="one">Registro copiado · %1$d línea</item>
+        <item quantity="many">Registro copiado · %1$d líneas</item>
         <item quantity="other">Registro copiado · %1$d líneas</item>
     </plurals>
     <string name="integrate_spotify_canvas">Configurar Spotify Canvas</string>

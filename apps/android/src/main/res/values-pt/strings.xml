@@ -635,6 +635,7 @@
     </plurals>
     <plurals name="log_copied_line_count">
         <item quantity="one">Log copiado · %1$d linha</item>
+        <item quantity="many">Log copiado · %1$d linhas</item>
         <item quantity="other">Log copiado · %1$d linhas</item>
     </plurals>
     <plurals name="minute_count">

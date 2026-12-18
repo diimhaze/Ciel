@@ -357,6 +357,7 @@
     </plurals>
     <plurals name="log_copied_line_count">
         <item quantity="one">Journal copié · %1$d ligne</item>
+        <item quantity="many">Journal copié · %1$d lignes</item>
         <item quantity="other">Journal copié · %1$d lignes</item>
     </plurals>
     <string name="integrate_spotify_canvas">Configurer Spotify Canvas</string>
