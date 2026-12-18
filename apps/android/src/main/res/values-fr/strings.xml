@@ -332,6 +332,7 @@
     </plurals>
     <plurals name="all_songs_downloaded">
         <item quantity="one">%1$d chanson téléchargée</item>
+        <item quantity="many">%1$d chansons téléchargées</item>
         <item quantity="other">%1$d chansons téléchargées</item>
     </plurals>
     <string name="your_playlists">Vos playlists</string>

@@ -617,6 +617,7 @@
     </plurals>
     <plurals name="all_songs_downloaded">
         <item quantity="one">Todas as %1$d música baixada</item>
+        <item quantity="many">Todas as %1$d músicas baixadas</item>
         <item quantity="other">Todas as %1$d músicas baixadas</item>
     </plurals>
     <plurals name="songs_will_play_next">

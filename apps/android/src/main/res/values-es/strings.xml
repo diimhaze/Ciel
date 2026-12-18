@@ -344,6 +344,7 @@
     </plurals>
     <plurals name="all_songs_downloaded">
         <item quantity="one">Se descargó %1$d canción</item>
+        <item quantity="many">Se descargaron %1$d canciones</item>
         <item quantity="other">Se descargaron %1$d canciones</item>
     </plurals>
     <string name="your_playlists">Tus playlists</string>
