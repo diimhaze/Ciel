@@ -4045,7 +4045,7 @@ private fun CielApp(
                             clipboard.setText(AnnotatedString(text))
                             Toast.makeText(
                                 context,
-                                context.resources.getQuantityString(
+                                resources.getQuantityString(
                                     R.plurals.log_copied_line_count,
                                     text.lineSequence().count(),
                                     text.lineSequence().count(),
