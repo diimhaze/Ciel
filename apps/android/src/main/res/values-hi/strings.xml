@@ -1759,4 +1759,5 @@
     <string name="equalizer_curve_reset">टोन रीसेट करें</string>
     <string name="glass_settings">ग्लास सेटिंग पैनल</string>
     <string name="glass_settings_summary">सेटिंग और उनके पेजों में शीट वाला ग्लास बैकड्रॉप इस्तेमाल करें।</string>
+    <string name="live_background">एनिमेटेड बैकग्राउंड</string>
 </resources>

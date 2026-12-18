@@ -1769,4 +1769,5 @@
     <string name="equalizer_curve_reset">Redefinir tom</string>
     <string name="glass_settings">Painéis de ajustes em vidro</string>
     <string name="glass_settings_summary">Usar o fundo de vidro das folhas nas configurações e suas páginas.</string>
+    <string name="live_background">Fundo animado</string>
 </resources>

@@ -1733,4 +1733,5 @@
     <string name="equalizer_curve_reset">重設音調</string>
     <string name="glass_settings">玻璃設定面板</string>
     <string name="glass_settings_summary">在設定及其頁面中使用面板的玻璃背景。</string>
+    <string name="live_background">動態背景</string>
 </resources>

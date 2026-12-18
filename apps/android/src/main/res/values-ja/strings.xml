@@ -1734,4 +1734,5 @@
     <string name="equalizer_curve_reset">トーンをリセット</string>
     <string name="glass_settings">ガラス調の設定パネル</string>
     <string name="glass_settings_summary">設定とその各ページにシートのガラス調背景を使用します。</string>
+    <string name="live_background">アニメーション背景</string>
 </resources>

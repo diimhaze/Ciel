@@ -1733,4 +1733,5 @@
     <string name="equalizer_curve_reset">Atur ulang nada</string>
     <string name="glass_settings">Panel pengaturan kaca</string>
     <string name="glass_settings_summary">Gunakan latar kaca lembaran untuk Pengaturan dan halamannya.</string>
+    <string name="live_background">Latar animasi</string>
 </resources>

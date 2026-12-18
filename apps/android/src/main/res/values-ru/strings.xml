@@ -1798,4 +1798,5 @@
     <string name="equalizer_curve_reset">Сбросить тон</string>
     <string name="glass_settings">Стеклянные панели настроек</string>
     <string name="glass_settings_summary">Использовать стеклянный фон листов в настройках и на их страницах.</string>
+    <string name="live_background">Анимированный фон</string>
 </resources>

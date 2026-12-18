@@ -1736,4 +1736,5 @@
     <string name="equalizer_curve_reset">Restablecer tono</string>
     <string name="glass_settings">Paneles de ajustes de cristal</string>
     <string name="glass_settings_summary">Usar el fondo de cristal de las hojas en Ajustes y sus páginas.</string>
+    <string name="live_background">Fondo animado</string>
 </resources>
